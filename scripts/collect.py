@@ -503,7 +503,92 @@ def parse_g2b(src):
     return out
 
 
-PARSERS = {"g2b": parse_g2b, "neulbom": parse_neulbom, "zighang": parse_zighang, "eminwon": parse_eminwon, "platform": parse_platform, "links": parse_links, "gojobs": parse_gojobs, "ice": parse_ice, "rss": parse_rss}
+def parse_losims(src):
+    """보탬e(losims.go.kr) 지방보조사업 공모 검색: 올해·내년 공모 중 인천·근교 지자체 것."""
+    base = "https://www.losims.go.kr"
+    region = re.compile(src.get("region_re", "인천"))
+    out = []
+    for fyr in (TODAY.year, TODAY.year + 1):
+        for page in range(1, src.get("pages", 5) + 1):
+            body = {"curPage": page, "pageSize": "100", "pbacNm": "", "lafWa": "A", "lafPry": "A", "fyr": str(fyr),
+                    "sPbacDate": "", "ePbacDate": "", "sAplyDate": "", "eAplyDate": ""}
+            r = session.post(base + "/sp/pbcnBizSrchInq", json=body, timeout=30,
+                             headers={"X-Requested-With": "XMLHttpRequest", "Referer": base + "/sp/pbcnBizSrch"})
+            r.raise_for_status()
+            rows = r.json().get("prtlPbcnBizSrchInqInfoDao") or []
+            for x in rows:
+                org = (x.get("allLafNm") or "").strip()
+                if not region.search(org):
+                    continue
+                out.append({
+                    "title": clean(x.get("pbacNm") or ""),
+                    "org": org,
+                    "kind": "지방보조 공모",
+                    "via": src["name"],
+                    "url": f"{base}/sp/pbcnBizCntt?id={x.get('pbacNo')}&fyr={x.get('fyr') or fyr}",
+                    "posted": x.get("pbacBgngYmd"),
+                    "deadline": x.get("pbcnAplyRcptEndYmd") or x.get("pbacEndYmd"),
+                    "extra": org,
+                })
+            if len(rows) < 100:
+                break
+            time.sleep(0.5)
+    return out
+
+
+def parse_bojo(src):
+    """보조금통합포털(bojo.go.kr: e나라도움+보탬e) 접수중 공모: 인천·근교 지자체 것 + 전국 공모 중 분야가 맞는 것."""
+    base = "https://www.bojo.go.kr"
+    region = re.compile(src.get("region_re", "인천"))
+    fit = re.compile(src.get("nationwide_re", "$^"))
+    keys = ["curPage", "perPage", "searchBsnsYear", "searchPblancEndDe", "searchPblancBeginDe", "searchRceptEndDe",
+            "searchRceptBeginDe", "searchClseEndDe", "searchClseBeginDe", "searchPssrpSttus", "searchPssrp",
+            "searchPblancSeCode", "selectedMultiText", "selectedMultiType", "searchInsttCode", "searchInsttCodeNm",
+            "searchRealm", "searchLocal2", "searchLocal3", "searchBsnsSmry", "searchSportCn", "searchSportBgamt",
+            "searchKwrdId", "searchKwrdNm", "searchFilterYn", "searchFilterAdd", "searchFilterDel",
+            "searchFilterAddBsnsSmry", "searchFilterDelBsnsSmry", "searchFilterAddSportCn", "searchFilterDelSportCn",
+            "asstnSe", "fileDownYn", "dateType"]
+    out, seen = [], set()
+    for year in (TODAY.year, TODAY.year + 1):
+        for page in range(1, src.get("pages", 10) + 1):
+            form = {k: "" for k in keys}
+            form.update(curPage=page, perPage=100, searchBsnsYear=year, searchPssrpSttus="1",
+                        searchFilterYn="N", fileDownYn="N", dateType="0")
+            r = session.post(base + "/da/retrieveTaskReqstList.do", data=form, timeout=30,
+                             headers={"X-Requested-With": "XMLHttpRequest", "Referer": base + "/bojo.do"})
+            r.raise_for_status()
+            rows = r.json().get("ntbdList") or []
+            for x in rows:
+                nid = x.get("nttId")
+                if not nid or nid in seen:
+                    continue
+                seen.add(nid)
+                title = clean(x.get("sjCn") or "")
+                org = (x.get("pssrpInsttNm") or x.get("totalNm") or "").strip()
+                local = bool(region.search(org))
+                about = " ".join(str(x.get(k) or "") for k in ("sjCn", "bsnsSmry", "sportTrgetCn", "sportCn"))
+                if not local and (x.get("insttTyCodeNm") != "중앙부처" or not fit.search(about)):
+                    continue
+                amt = x.get("sportBgamt")
+                won = f"{int(amt) // 10000:,}만원" if str(amt or "").isdigit() and int(amt) > 0 else ""
+                fmt = lambda d: (d or "").replace(".", "-") or None
+                out.append({
+                    "title": title,
+                    "org": org,
+                    "kind": " · ".join(v for v in [x.get("insttTyCodeNm"), won] if v),
+                    "via": src["name"],
+                    "url": f"{base}/bojo.do#pssrp={nid}",
+                    "posted": fmt(x.get("rceptBeginDe")),
+                    "deadline": fmt(x.get("rceptEndDe")),
+                    "extra": org + " " + str(x.get("sportTrgetCn") or "")[:200],
+                })
+            if len(rows) < 100:
+                break
+            time.sleep(0.5)
+    return out
+
+
+PARSERS = {"losims": parse_losims, "bojo": parse_bojo, "g2b": parse_g2b, "neulbom": parse_neulbom, "zighang": parse_zighang, "eminwon": parse_eminwon, "platform": parse_platform, "links": parse_links, "gojobs": parse_gojobs, "ice": parse_ice, "rss": parse_rss}
 
 
 # ---------- 분류 ----------

@@ -74,3 +74,17 @@
   org: 미추홀구립도서관
   type: links
   url: https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do
+
+# 보조금 공모 포털 (로그인 없이 보이는 공개 목록)
+- id: losims
+  name: 보탬e 지방보조사업 공모
+  org: 행정안전부 보탬e
+  type: losims
+  region_re: "인천"            # 인천시·인천 군구가 낸 공모만
+
+- id: bojo
+  name: 보조금통합포털(e나라도움·보탬e) 접수중 공모
+  org: 보조금통합포털
+  type: bojo
+  region_re: "인천"            # 인천 지자체 공모는 다 보고
+  nationwide_re: "미술|공예|디자인|문화예술|예술|관광|굿즈|상품개발|콘텐츠|출판|소상공인|여성기업|판로|공방|체험|교육프로그램|문화"   # 중앙부처 공모는 분야가 맞는 것만
