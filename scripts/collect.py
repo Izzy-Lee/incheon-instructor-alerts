@@ -512,8 +512,11 @@ def parse_losims(src):
         for page in range(1, src.get("pages", 5) + 1):
             body = {"curPage": page, "pageSize": "100", "pbacNm": "", "lafWa": "A", "lafPry": "A", "fyr": str(fyr),
                     "sPbacDate": "", "ePbacDate": "", "sAplyDate": "", "eAplyDate": ""}
-            r = session.post(base + "/sp/pbcnBizSrchInq", json=body, timeout=30,
-                             headers={"X-Requested-With": "XMLHttpRequest", "Referer": base + "/sp/pbcnBizSrch"})
+            kw = dict(json=body, timeout=30, headers={"X-Requested-With": "XMLHttpRequest", "Referer": base + "/sp/pbcnBizSrch"})
+            try:
+                r = session.post(base + "/sp/pbcnBizSrchInq", **kw)
+            except requests.exceptions.SSLError:  # 인증서 체인 불완전 — 공개 목록 읽기만 하므로 재시도
+                r = session.post(base + "/sp/pbcnBizSrchInq", verify=False, **kw)
             r.raise_for_status()
             rows = r.json().get("prtlPbcnBizSrchInqInfoDao") or []
             for x in rows:
@@ -567,7 +570,7 @@ def parse_bojo(src):
                 org = (x.get("pssrpInsttNm") or x.get("totalNm") or "").strip()
                 local = bool(region.search(org))
                 about = " ".join(str(x.get(k) or "") for k in ("sjCn", "bsnsSmry", "sportTrgetCn", "sportCn"))
-                if not local and (x.get("insttTyCodeNm") != "중앙부처" or not fit.search(about)):
+                if not local and ("자치단체" in (x.get("insttTyCodeNm") or "") or not x.get("insttTyCodeNm") or not fit.search(about)):
                     continue
                 amt = x.get("sportBgamt")
                 won = f"{int(amt) // 10000:,}만원" if str(amt or "").isdigit() and int(amt) > 0 else ""
