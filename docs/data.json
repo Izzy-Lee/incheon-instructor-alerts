@@ -1,17 +1,16 @@
 {
- "updated": "2026-11-29 02:11",
+ "updated": "2026-11-29 11:37",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
    "ok": true,
-   "total": 148,
-   "hits": 10
+   "total": 147,
+   "hits": 11
   },
   {
    "name": "인천광역시교육청 채용공고",
-   "ok": true,
-   "total": 0,
-   "hits": 0
+   "ok": false,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.ice.go.kr/error.html"
   },
   {
    "name": "나라일터",
@@ -130,8 +129,8 @@
   {
    "name": "인천사회복지사협회 구인정보",
    "ok": true,
-   "total": 21,
-   "hits": 1
+   "total": 0,
+   "hits": 0
   },
   {
    "name": "미추홀구 고시공고",
@@ -166,7 +165,7 @@
   {
    "name": "직행 채용공고",
    "ok": true,
-   "total": 141,
+   "total": 142,
    "hits": 34
   },
   {
@@ -906,9 +905,9 @@
   {
    "title": "2026학년도 원당중학교 시간강사(음악) 채용 공고",
    "org": "인천광역시교육청 인천광역시서부교육지원청 원당중학교",
-   "via": "나라일터",
-   "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&searchJobsecode=020&empmnsn=400785",
-   "posted": "2026-11-28",
+   "via": "인사혁신처-나라일터",
+   "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=138693",
+   "posted": null,
    "deadline": "2026-12-01",
    "category": "학교·방과후",
    "mine": false,
