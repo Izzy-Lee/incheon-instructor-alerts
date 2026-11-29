@@ -567,10 +567,12 @@ def parse_bojo(src):
                     continue
                 seen.add(nid)
                 title = clean(x.get("sjCn") or "")
-                org = (x.get("pssrpInsttNm") or x.get("totalNm") or "").strip()
+                botame = x.get("pblancSeNm") == "보탬e"  # 지자체 보조사업(보탬e) — 기관명 대신 광역·기초 이름이 옴
+                org = (x.get("pssrpInsttNm") or x.get("totalNm") or " ".join(
+                    dict.fromkeys(v for v in (x.get("wdrLcgvNm"), x.get("labSfrndNm")) if v)) or "").strip()
                 local = bool(region.search(org))
                 about = " ".join(str(x.get(k) or "") for k in ("sjCn", "bsnsSmry", "sportTrgetCn", "sportCn"))
-                if not local and ("자치단체" in (x.get("insttTyCodeNm") or "") or not x.get("insttTyCodeNm") or not fit.search(about)):
+                if not local and (botame or "자치단체" in (x.get("insttTyCodeNm") or "") or not fit.search(about)):
                     continue
                 amt = x.get("sportBgamt")
                 won = f"{int(amt) // 10000:,}만원" if str(amt or "").isdigit() and int(amt) > 0 else ""
@@ -578,9 +580,10 @@ def parse_bojo(src):
                 out.append({
                     "title": title,
                     "org": org,
-                    "kind": " · ".join(v for v in [x.get("insttTyCodeNm"), won] if v),
+                    "kind": " · ".join(v for v in [x.get("insttTyCodeNm") or ("지자체(보탬e)" if botame else ""), won] if v),
                     "via": src["name"],
-                    "url": f"{base}/bojo.do#pssrp={nid}",
+                    "url": (f"https://www.losims.go.kr/sp/pbcnBizCntt?id={nid}&fyr={x.get('bsnsyear') or year}" if botame
+                            else f"{base}/bojo.do#pssrp={nid}"),
                     "posted": fmt(x.get("rceptBeginDe")),
                     "deadline": fmt(x.get("rceptEndDe")),
                     "extra": org + " " + str(x.get("sportTrgetCn") or "")[:200],

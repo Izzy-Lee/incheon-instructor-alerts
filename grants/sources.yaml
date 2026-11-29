@@ -76,14 +76,15 @@
   url: https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do
 
 # 보조금 공모 포털 (로그인 없이 보이는 공개 목록)
-- id: losims
-  name: 보탬e 지방보조사업 공모
-  org: 행정안전부 보탬e
-  type: losims
-  region_re: "인천"            # 인천시·인천 군구가 낸 공모만
+# 보탬e(losims.go.kr)는 해외 IP 접속 차단이라 GitHub에서 못 읽음 → 같은 공모가 아래 보조금통합포털에 함께 올라오므로 그쪽으로 수집
+# - id: losims
+#   name: 보탬e 지방보조사업 공모
+#   org: 행정안전부 보탬e
+#   type: losims
+#   region_re: "인천"
 
 - id: bojo
-  name: 보조금통합포털(e나라도움·보탬e) 접수중 공모
+  name: 보조금통합포털(e나라도움·보탬e) 접수중 공모   # 상세는 보탬e 공모면 보탬e 페이지, e나라도움 공모면 포털로 연결
   org: 보조금통합포털
   type: bojo
   region_re: "인천"            # 인천 지자체 공모는 다 보고
