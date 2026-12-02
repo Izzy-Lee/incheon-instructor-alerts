@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 15:12",
+ "updated": "2026-12-02 17:36",
  "status": [
   {
    "name": "인천관광공사 공지사항",
@@ -15,8 +15,9 @@
   },
   {
    "name": "인천테크노파크 지원사업",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.itp.or.kr', port=443): Max retries exceeded with url: /intro.asp?tmid=13 (Caused by Connec"
+   "ok": true,
+   "total": 10,
+   "hits": 3
   },
   {
    "name": "드림파크문화재단 알림마당",
@@ -33,8 +34,8 @@
   {
    "name": "K-Startup 모집중 공고",
    "ok": true,
-   "total": 38,
-   "hits": 8
+   "total": 39,
+   "hits": 13
   },
   {
    "name": "인천문화재단 재단소식",
@@ -65,6 +66,12 @@
    "ok": true,
    "total": 6,
    "hits": 0
+  },
+  {
+   "name": "인천시설공단 새소식",
+   "ok": true,
+   "total": 55,
+   "hits": 2
   }
  ],
  "postings": [
@@ -321,6 +328,18 @@
    "last_seen": "2026-12-02"
   },
   {
+   "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 9,950",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-07",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  {
    "title": "2026년 하반기 양주시 스타트업 성장 지원센터 입주기업 모집",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -345,6 +364,18 @@
    "last_seen": "2026-12-02"
   },
   {
+   "title": "모두의 창업 프로젝트 IR 고도화 패키지 재도전자 모집",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179929",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-10",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  {
    "title": "2026년 제2차 공간정보 창업지원센터 입주기업 모집공고",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -354,6 +385,42 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-11-27",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "[강남넥스트허브] 2026 강남 넥스트허브 9회차 신규입주기업 모집",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179926",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-13",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "문경시 1인 창조기업 지원센터 입주기업 모집 공고",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179927",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-14",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
+   "org": "인천테크노파크",
+   "via": "인천테크노파크 지원사업, K-Startup 모집중 공고",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-21",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-01",
    "last_seen": "2026-12-02"
   },
   {
@@ -378,6 +445,18 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-11-26",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "2026년 한라대학교 창업보육센터 12월 신규입주기업 모집 공고",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179938",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-31",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-02",
    "last_seen": "2026-12-02"
   },
   {
@@ -597,18 +676,6 @@
    "last_seen": "2026-12-01"
   },
   {
-   "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
-   "org": "인천테크노파크",
-   "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13",
-   "posted": "2026-12-01",
-   "deadline": null,
-   "category": "여성·소상공인·기업",
-   "mine": false,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02"
-  },
-  {
    "title": "2026 유아 문화예술교육 지원사업 매개자 연수 <쉽고 빠른 세상에 불편한 만들기를 권하며> 신청 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
@@ -626,6 +693,30 @@
    "via": "인천문화재단 재단소식",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
    "posted": "2026-12-02",
+   "deadline": null,
+   "category": "기타",
+   "mine": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "[모집]엄마와 함께하는 일일독서요리체험 『맛있는 북스토랑』 4회",
+   "org": "인천시설공단",
+   "via": "인천시설공단 새소식",
+   "url": "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=37150&bcd=notice",
+   "posted": "2026-11-20",
+   "deadline": null,
+   "category": "기타",
+   "mine": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "무단방치 자전거 정리 공고문",
+   "org": "인천시설공단",
+   "via": "인천시설공단 새소식",
+   "url": "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=37148&bcd=notice",
+   "posted": "2026-11-20",
    "deadline": null,
    "category": "기타",
    "mine": false,
