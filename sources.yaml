@@ -225,3 +225,12 @@
   type: neulbom
   url: https://neulbomhub.kosac.re.kr/hmpg/prpb/papr/paprListPage.do
   regions: [R1200]   # R1200 = 인천광역시
+
+- id: insiseol-job
+  name: 인천시설공단 채용정보 (직원·기간제)
+  org: 인천시설공단
+  type: links
+  url: https://www.insiseol.or.kr/main/notice/job2.jsp
+  urls:
+    - https://www.insiseol.or.kr/main/notice/job2.jsp   # 기간제근로자 채용공고 (강사·프로그램 운영 인력이 주로 여기)
+    - https://www.insiseol.or.kr/main/notice/job.jsp    # 직원 채용공고

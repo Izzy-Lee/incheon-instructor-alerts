@@ -89,3 +89,9 @@
   type: bojo
   region_re: "인천"            # 인천 지자체 공모는 다 보고
   nationwide_re: "미술|공예|디자인|문화예술|예술|관광|굿즈|상품개발|콘텐츠|출판|소상공인|여성기업|판로|공방|체험|교육프로그램|문화"   # 중앙부처 공모는 분야가 맞는 것만
+
+- id: insiseol-news
+  name: 인천시설공단 새소식
+  org: 인천시설공단
+  type: links
+  url: https://www.insiseol.or.kr/main/notice/news.jsp
