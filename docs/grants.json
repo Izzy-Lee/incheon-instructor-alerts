@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 17:36",
+ "updated": "2026-12-02 17:45",
  "status": [
   {
    "name": "인천관광공사 공지사항",
@@ -71,7 +71,7 @@
    "name": "인천시설공단 새소식",
    "ok": true,
    "total": 55,
-   "hits": 2
+   "hits": 0
   }
  ],
  "postings": [
@@ -329,6 +329,18 @@
   },
   {
    "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 9,950",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-07",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02"
+  },
+  {
+   "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 9,964",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914",
@@ -693,30 +705,6 @@
    "via": "인천문화재단 재단소식",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
    "posted": "2026-12-02",
-   "deadline": null,
-   "category": "기타",
-   "mine": false,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "[모집]엄마와 함께하는 일일독서요리체험 『맛있는 북스토랑』 4회",
-   "org": "인천시설공단",
-   "via": "인천시설공단 새소식",
-   "url": "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=37150&bcd=notice",
-   "posted": "2026-11-20",
-   "deadline": null,
-   "category": "기타",
-   "mine": false,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "무단방치 자전거 정리 공고문",
-   "org": "인천시설공단",
-   "via": "인천시설공단 새소식",
-   "url": "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=37148&bcd=notice",
-   "posted": "2026-11-20",
    "deadline": null,
    "category": "기타",
    "mine": false,
