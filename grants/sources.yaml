@@ -95,3 +95,4 @@
   org: 인천시설공단
   type: links
   url: https://www.insiseol.or.kr/main/notice/news.jsp
+  exclude: [자전거, 이용안내, 이용 안내, 운영 안내, 체험, 수강생, 독서, 행정예고, 카드뉴스, 합격자, 채용, 그늘막, 화장, 평가위원, 휴관, 공사, 주차, 결과]   # 시설 이용·민원 소식은 빼고 모집·공모만
