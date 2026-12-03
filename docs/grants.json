@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 18:57",
+ "updated": "2026-12-03 19:09",
  "status": [
   {
    "name": "인천관광공사 공지사항",
@@ -141,6 +141,19 @@
    "dl_checked": true
   },
   {
+   "title": "[환경디자인센터] 2026 산다락 복합문화센터 문화예술 프로그램 신청 안내(~10/23)",
+   "org": "인천테크노파크",
+   "via": "인천테크노파크 지원사업",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13",
+   "posted": "2026-10-16",
+   "deadline": "2026-12-01",
+   "category": "디자인·상품·콘텐츠",
+   "mine": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-11-30",
+   "dl_checked": true
+  },
+  {
    "title": "[한양대학교] AI 창업 인사이트 특강 참가자 모집(12/2(수) 18:00)",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -176,6 +189,19 @@
    "mine": false,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-02"
+  },
+  {
+   "title": "용비 [모집] [2026 수과학특화프로그램] 「찾아가는 천문대 겨울 별자리 알아보기」",
+   "org": "미추홀구립도서관",
+   "via": "미추홀구립도서관 공지",
+   "url": "https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do",
+   "posted": "2026-11-24",
+   "deadline": "2026-12-03",
+   "category": "기타",
+   "mine": false,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "dl_checked": true
   },
   {
    "title": "이랑 [안내] 2026 이랑도서관 12월 재능나눔프로그램 <크리스마스 마크라메 소품 만들기>접수안내",
@@ -505,6 +531,18 @@
    "last_seen": "2026-12-03"
   },
   {
+   "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 11,668",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-07",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "title": "2026년 하반기 양주시 스타트업 성장 지원센터 입주기업 모집",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -553,6 +591,19 @@
    "mine": true,
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "제물포 정원사 연계 역량강화 워크숍 ② <인천 개항장 근대문화유산의 이해와 활용> 일반 접수 안내",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "posted": "2026-11-17",
+   "deadline": "2026-12-09",
+   "category": "기타",
+   "mine": false,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-11-27",
    "dl_checked": true
   },
   {
@@ -752,42 +803,6 @@
    "mine": false,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-03"
-  },
-  {
-   "title": "[환경디자인센터] 2026 산다락 복합문화센터 문화예술 프로그램 신청 안내(~10/23)",
-   "org": "인천테크노파크",
-   "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13",
-   "posted": "2026-10-16",
-   "deadline": null,
-   "category": "디자인·상품·콘텐츠",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-11-30"
-  },
-  {
-   "title": "제물포 정원사 연계 역량강화 워크숍 ② <인천 개항장 근대문화유산의 이해와 활용> 일반 접수 안내",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-   "posted": "2026-11-17",
-   "deadline": null,
-   "category": "기타",
-   "mine": false,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27"
-  },
-  {
-   "title": "용비 [모집] [2026 수과학특화프로그램] 「찾아가는 천문대 겨울 별자리 알아보기」",
-   "org": "미추홀구립도서관",
-   "via": "미추홀구립도서관 공지",
-   "url": "https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do",
-   "posted": "2026-11-24",
-   "deadline": null,
-   "category": "기타",
-   "mine": false,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01"
   }
  ]
 }
