@@ -754,6 +754,16 @@ def main():
             pass
         it["dl_checked"] = True
         time.sleep(0.5)
+    for pid, p in db.items():  # 이번에 목록에서 안 보였지만 페이지에 남아 있는 공고도 한 번 확인
+        if pid in found or p.get("deadline") or p.get("dl_checked") or looked >= 40 or not str(p.get("url", "")).startswith("http"):
+            continue
+        looked += 1
+        try:
+            p["deadline"] = detail_deadline(p["url"], p.get("posted"))
+        except Exception:  # noqa: BLE001
+            pass
+        p["dl_checked"] = True
+        time.sleep(0.5)
     for pid in [k for k, v in found.items() if to_date(v.get("deadline")) and to_date(v["deadline"]) < TODAY]:
         gone = found.pop(pid)  # 상세에서 찾은 마감일이 이미 지남
         if pid in db:
