@@ -638,41 +638,45 @@ def line(p):
 
 # ---------- 목록에 마감일이 없을 때: 상세 본문에서 접수·모집 기간 찾기 ----------
 KDATE_RE = re.compile(r"(?:(20\d\d)\s*[년.\-/]\s*)?(\d{1,2})\s*[월.\-/]\s*(\d{1,2})\s*일?")
-DL_KEY_RE = re.compile(r"접수\s*기간|모집\s*기간|원서\s*(?:교부|접수)|신청\s*기간|서류\s*접수|접수\s*마감|마감\s*일|공고\s*기간|접\s*수|모\s*집")
+DL_STRONG_RE = re.compile(r"접\s*수\s*기\s*간|모\s*집\s*기\s*간|원서\s*(?:교부|접수)|신청\s*기간|서류\s*접수\s*기간|접수\s*일정|접수\s*마감|마감\s*일(?:시)?|신청\s*마감|제출\s*기한|접수\s*기한")
+DL_WEAK_RE = re.compile(r"서류\s*접수|공고\s*기간|접\s*수|모\s*집|신\s*청")
+
+
+def _dl_from_window(window, base):
+    dates, year = [], base.year
+    for d in KDATE_RE.finditer(window):
+        if not d[1] and "월" not in d[0] and not re.search(r"[~∼～]\s*$", window[max(0, d.start() - 4): d.start()]):
+            continue  # 연도도 '월'도 없는 숫자 조각(전화번호 등)은 날짜로 안 봄
+        y = int(d[1]) if d[1] else year
+        year = y
+        try:
+            dates.append((d.start(), datetime(y, int(d[2]), int(d[3])).date()))
+        except ValueError:
+            continue
+    dates = [(i, x) for i, x in dates if base - timedelta(days=10) <= x <= base + timedelta(days=200)]
+    if not dates:
+        return None
+    # "시작 ~ 끝" 꼴이면 물결 뒤 첫 날짜, 아니면 첫 날짜 (뒤에 오는 면접·발표일은 무시)
+    cut = min([i for i in (window.find("~"), window.find("∼"), window.find("～")) if i >= 0] or [-1])
+    if cut >= 0:
+        after = [x for i, x in dates if i > cut]
+        if after and after[0] >= dates[0][1] and cut < (dates[0][0] + 40):
+            return after[0].isoformat()
+    return dates[0][1].isoformat()
 
 
 def detail_deadline(url, posted=None):
     from bs4 import BeautifulSoup as _BS
-    text = _BS(fetch(url), "html.parser").get_text(" ")
-    text = re.sub(r"\s+", " ", text)
+    soup = _BS(fetch(url), "html.parser")
+    for t in soup(["script", "style", "nav", "header", "footer"]):
+        t.decompose()
+    text = re.sub(r"\s+", " ", soup.get_text(" "))
     base = to_date(posted) or TODAY
-    for m in DL_KEY_RE.finditer(text):
-        window = text[m.end(): m.end() + 160]
-        dates, year = [], base.year
-        for d in KDATE_RE.finditer(window):
-            y = int(d[1]) if d[1] else year
-            year = y
-            try:
-                dates.append(datetime(y, int(d[2]), int(d[3])).date())
-            except ValueError:
-                continue
-        dates = [d for d in dates if base - timedelta(days=7) <= d <= base + timedelta(days=200)]
-        if not dates:
-            continue
-        # "시작 ~ 끝" 꼴이면 물결 뒤 첫 날짜, 아니면 첫 날짜 (뒤에 오는 면접·발표일은 무시)
-        cut = window.find("~") if "~" in window else window.find("∼")
-        if cut >= 0:
-            after = [d for d in KDATE_RE.finditer(window) if d.start() > cut]
-            if after:
-                d = after[0]
-                y = int(d[1]) if d[1] else max(x.year for x in dates)
-                try:
-                    end = datetime(y, int(d[2]), int(d[3])).date()
-                    if dates[0] <= end:
-                        return end.isoformat()
-                except ValueError:
-                    pass
-        return dates[0].isoformat()
+    for rx in (DL_STRONG_RE, DL_WEAK_RE):  # '접수기간' 같은 분명한 항목부터 보고, 없으면 일반 단어로
+        for m in rx.finditer(text):
+            dl = _dl_from_window(text[m.end(): m.end() + 120], base)
+            if dl:
+                return dl
     return None
 
 
@@ -745,29 +749,29 @@ def main():
         if prev.get("deadline"):
             it["deadline"] = prev["deadline"]
             continue
-        if prev.get("dl_checked") or looked >= 40 or not str(it.get("url", "")).startswith("http"):
+        if prev.get("dl_checked") == 2 or looked >= 40 or not str(it.get("url", "")).startswith("http"):
             continue
         looked += 1
         try:
             it["deadline"] = detail_deadline(it["url"], it.get("posted"))
-        except Exception:  # noqa: BLE001
-            pass
-        it["dl_checked"] = True
+        except Exception as e:  # noqa: BLE001
+            print(f"  마감일 확인 실패: {it['title'][:30]} — {type(e).__name__}", flush=True)
+        it["dl_checked"] = 2
         time.sleep(0.5)
     for pid, p in db.items():  # 이번에 목록에서 안 보였지만 페이지에 남아 있는 공고도 한 번 확인
-        if pid in found or p.get("deadline") or p.get("dl_checked") or looked >= 40 or not str(p.get("url", "")).startswith("http"):
+        if pid in found or p.get("deadline") or p.get("dl_checked") == 2 or looked >= 40 or not str(p.get("url", "")).startswith("http"):
             continue
         looked += 1
         try:
             p["deadline"] = detail_deadline(p["url"], p.get("posted"))
-        except Exception:  # noqa: BLE001
-            pass
-        p["dl_checked"] = True
+        except Exception as e:  # noqa: BLE001
+            print(f"  마감일 확인 실패: {p['title'][:30]} — {type(e).__name__}", flush=True)
+        p["dl_checked"] = 2
         time.sleep(0.5)
     for pid in [k for k, v in found.items() if to_date(v.get("deadline")) and to_date(v["deadline"]) < TODAY]:
         gone = found.pop(pid)  # 상세에서 찾은 마감일이 이미 지남
         if pid in db:
-            db[pid].update(deadline=gone["deadline"], dl_checked=True)
+            db[pid].update(deadline=gone["deadline"], dl_checked=2)
 
     today = TODAY.isoformat()
     new, changed = [], []

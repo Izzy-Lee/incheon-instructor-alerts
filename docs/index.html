@@ -185,7 +185,8 @@ function render() {
     if (hide && !['plan', 'applied', 'hold'].includes(view) && p.deadline && dday(p.deadline) === '마감') return false;
     return !q || (p.title + p.org + p.via + p.category + (p.kind || '')).includes(q);
   });
-  if (view === 'open') rows.sort((a, b) => (stateOf(b) === 'plan') - (stateOf(a) === 'plan'));
+  // 마감 빠른 순 (마감일 없는 공고는 맨 뒤, 같으면 최근 올라온 것 먼저)
+  rows.sort((a, b) => (a.deadline || '9999').localeCompare(b.deadline || '9999') || (b.posted || b.first_seen || '').localeCompare(a.posted || a.first_seen || ''));
 
   $('#list').innerHTML = rows.length ? rows.map((p, i) => {
     const s = stateOf(p);
