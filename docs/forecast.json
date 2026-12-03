@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 19:42",
+ "updated": "2026-12-04 06:19",
  "watch": [
   "ifac-notice",
   "ifac-support",
@@ -215,14 +215,14 @@
      "type": "작년 공고",
      "title": "한국근대문학관 2026년 <신바람 동네책방 책담회> 참여서점 모집 공고 (2.2. ~ 2.23.)",
      "date": "2026-01-30",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
     },
     {
      "type": "작년 공고",
      "title": "한국근대문학관 <신바람 동네책방 책담회> 참여 서점 모집 공고",
-     "date": "2025-12-11",
+     "date": "2026-02-02",
      "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
@@ -239,7 +239,7 @@
      "type": "작년 공고",
      "title": "한국근대문학관 <신바람 동네책방 책담회> 참여 서점 모집 공고",
      "date": "2025-12-11",
-     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
+     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
      "via": "인천문화재단 지원사업 공고",
      "source_id": "ifac-support"
     }
@@ -399,7 +399,7 @@
      "type": "작년 공고",
      "title": "2026 인천아트플랫폼 창작스튜디오 프로젝트 공모",
      "date": "2026-01-28",
-     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=6",
+     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
      "via": "인천문화재단 지원사업 공고",
      "source_id": "ifac-support"
     }
@@ -819,26 +819,6 @@
    "status": "예고"
   },
   {
-   "key": "한국문화예술교육진흥원길위의인문학지혜학교모두의인문학운영기관한국문화예술교육진흥원",
-   "kind": "history",
-   "name": "길 위의 인문학 · 지혜학교 / 모두의 인문학 운영기관 공모 한국문화예술교육진흥원",
-   "org": "인천 문화기관",
-   "date": "2027-02-25",
-   "category": "예술·창작·교육",
-   "mine": true,
-   "basis": [
-    {
-     "type": "작년 공고",
-     "title": "[한국문화예술교육진흥원] 2026 길 위의 인문학 · 지혜학교 / 모두의 인문학 운영기관 공모 한국문화예술교육진흥원",
-     "date": "2026-02-25",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=6",
-     "via": "인천문화재단 타 기관 지원사업",
-     "source_id": "ifac-other"
-    }
-   ],
-   "status": "예고"
-  },
-  {
    "key": "한국문화예술교육진흥원생애주기별문화예술교육지원사업꿈다락문화예술학교운영기관한국문화예술교육진흥원",
    "kind": "history",
    "name": "생애주기별 문화예술교육 지원사업 「꿈다락 문화예술학교」 운영기관 공모 안내 한국문화예술교육진흥원",
@@ -850,6 +830,26 @@
     {
      "type": "작년 공고",
      "title": "[한국문화예술교육진흥원] 2026 생애주기별 문화예술교육 지원사업 「꿈다락 문화예술학교」 운영기관 공모 안내 한국문화예술교육진흥원",
+     "date": "2026-02-25",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=6",
+     "via": "인천문화재단 타 기관 지원사업",
+     "source_id": "ifac-other"
+    }
+   ],
+   "status": "예고"
+  },
+  {
+   "key": "한국문화예술교육진흥원길위의인문학지혜학교모두의인문학운영기관한국문화예술교육진흥원",
+   "kind": "history",
+   "name": "길 위의 인문학 · 지혜학교 / 모두의 인문학 운영기관 공모 한국문화예술교육진흥원",
+   "org": "인천 문화기관",
+   "date": "2027-02-25",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "basis": [
+    {
+     "type": "작년 공고",
+     "title": "[한국문화예술교육진흥원] 2026 길 위의 인문학 · 지혜학교 / 모두의 인문학 운영기관 공모 한국문화예술교육진흥원",
      "date": "2026-02-25",
      "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=6",
      "via": "인천문화재단 타 기관 지원사업",
@@ -919,7 +919,7 @@
      "type": "작년 공고",
      "title": "2026년 수요자 맞춤형 인천 교육여행 지원사업 공고",
      "date": "2026-02-27",
-     "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1046&bcd=notice&pgno=10",
+     "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1046&bcd=notice&pgno=11",
      "via": "인천관광공사 공지사항",
      "source_id": "ito"
     }
@@ -1179,7 +1179,7 @@
      "type": "작년 공고",
      "title": "2026 부평문화사랑방 <공연(기획)공모> 모집 공고 (재)부평구문화재단",
      "date": "2026-03-06",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=5",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=6",
      "via": "인천문화재단 타 기관 지원사업",
      "source_id": "ifac-other"
     }
@@ -1275,7 +1275,7 @@
      "type": "작년 공고",
      "title": "2026년 「인천 섬 지역상생 캠프」 협력기관 모집 공고",
      "date": "2026-03-10",
-     "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1056&bcd=notice&pgno=9",
+     "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1056&bcd=notice&pgno=10",
      "via": "인천관광공사 공지사항",
      "source_id": "ito"
     }
@@ -1583,7 +1583,7 @@
      "type": "작년 공고",
      "title": "2026 인천 야간관광 콘텐츠 공모",
      "date": "2026-04-02",
-     "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1078&bcd=notice&pgno=7",
+     "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1078&bcd=notice&pgno=8",
      "via": "인천관광공사 공지사항",
      "source_id": "ito"
     }
@@ -1691,7 +1691,7 @@
      "type": "작년 공고",
      "title": "2026 인천 워케이션 호텔 상품 공모 공고",
      "date": "2026-04-24",
-     "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1089&bcd=notice&pgno=6",
+     "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1089&bcd=notice&pgno=7",
      "via": "인천관광공사 공지사항",
      "source_id": "ito"
     }
@@ -1847,7 +1847,7 @@
      "type": "작년 공고",
      "title": "2026 「아트·T 인천」 공공기관 기획전시 참여기관 모집 공고",
      "date": "2026-05-19",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
     }
@@ -2463,7 +2463,7 @@
      "type": "작년 공고",
      "title": "2026 인천개항장 국가유산 야행 「개항장 야행 프린지」 참가자 모집 안내",
      "date": "2026-08-28",
-     "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1130&bcd=notice&pgno=2",
+     "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1130&bcd=notice&pgno=3",
      "via": "인천관광공사 공지사항",
      "source_id": "ito"
     }
@@ -2551,7 +2551,7 @@
      "type": "작년 공고",
      "title": "2026 제물포 인문로드 참가자 모집 안내",
      "date": "2026-09-16",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
     }
@@ -2651,7 +2651,7 @@
      "type": "작년 공고",
      "title": "2026 한국근대문학관 <인천 어반스케치 : 걷고, 보고, 그리다> 참가자 모집 안내",
      "date": "2026-09-30",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
     }
@@ -2867,6 +2867,46 @@
      "type": "작년 공고",
      "title": "2026 인천아트플랫폼 작가교환 프로그램(호주, 2027년) 참여 예술가 모집 공고",
      "date": "2026-11-26",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
+     "via": "인천문화재단 재단소식",
+     "source_id": "ifac-notice"
+    }
+   ],
+   "status": "예고"
+  },
+  {
+   "key": "인천스타트업파크부스트스타트업mwc",
+   "kind": "history",
+   "name": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
+   "org": "인천테크노파크",
+   "date": "2027-12-01",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "basis": [
+    {
+     "type": "작년 공고",
+     "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
+     "date": "2026-12-01",
+     "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
+     "via": "인천테크노파크 지원사업",
+     "source_id": "itp"
+    }
+   ],
+   "status": "예고"
+  },
+  {
+   "key": "유아문화예술교육지원사업매개자연수쉽고빠른세상에불편한만들기를권하며",
+   "kind": "history",
+   "name": "유아 문화예술교육 지원사업 매개자 연수 <쉽고 빠른 세상에 불편한 만들기를 권하며> 신청 안내",
+   "org": "인천문화재단",
+   "date": "2027-12-01",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "basis": [
+    {
+     "type": "작년 공고",
+     "title": "2026 유아 문화예술교육 지원사업 매개자 연수 <쉽고 빠른 세상에 불편한 만들기를 권하며> 신청 안내",
+     "date": "2026-12-01",
      "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
