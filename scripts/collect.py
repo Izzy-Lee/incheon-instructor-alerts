@@ -636,6 +636,46 @@ def line(p):
     return f"- **[{p['category']}]** {org}[{p['title']}]({p['url']})  \n  {dl} · 출처: {p['via']}"
 
 
+# ---------- 목록에 마감일이 없을 때: 상세 본문에서 접수·모집 기간 찾기 ----------
+KDATE_RE = re.compile(r"(?:(20\d\d)\s*[년.\-/]\s*)?(\d{1,2})\s*[월.\-/]\s*(\d{1,2})\s*일?")
+DL_KEY_RE = re.compile(r"접수\s*기간|모집\s*기간|원서\s*(?:교부|접수)|신청\s*기간|서류\s*접수|접수\s*마감|마감\s*일|공고\s*기간|접\s*수|모\s*집")
+
+
+def detail_deadline(url, posted=None):
+    from bs4 import BeautifulSoup as _BS
+    text = _BS(fetch(url), "html.parser").get_text(" ")
+    text = re.sub(r"\s+", " ", text)
+    base = to_date(posted) or TODAY
+    for m in DL_KEY_RE.finditer(text):
+        window = text[m.end(): m.end() + 160]
+        dates, year = [], base.year
+        for d in KDATE_RE.finditer(window):
+            y = int(d[1]) if d[1] else year
+            year = y
+            try:
+                dates.append(datetime(y, int(d[2]), int(d[3])).date())
+            except ValueError:
+                continue
+        dates = [d for d in dates if base - timedelta(days=7) <= d <= base + timedelta(days=200)]
+        if not dates:
+            continue
+        # "시작 ~ 끝" 꼴이면 물결 뒤 첫 날짜, 아니면 첫 날짜 (뒤에 오는 면접·발표일은 무시)
+        cut = window.find("~") if "~" in window else window.find("∼")
+        if cut >= 0:
+            after = [d for d in KDATE_RE.finditer(window) if d.start() > cut]
+            if after:
+                d = after[0]
+                y = int(d[1]) if d[1] else max(x.year for x in dates)
+                try:
+                    end = datetime(y, int(d[2]), int(d[3])).date()
+                    if dates[0] <= end:
+                        return end.isoformat()
+                except ValueError:
+                    pass
+        return dates[0].isoformat()
+    return None
+
+
 # ---------- 메인 ----------
 PROFILES = {
     "instructors": dict(sources="sources.yaml", keywords="keywords.yaml", db="data/postings.json", reports="reports",
@@ -695,6 +735,29 @@ def main():
         except Exception as e:  # noqa: BLE001
             status.append({"name": src["name"], "ok": False, "error": f"{type(e).__name__}: {str(e)[:120]}"})
         time.sleep(1)
+
+    # 마감일 모르는 공고는 상세 페이지 본문에서 한 번만 찾아본다 (한 번에 최대 40건)
+    looked = 0
+    for pid, it in found.items():
+        if it.get("deadline"):
+            continue
+        prev = db.get(pid) or {}
+        if prev.get("deadline"):
+            it["deadline"] = prev["deadline"]
+            continue
+        if prev.get("dl_checked") or looked >= 40 or not str(it.get("url", "")).startswith("http"):
+            continue
+        looked += 1
+        try:
+            it["deadline"] = detail_deadline(it["url"], it.get("posted"))
+        except Exception:  # noqa: BLE001
+            pass
+        it["dl_checked"] = True
+        time.sleep(0.5)
+    for pid in [k for k, v in found.items() if to_date(v.get("deadline")) and to_date(v["deadline"]) < TODAY]:
+        gone = found.pop(pid)  # 상세에서 찾은 마감일이 이미 지남
+        if pid in db:
+            db[pid].update(deadline=gone["deadline"], dl_checked=True)
 
     today = TODAY.isoformat()
     new, changed = [], []
