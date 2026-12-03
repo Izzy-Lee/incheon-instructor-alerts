@@ -1,0 +1,20 @@
+name: debug deadline
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: |
+          cd scripts && python - <<'PY'
+          import collect as c, re
+          from bs4 import BeautifulSoup
+          u="https://www.namdong.go.kr/main/eminwon/eminwonJobDetail.do?mgt_no=72872"
+          h=c.fetch(u); print(len(h))
+          t=re.sub(r"\s+"," ",BeautifulSoup(h,"html.parser").get_text(" "))
+          i=t.find("접수기간"); print(i, t[i-100:i+200] if i>=0 else t[:1500])
+          print(c.detail_deadline(u,"2026-12-01"))
+          PY
