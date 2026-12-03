@@ -148,6 +148,10 @@
   org: 인천 사회복지기관
   type: links
   url: https://www.iasw.or.kr/employment/jobinfo.php?code=jobinfo
+  urls:   # 글이 많이 올라와 1쪽만 보면 금방 밀려남 → 3쪽까지
+    - https://www.iasw.or.kr/employment/jobinfo.php?code=jobinfo
+    - https://www.iasw.or.kr/employment/jobinfo.php?code=jobinfo&page=2
+    - https://www.iasw.or.kr/employment/jobinfo.php?code=jobinfo&page=3
 
 - id: michuhol-gosi
   name: 미추홀구 고시공고
