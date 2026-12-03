@@ -13,7 +13,9 @@ jobs:
           import collect as c, re
           from bs4 import BeautifulSoup
           u="https://www.namdong.go.kr/main/eminwon/eminwonJobDetail.do?mgt_no=72872"
-          h=c.fetch(u); print(len(h))
+          h=c.fetch(u); print(len(h)); print(h[:600])
+          r=c.session.get("https://www.namdong.go.kr/main/eminwon/eminwonJobList.do",timeout=20); print("list",r.status_code,len(r.text))
+          h=c.fetch(u); print("after list", len(h)); print(dict(c.session.cookies))
           t=re.sub(r"\s+"," ",BeautifulSoup(h,"html.parser").get_text(" "))
           i=t.find("접수기간"); print(i, t[i-100:i+200] if i>=0 else t[:1500])
           print(c.detail_deadline(u,"2026-12-01"))
