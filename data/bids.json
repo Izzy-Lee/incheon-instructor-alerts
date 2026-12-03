@@ -11,7 +11,7 @@
   "mine": true,
   "first_seen": "2026-11-27",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "55042c0a4234": {
   "title": "[협상에 의한 계약]원주시립미술관 MI 개발 및 사이니지 디자인 설계 용역",
@@ -25,7 +25,7 @@
   "mine": false,
   "first_seen": "2026-11-27",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "467406fc2bbb": {
   "title": "[재공고] 운리단길 골목상권 브랜드 및 캐릭터 개발 용역",
@@ -39,7 +39,7 @@
   "mine": false,
   "first_seen": "2026-11-27",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "28dc17e9532e": {
   "title": "(유망골목상권)상대원1동 해피마을 브랜드 및 굿즈제작 용역(협상에의한계약)",
@@ -53,7 +53,7 @@
   "mine": false,
   "first_seen": "2026-11-27",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "750222c75281": {
   "title": "한양사이버대학교 캐릭터 홍보물 제작 (캐릭터 봉제 인형, 피규어 키링)",
@@ -67,7 +67,7 @@
   "mine": false,
   "first_seen": "2026-11-27",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "d9d7ecfc1203": {
   "title": "박인환 문학 굿즈 개발 제작 및 유통 활성화 용역",
@@ -81,7 +81,7 @@
   "mine": false,
   "first_seen": "2026-11-27",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "b5776bad4bbc": {
   "title": "2027년 국립현대미술관 국문뉴스레터 《뮤클리》제작(재공고)",
@@ -394,7 +394,7 @@
   "mine": true,
   "first_seen": "2026-11-27",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "36439cd3ff0f": {
   "title": "2027학년도 유현초 수익자 방과후프로그램 운영용역 2단계(규격,가격분리동시)입찰공고",
@@ -525,7 +525,7 @@
   "mine": false,
   "first_seen": "2026-11-27",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "962244e87ac4": {
   "title": "서울시립 미술아카이브 전시실 항온항습기 구매설치",
@@ -680,7 +680,7 @@
   "deadline": null,
   "category": "전국 (지역제한 확인)",
   "mine": false,
-  "dl_checked": true,
+  "dl_checked": 2,
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03"
  }

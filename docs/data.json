@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 19:05",
+ "updated": "2026-12-03 19:33",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
@@ -130,8 +130,8 @@
   {
    "name": "인천사회복지사협회 구인정보",
    "ok": true,
-   "total": 21,
-   "hits": 0
+   "total": 61,
+   "hits": 1
   },
   {
    "name": "미추홀구 고시공고",
@@ -220,7 +220,7 @@
    "mine": false,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-03",
-   "dl_checked": true
+   "dl_checked": 2
   },
   {
    "title": "2026학년도 계약제교원(시간강사 수학) 채용공고 ２차 [인천해원중학교]",
@@ -460,7 +460,7 @@
    "mine": false,
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-03",
-   "dl_checked": true
+   "dl_checked": 2
   },
   {
    "title": "인천여자상업고등학교 시간강사 공고",
@@ -651,7 +651,7 @@
    "mine": false,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-03",
-   "dl_checked": true
+   "dl_checked": 2
   },
   {
    "title": "2027년도 영종2동 주민자치센터 프로그램 강사 모집 결과 정정 공고",
@@ -892,7 +892,7 @@
    "mine": false,
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-03",
-   "dl_checked": true
+   "dl_checked": 2
   },
   {
    "title": "2026학년도 강화중학교 국어 시간강사 채용 공고",
@@ -1047,7 +1047,7 @@
    "mine": false,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-03",
-   "dl_checked": true
+   "dl_checked": 2
   },
   {
    "title": "2027년도 1분기 연수1동 주민자치센터 프로그램 강사 모집 공고",
@@ -1060,7 +1060,7 @@
    "mine": false,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-03",
-   "dl_checked": true
+   "dl_checked": 2
   },
   {
    "title": "마곡안전체험관 교육강사(기간제 근로자) 채용 공고",
@@ -2003,13 +2003,13 @@
    "title": "2027년 주안노인문화센터 노년사회화교육 및 예술봉사단 강사 채용 공고",
    "org": "인천 사회복지기관",
    "via": "인천사회복지사협회 구인정보",
-   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=24955&page=1&code=jobinfo#sub_bbs",
-   "posted": "2026-11-27",
+   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=24955&page=2&code=jobinfo#sub_bbs",
+   "posted": "2026-12-03",
    "deadline": "2026-12-12",
    "category": "주민자치·평생교육",
    "mine": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
    "dl_checked": true
   },
   {
@@ -2508,7 +2508,7 @@
    "mine": false,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-01",
-   "dl_checked": true
+   "dl_checked": 2
   },
   {
    "title": "김포 만화학원 애니톡 고등반 보조강사 모집",
@@ -2522,7 +2522,7 @@
    "mine": true,
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-03",
-   "dl_checked": true
+   "dl_checked": 2
   },
   {
    "title": "[김포] 유치원 어린이집 특기강사 모집",
@@ -2536,7 +2536,7 @@
    "mine": false,
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-03",
-   "dl_checked": true
+   "dl_checked": 2
   },
   {
    "title": "[시흥시] 대흥중학교 기간제교원(국어 시간강사) 채용 공고",
@@ -2550,7 +2550,7 @@
    "mine": false,
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-01",
-   "dl_checked": true
+   "dl_checked": 2
   },
   {
    "title": "김포 사회복지 수풀림 월-토 오후 방과후교사 모집",
@@ -2564,7 +2564,7 @@
    "mine": false,
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-03",
-   "dl_checked": true
+   "dl_checked": 2
   },
   {
    "title": "2027년도 남동구치매안심센터 프로그램 강사 모집 공고",
@@ -2577,7 +2577,7 @@
    "mine": false,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
-   "dl_checked": true
+   "dl_checked": 2
   },
   {
    "title": "항공정비교강사 채용공고(기관/기체/역학/전자)",
@@ -2589,7 +2589,7 @@
    "deadline": null,
    "category": "학교·방과후",
    "mine": false,
-   "dl_checked": true,
+   "dl_checked": 2,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   }

@@ -10,7 +10,7 @@
   "mine": false,
   "first_seen": "2026-11-26",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "7baa9afc78f1": {
   "title": "[환경디자인센터] 2026 산다락 복합문화센터 문화예술 프로그램 신청 안내(~10/23)",
@@ -164,7 +164,7 @@
   "mine": true,
   "first_seen": "2026-11-26",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "8366bac231a4": {
   "title": "2027 꿈의 극단 ‘부평’ 창작인력 모집 공고 부평구문화재단",
@@ -177,7 +177,7 @@
   "mine": true,
   "first_seen": "2026-11-26",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "33c6b11a8da0": {
   "title": "2027 가온갤러리 전시 공모 신청 안내 인천광역시교육청학생교육문화회관",
@@ -190,7 +190,7 @@
   "mine": true,
   "first_seen": "2026-11-26",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "40b695d8313e": {
   "title": "[부평구문화재단] 관객 맞춤형 콘텐츠 공동개발 예술단체 공모 (재)인천광역시부평구문화재단",
@@ -203,7 +203,7 @@
   "mine": true,
   "first_seen": "2026-11-26",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "2d204b0c5ff7": {
   "title": "[알파브라더스] 「2026 충청 스타트업 벤처포럼」 3회차-파트너링 참가 기업 모집",
@@ -456,7 +456,7 @@
   "mine": false,
   "first_seen": "2026-11-30",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "f1e81fe8c96b": {
   "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 5,748",
@@ -718,6 +718,18 @@
  },
  "8c7053c3a9d1": {
   "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 11,668",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914",
+  "posted": "2026-12-07",
+  "deadline": "2026-12-07",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ "d1cbb4659399": {
+  "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 11,689",
   "org": "K-Startup",
   "via": "K-Startup 모집중 공고",
   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914",

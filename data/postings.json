@@ -516,7 +516,7 @@
   "mine": false,
   "first_seen": "2026-11-25",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "246bdb42ee97": {
   "title": "2027년 1분기 연수2동 주민자치센터 프로그램 강사 모집 공고",
@@ -568,7 +568,7 @@
   "mine": false,
   "first_seen": "2026-11-25",
   "last_seen": "2026-12-01",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "9795afb4415e": {
   "title": "[긴급]2026 구월중학교 계약제교원(시간강사-특수) 채용 계획 공고(2차)",
@@ -781,7 +781,7 @@
   "mine": true,
   "first_seen": "2026-11-26",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "3d48d38a6784": {
   "title": "[시흥소명학교] 2027학년도 강사 (사회) 모집 안내",
@@ -808,7 +808,7 @@
   "mine": false,
   "first_seen": "2026-11-26",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "9c7591f31748": {
   "title": "입시미술학원 애니메이션파트 강사 구인 (인천)",
@@ -952,7 +952,7 @@
   "mine": false,
   "first_seen": "2026-11-26",
   "last_seen": "2026-12-01",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "97f4c6ee7773": {
   "title": "💕유아기관 출강 강사 모집 [고양, 파주, 시흥,..",
@@ -1070,7 +1070,7 @@
   "mine": false,
   "first_seen": "2026-11-26",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "7059e202fb30": {
   "title": "구월필아트 미술학원에서 파트강사님을 구합니다.",
@@ -1215,7 +1215,7 @@
   "mine": false,
   "first_seen": "2026-11-26",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "0ebf94748c56": {
   "title": "[늘봄 기타>기타] 2027학년도 초등돌봄교실 특기적성 프로그램 외부강사 채용공고",
@@ -1320,7 +1320,7 @@
   "mine": false,
   "first_seen": "2026-11-27",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "d819a53d8278": {
   "title": "[시흥시] 소래고등학교 계약제 교원(시간강사) 채용공고(미술-7시간)",
@@ -1428,13 +1428,13 @@
   "title": "2027년 주안노인문화센터 노년사회화교육 및 예술봉사단 강사 채용 공고",
   "org": "인천 사회복지기관",
   "via": "인천사회복지사협회 구인정보",
-  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=24955&page=1&code=jobinfo#sub_bbs",
-  "posted": "2026-11-27",
+  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=24955&page=2&code=jobinfo#sub_bbs",
+  "posted": "2026-12-03",
   "deadline": "2026-12-12",
   "category": "주민자치·평생교육",
   "mine": false,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-03",
   "dl_checked": true
  },
  "d692ce6540c9": {
@@ -1561,7 +1561,7 @@
   "mine": false,
   "first_seen": "2026-11-30",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "51275e009f24": {
   "title": "2027년 제2회 검단근로자복합문화센터 평생교육 프로그램 위탁강사 모집공고",
@@ -1610,7 +1610,7 @@
   "mine": false,
   "first_seen": "2026-12-01",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "cd057e2f1c09": {
   "title": "[부천시] 옥길산들초등학교 2027학년도 초등돌봄교실 특기적성 강사 모집",
@@ -1661,7 +1661,7 @@
   "mine": false,
   "first_seen": "2026-12-01",
   "last_seen": "2026-12-03",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "0a1e2ef5c4ca": {
   "title": "2027년도 남동구치매안심센터 프로그램 강사 모집 공고",
@@ -1674,7 +1674,7 @@
   "mine": false,
   "first_seen": "2026-12-01",
   "last_seen": "2026-12-01",
-  "dl_checked": true
+  "dl_checked": 2
  },
  "121dac9dca08": {
   "title": "[라잇띵] 어르신들과 함께 즐겨주실 밝고 에너지 넘치는 강사 채용합니다",
@@ -2156,7 +2156,7 @@
   "deadline": null,
   "category": "학교·방과후",
   "mine": false,
-  "dl_checked": true,
+  "dl_checked": 2,
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03"
  },
