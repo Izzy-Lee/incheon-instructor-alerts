@@ -1,9 +1,11 @@
 {
- "updated": "2026-12-03 11:18",
+ "updated": "2026-12-03 19:02",
  "watch": [
   "ifac-notice",
   "ifac-support",
-  "itp"
+  "ito",
+  "itp",
+  "tourbiz"
  ],
  "events": [
   {
@@ -44,13 +46,7 @@
      "source_id": "tourbiz"
     }
    ],
-   "status": "공고 떴음",
-   "actual": {
-    "title": "2027년 인천관광기업지원센터 입주기업 모집 공고",
-    "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1149&bcd=notice",
-    "deadline": null,
-    "found": "2026-11-26"
-   }
+   "status": "예고"
   },
   {
    "key": "인천관광기업지원센터신규입주기업",
@@ -70,13 +66,7 @@
      "source_id": "ito"
     }
    ],
-   "status": "공고 떴음",
-   "actual": {
-    "title": "2027년 인천관광기업지원센터 입주기업 모집 공고",
-    "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1149&bcd=notice",
-    "deadline": null,
-    "found": "2026-11-26"
-   }
+   "status": "예고"
   },
   {
    "key": "공상주단체육성지원사업참여공",
@@ -124,7 +114,7 @@
    "actual": {
     "title": "2027 공연장상주단체 육성지원사업 공모 공고",
     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-    "deadline": null,
+    "deadline": "2026-12-09",
     "found": "2026-11-26"
    }
   },
@@ -158,7 +148,7 @@
    "actual": {
     "title": "2027 예술창작지원사업 공모 공고 (설명회 11.27. / 접수 12.1.~23.)",
     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-    "deadline": null,
+    "deadline": "2026-12-09",
     "found": "2026-11-26"
    }
   },
@@ -208,7 +198,7 @@
    "actual": {
     "title": "2027 공연장상주단체 육성지원사업 공모 공고",
     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-    "deadline": null,
+    "deadline": "2026-12-09",
     "found": "2026-11-26"
    }
   },

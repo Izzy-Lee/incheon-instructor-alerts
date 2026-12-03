@@ -10,7 +10,8 @@
   "category": "디자인·브랜드·홍보물",
   "mine": true,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-03",
+  "dl_checked": true
  },
  "55042c0a4234": {
   "title": "[협상에 의한 계약]원주시립미술관 MI 개발 및 사이니지 디자인 설계 용역",
@@ -23,7 +24,8 @@
   "category": "전국 (지역제한 확인)",
   "mine": false,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-03",
+  "dl_checked": true
  },
  "467406fc2bbb": {
   "title": "[재공고] 운리단길 골목상권 브랜드 및 캐릭터 개발 용역",
@@ -36,7 +38,8 @@
   "category": "전국 (지역제한 확인)",
   "mine": false,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-03",
+  "dl_checked": true
  },
  "28dc17e9532e": {
   "title": "(유망골목상권)상대원1동 해피마을 브랜드 및 굿즈제작 용역(협상에의한계약)",
@@ -49,7 +52,8 @@
   "category": "전국 (지역제한 확인)",
   "mine": false,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-03",
+  "dl_checked": true
  },
  "750222c75281": {
   "title": "한양사이버대학교 캐릭터 홍보물 제작 (캐릭터 봉제 인형, 피규어 키링)",
@@ -62,7 +66,8 @@
   "category": "전국 (지역제한 확인)",
   "mine": false,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-03",
+  "dl_checked": true
  },
  "d9d7ecfc1203": {
   "title": "박인환 문학 굿즈 개발 제작 및 유통 활성화 용역",
@@ -75,7 +80,8 @@
   "category": "전국 (지역제한 확인)",
   "mine": false,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-03",
+  "dl_checked": true
  },
  "b5776bad4bbc": {
   "title": "2027년 국립현대미술관 국문뉴스레터 《뮤클리》제작(재공고)",
@@ -387,7 +393,8 @@
   "category": "교육·체험·문화예술",
   "mine": true,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-03",
+  "dl_checked": true
  },
  "36439cd3ff0f": {
   "title": "2027학년도 유현초 수익자 방과후프로그램 운영용역 2단계(규격,가격분리동시)입찰공고",
@@ -517,7 +524,8 @@
   "category": "전국 (지역제한 확인)",
   "mine": false,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-03",
+  "dl_checked": true
  },
  "962244e87ac4": {
   "title": "서울시립 미술아카이브 전시실 항온항습기 구매설치",
@@ -646,6 +654,33 @@
   "deadline": "2027-01-12",
   "category": "교육·체험·문화예술",
   "mine": true,
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ "ca91860296cd": {
+  "title": "[예술체육대학 디자인학부] 교육용 기자재(레이저커팅기) 구입",
+  "org": "인천대학교",
+  "kind": "물품 · 4,454만원 · 인천·근교",
+  "via": "나라장터 입찰공고",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877848&bidPbancOrd=000",
+  "posted": "2026-12-03",
+  "deadline": "2026-12-09",
+  "category": "디자인·브랜드·홍보물",
+  "mine": true,
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ "477c3d3c9bfd": {
+  "title": "[긴급]2026 순천 IP 활용 프리미엄 굿즈 공모전 대행 용역(협상계약)",
+  "org": "전남광주통합특별시 순천시",
+  "kind": "일반용역 · 18,181만원 · 전국",
+  "via": "나라장터 입찰공고",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878321&bidPbancOrd=000",
+  "posted": "2026-12-03",
+  "deadline": null,
+  "category": "전국 (지역제한 확인)",
+  "mine": false,
+  "dl_checked": true,
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03"
  }

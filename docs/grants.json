@@ -1,11 +1,41 @@
 {
- "updated": "2026-12-03 11:18",
+ "updated": "2026-12-03 18:57",
  "status": [
+  {
+   "name": "인천관광공사 공지사항",
+   "ok": true,
+   "total": 10,
+   "hits": 2
+  },
+  {
+   "name": "인천콘텐츠코리아랩 공지",
+   "ok": true,
+   "total": 12,
+   "hits": 0
+  },
   {
    "name": "인천테크노파크 지원사업",
    "ok": true,
    "total": 10,
    "hits": 3
+  },
+  {
+   "name": "드림파크문화재단 알림마당",
+   "ok": true,
+   "total": 14,
+   "hits": 0
+  },
+  {
+   "name": "인천관광기업지원센터 공지",
+   "ok": true,
+   "total": 14,
+   "hits": 1
+  },
+  {
+   "name": "K-Startup 모집중 공고",
+   "ok": true,
+   "total": 39,
+   "hits": 13
   },
   {
    "name": "인천문화재단 재단소식",
@@ -18,9 +48,98 @@
    "ok": true,
    "total": 13,
    "hits": 4
+  },
+  {
+   "name": "인천문화재단 타 기관 지원사업",
+   "ok": true,
+   "total": 10,
+   "hits": 4
+  },
+  {
+   "name": "미추홀구립도서관 공지",
+   "ok": true,
+   "total": 10,
+   "hits": 3
+  },
+  {
+   "name": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
+   "ok": true,
+   "total": 7,
+   "hits": 0
+  },
+  {
+   "name": "인천시설공단 새소식",
+   "ok": true,
+   "total": 55,
+   "hits": 0
   }
  ],
  "postings": [
+  {
+   "title": "2027 꿈의 예술단(스튜디오) ‘미추홀’ 예술가 공개모집 주안영상미디어센터 교육사업팀",
+   "org": "인천 문화기관",
+   "via": "인천문화재단 타 기관 지원사업",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367",
+   "posted": "2026-11-25",
+   "deadline": "2026-11-25",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "2027 꿈의 극단 ‘부평’ 창작인력 모집 공고 부평구문화재단",
+   "org": "인천 문화기관",
+   "via": "인천문화재단 타 기관 지원사업",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367",
+   "posted": "2026-11-13",
+   "deadline": "2026-11-25",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "2027 가온갤러리 전시 공모 신청 안내 인천광역시교육청학생교육문화회관",
+   "org": "인천 문화기관",
+   "via": "인천문화재단 타 기관 지원사업",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367",
+   "posted": "2026-11-05",
+   "deadline": "2026-11-25",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "[부평구문화재단] 관객 맞춤형 콘텐츠 공동개발 예술단체 공모 (재)인천광역시부평구문화재단",
+   "org": "인천 문화기관",
+   "via": "인천문화재단 타 기관 지원사업",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367",
+   "posted": "2026-11-04",
+   "deadline": "2026-11-25",
+   "category": "디자인·상품·콘텐츠",
+   "mine": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "2027년 1인 창조기업 지원센터 상반기 입주기업 1차 모집 공고",
+   "org": "인천테크노파크",
+   "via": "인천테크노파크 지원사업",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13",
+   "posted": "2026-11-09",
+   "deadline": "2026-12-01",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
   {
    "title": "[한양대학교] AI 창업 인사이트 특강 참가자 모집(12/2(수) 18:00)",
    "org": "K-Startup",
@@ -32,6 +151,19 @@
    "mine": false,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-01"
+  },
+  {
+   "title": "2026년 인천 연구장비 공동활용 지원사업 (연장공고)",
+   "org": "인천테크노파크",
+   "via": "인천테크노파크 지원사업",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-01",
+   "category": "기타",
+   "mine": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
   },
   {
    "title": "2026년 시흥 R-AI-S-E 워케이션 참가자 모집",
@@ -46,6 +178,45 @@
    "last_seen": "2026-12-02"
   },
   {
+   "title": "이랑 [안내] 2026 이랑도서관 12월 재능나눔프로그램 <크리스마스 마크라메 소품 만들기>접수안내",
+   "org": "미추홀구립도서관",
+   "via": "미추홀구립도서관 공지",
+   "url": "https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-03",
+   "category": "기타",
+   "mine": false,
+   "dl_checked": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "title": "쑥골 [안내] 쑥골 겨울방학 <놀이로 마음 성장, 사회정서 보드게임> 모집",
+   "org": "미추홀구립도서관",
+   "via": "미추홀구립도서관 공지",
+   "url": "https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-03",
+   "category": "기타",
+   "mine": false,
+   "dl_checked": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "title": "장사래 [안내] 2027년 장사래도서관 겨울방학특강 <호기심 팡팡! 과학실험실> 접수 안내",
+   "org": "미추홀구립도서관",
+   "via": "미추홀구립도서관 공지",
+   "url": "https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-03",
+   "category": "기타",
+   "mine": false,
+   "dl_checked": true,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "title": "2026년 한국외대 창업보육센터 입주기업 모집 공고",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -55,6 +226,18 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-11-27",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "title": "상지대학교 창업보육센터 12월 스타트업 역량강화 창업교육 참가자 모집",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179928",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-06",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
   {
@@ -310,6 +493,18 @@
    "last_seen": "2026-12-03"
   },
   {
+   "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 11,642",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-07",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "title": "2026년 하반기 양주시 스타트업 성장 지원센터 입주기업 모집",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -320,6 +515,123 @@
    "mine": false,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-03"
+  },
+  {
+   "title": "2027 예술창작지원사업 공모 공고 (설명회 11.27. / 접수 12.1.~23.)",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "posted": "2026-11-23",
+   "deadline": "2026-12-09",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "2027 공연장상주단체 육성지원사업 공모 공고",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "posted": "2026-11-23",
+   "deadline": "2026-12-09",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "2026년 12월 예술인 역량강화 교육 참여자 모집 안내",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "posted": "2026-11-17",
+   "deadline": "2026-12-09",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "2026 인천아트플랫폼 작가교환 프로그램(호주, 2027년) 참여 예술가 모집 공고",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "posted": "2026-11-26",
+   "deadline": "2026-12-09",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "2027년 공연장상주단체 육성지원사업 참여공연장 모집 연장 및 공연단체 공모 일정 사전 안내",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "posted": "2026-11-17",
+   "deadline": "2026-12-09",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "2026년 11월 예술인 역량강화 교육 참여자 모집 안내",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "posted": "2026-11-03",
+   "deadline": "2026-12-09",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "2027 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "posted": "2026-11-03",
+   "deadline": "2026-12-09",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "2026 유아 문화예술교육 지원사업 매개자 연수 <쉽고 빠른 세상에 불편한 만들기를 권하며> 신청 안내",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-09",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
+  },
+  {
+   "title": "제물포 정원사 연계 역량강화 워크숍 ③ <공간의 가치를 높이는 정리정돈의 기술> 일반 접수 안내",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-09",
+   "category": "기타",
+   "mine": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
+   "dl_checked": true
   },
   {
    "title": "[알파브라더스] 「2026 충청 스타트업 벤처포럼」 3회차-파트너링 참가 기업 모집",
@@ -343,6 +655,18 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-02",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "title": "2026년 국토교통 창업지원센터 입주기업 추가 모집공고",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179943",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-11",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-03",
    "last_seen": "2026-12-03"
   },
   {
@@ -384,7 +708,7 @@
   {
    "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
    "org": "인천테크노파크",
-   "via": "인천테크노파크 지원사업",
+   "via": "인천테크노파크 지원사업, K-Startup 모집중 공고",
    "url": "https://www.itp.or.kr/intro.asp?tmid=13",
    "posted": "2026-12-01",
    "deadline": "2026-12-21",
@@ -430,42 +754,6 @@
    "last_seen": "2026-12-03"
   },
   {
-   "title": "2027년 인천관광기업지원센터 입주기업 모집 공고",
-   "org": "인천관광공사",
-   "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1149&bcd=notice",
-   "posted": "2026-11-05",
-   "deadline": null,
-   "category": "관광·판로·마케팅",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "「Book적 Book적 in 송도컨벤시아」 인문학 강연 참가자 모집 (그림책으로 보는 인문학)",
-   "org": "인천관광공사",
-   "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1148&bcd=notice",
-   "posted": "2026-11-04",
-   "deadline": null,
-   "category": "관광·판로·마케팅",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "2027년 1인 창조기업 지원센터 상반기 입주기업 1차 모집 공고",
-   "org": "인천테크노파크",
-   "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13",
-   "posted": "2026-11-09",
-   "deadline": null,
-   "category": "여성·소상공인·기업",
-   "mine": false,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
    "title": "[환경디자인센터] 2026 산다락 복합문화센터 문화예술 프로그램 신청 안내(~10/23)",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
@@ -476,42 +764,6 @@
    "mine": true,
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-30"
-  },
-  {
-   "title": "2027 예술창작지원사업 공모 공고 (설명회 11.27. / 접수 12.1.~23.)",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-   "posted": "2026-11-23",
-   "deadline": null,
-   "category": "예술·창작·교육",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "2027 공연장상주단체 육성지원사업 공모 공고",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-   "posted": "2026-11-23",
-   "deadline": null,
-   "category": "예술·창작·교육",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "2026년 12월 예술인 역량강화 교육 참여자 모집 안내",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-   "posted": "2026-11-17",
-   "deadline": null,
-   "category": "예술·창작·교육",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
   },
   {
    "title": "제물포 정원사 연계 역량강화 워크숍 ② <인천 개항장 근대문화유산의 이해와 활용> 일반 접수 안내",
@@ -526,114 +778,6 @@
    "last_seen": "2026-11-27"
   },
   {
-   "title": "2026 인천아트플랫폼 작가교환 프로그램(호주, 2027년) 참여 예술가 모집 공고",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-   "posted": "2026-11-26",
-   "deadline": null,
-   "category": "예술·창작·교육",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "2027년 공연장상주단체 육성지원사업 참여공연장 모집 연장 및 공연단체 공모 일정 사전 안내",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-   "posted": "2026-11-17",
-   "deadline": null,
-   "category": "예술·창작·교육",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "2026년 11월 예술인 역량강화 교육 참여자 모집 안내",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-   "posted": "2026-11-03",
-   "deadline": null,
-   "category": "예술·창작·교육",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "2027 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-   "posted": "2026-11-03",
-   "deadline": null,
-   "category": "예술·창작·교육",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "2027 꿈의 예술단(스튜디오) ‘미추홀’ 예술가 공개모집 주안영상미디어센터 교육사업팀",
-   "org": "인천 문화기관",
-   "via": "인천문화재단 타 기관 지원사업",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367",
-   "posted": "2026-11-25",
-   "deadline": null,
-   "category": "예술·창작·교육",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "2027 꿈의 극단 ‘부평’ 창작인력 모집 공고 부평구문화재단",
-   "org": "인천 문화기관",
-   "via": "인천문화재단 타 기관 지원사업",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367",
-   "posted": "2026-11-13",
-   "deadline": null,
-   "category": "예술·창작·교육",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "2027 가온갤러리 전시 공모 신청 안내 인천광역시교육청학생교육문화회관",
-   "org": "인천 문화기관",
-   "via": "인천문화재단 타 기관 지원사업",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367",
-   "posted": "2026-11-05",
-   "deadline": null,
-   "category": "예술·창작·교육",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "[부평구문화재단] 관객 맞춤형 콘텐츠 공동개발 예술단체 공모 (재)인천광역시부평구문화재단",
-   "org": "인천 문화기관",
-   "via": "인천문화재단 타 기관 지원사업",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367",
-   "posted": "2026-11-04",
-   "deadline": null,
-   "category": "디자인·상품·콘텐츠",
-   "mine": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "2026년 인천 연구장비 공동활용 지원사업 (연장공고)",
-   "org": "인천테크노파크",
-   "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13",
-   "posted": "2026-11-30",
-   "deadline": null,
-   "category": "기타",
-   "mine": false,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-03"
-  },
-  {
    "title": "용비 [모집] [2026 수과학특화프로그램] 「찾아가는 천문대 겨울 별자리 알아보기」",
    "org": "미추홀구립도서관",
    "via": "미추홀구립도서관 공지",
@@ -644,30 +788,6 @@
    "mine": false,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01"
-  },
-  {
-   "title": "2026 유아 문화예술교육 지원사업 매개자 연수 <쉽고 빠른 세상에 불편한 만들기를 권하며> 신청 안내",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-   "posted": "2026-12-01",
-   "deadline": null,
-   "category": "예술·창작·교육",
-   "mine": true,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "제물포 정원사 연계 역량강화 워크숍 ③ <공간의 가치를 높이는 정리정돈의 기술> 일반 접수 안내",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "category": "기타",
-   "mine": false,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03"
   }
  ]
 }
