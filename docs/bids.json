@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04 06:15",
+ "updated": "2026-12-04 19:52",
  "status": [
   {
    "name": "나라장터 입찰공고",
    "ok": true,
-   "total": 541,
-   "hits": 44
+   "total": 546,
+   "hits": 48
   }
  ],
  "postings": [
@@ -75,6 +75,19 @@
    "last_seen": "2026-12-01"
   },
   {
+   "title": "2027년 서울공예박물관 보건관리 위탁 용역",
+   "org": "서울특별시 서울공예박물관",
+   "kind": "일반용역 · 949만원 · 전국 · 변경공고",
+   "via": "나라장터 입찰공고",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880026&bidPbancOrd=001",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-04",
+   "category": "전국 (지역제한 확인)",
+   "mine": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
    "title": "2027학년도 가현초 방과후 프로그램 운영 용역",
    "org": "경기도교육청 경기도김포교육지원청 가현초등학교",
    "kind": "일반용역 · 27,070만원 · 인천·근교",
@@ -124,6 +137,19 @@
    "category": "교육·체험·문화예술",
    "mine": true,
    "first_seen": "2026-12-01",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "2026년도 인천광역시의회 의정아카데미 우수소감문 책자 제작",
+   "org": "인천광역시 의회사무처",
+   "kind": "물품 · 345만원 · 인천·근교",
+   "via": "나라장터 입찰공고",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879560&bidPbancOrd=000",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-07",
+   "category": "디자인·브랜드·홍보물",
+   "mine": true,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -293,6 +319,32 @@
    "category": "방과후·늘봄 위탁운영",
    "mine": false,
    "first_seen": "2026-11-29",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "2027년 서울시립 사진미술관 전시장 관리 및 관람객 안내 운영 용역",
+   "org": "서울특별시 시립미술관",
+   "kind": "일반용역 · 48,529만원 · 전국",
+   "via": "나라장터 입찰공고",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880406&bidPbancOrd=000",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-10",
+   "category": "전국 (지역제한 확인)",
+   "mine": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "2027년 현대미술관 냉난방기 연료(LPG) 구매(단가계약)",
+   "org": "부산광역시 현대미술관",
+   "kind": "물품 · 12,039만원 · 전국",
+   "via": "나라장터 입찰공고",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876595&bidPbancOrd=000",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-10",
+   "category": "전국 (지역제한 확인)",
+   "mine": false,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
@@ -501,6 +553,19 @@
    "category": "교육·체험·문화예술",
    "mine": true,
    "first_seen": "2026-12-02",
+   "last_seen": "2026-12-04"
+  },
+  {
+   "title": "2027년 부산현대미술관 전시장 관리용역",
+   "org": "부산광역시 현대미술관",
+   "kind": "일반용역 · 57,494만원 · 전국",
+   "via": "나라장터 입찰공고",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875028&bidPbancOrd=000",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-15",
+   "category": "전국 (지역제한 확인)",
+   "mine": false,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   },
   {
