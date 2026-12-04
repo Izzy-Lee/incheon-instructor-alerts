@@ -150,7 +150,7 @@ function setMark(p, state) {
   else delete marks[k];
   saveMarks(); pushMark(k);
   lastUndo = () => { if (prev) marks[k] = prev; else delete marks[k]; saveMarks(); pushMark(k); render(); };
-  toast(state === 'plan' ? (prev?.state === 'applied' || prev?.state === 'hold' ? '지원예정으로 되돌렸어요' : API ? '지원예정에 넣었어요 · 첨부는 1시간 안에 드라이브로 저장돼요' : '지원예정에 넣었어요') : state === 'applied' ? '지원완료로 옮겼어요 ✅' : state === 'hold' ? '지원보류로 옮겼어요 ⏸ (첨부는 그대로 저장돼요)' : state === 'hidden' ? '숨겼어요 · 같은 공고가 다시 올라와도 자동으로 숨겨요' : state === 'shown' ? '다시 보이게 했어요' : '표시를 지웠어요', true);
+  toast(state === 'plan' ? (prev?.state === 'applied' || prev?.state === 'hold' ? '지원예정으로 되돌렸어요' : API ? '⭐ 지원예정 탭으로 옮겼어요 · 첨부는 1시간 안에 드라이브로 저장돼요' : '⭐ 지원예정 탭으로 옮겼어요') : state === 'applied' ? '지원완료로 옮겼어요 ✅' : state === 'hold' ? '지원보류로 옮겼어요 ⏸ (첨부는 그대로 저장돼요)' : state === 'hidden' ? '숨겼어요 · 같은 공고가 다시 올라와도 자동으로 숨겨요' : state === 'shown' ? '다시 보이게 했어요' : '표시를 지웠어요', true);
   render();
 }
 function fileInfo(m) {
@@ -175,22 +175,24 @@ const coreOf = t => String(t || '')
 let hiddenCores = new Map();
 function refreshHiddenCores() {
   hiddenCores = new Map();
-  Object.values(marks).forEach(m => { if (m && m.state === 'hidden' && m.title) { const c = coreOf(m.title); if (c.length >= 6 && !hiddenCores.has(c)) hiddenCores.set(c, m.title); } });
+  Object.values(marks).forEach(m => { if (m && ['hidden', 'plan', 'hold', 'applied'].includes(m.state) && m.title) { const c = coreOf(m.title); if (c.length >= 6 && (!hiddenCores.has(c) || m.state !== 'hidden')) hiddenCores.set(c, {title: m.title, state: m.state}); } });
 }
-function autoHiddenBy(p) { const m = marks[keyOf(p)]; if (m && m.state) return ''; const c = coreOf(p.title); return c.length >= 6 ? (hiddenCores.get(c) || '') : ''; }
-function stateOf(p) { const s = marks[keyOf(p)]?.state || ''; if (s === 'shown') return ''; if (s) return s; return autoHiddenBy(p) ? 'hidden' : ''; }
+function autoMatch(p) { const m = marks[keyOf(p)]; if (m && m.state) return null; const c = coreOf(p.title); return c.length >= 6 ? (hiddenCores.get(c) || null) : null; }
+function autoHiddenBy(p) { const a = autoMatch(p); return a && a.state === 'hidden' ? a.title : ''; }
+// 이미 지원예정·보류·완료로 표시한 공고와 같은 공고는 '같은 공고(dup)'로 보고 목록에 다시 띄우지 않음
+function stateOf(p) { const s = marks[keyOf(p)]?.state || ''; if (s === 'shown') return ''; if (s) return s; const a = autoMatch(p); return a ? (a.state === 'hidden' ? 'hidden' : 'dup') : ''; }
 
 function render() {
   refreshHiddenCores();
   const q = $('#q').value.trim();
   const counts = {open: 0, plan: 0, applied: 0, hold: 0, hidden: 0};
   all.forEach(p => { const s = stateOf(p);
-    if (s === 'hidden') counts.hidden++; else if (s === 'applied') counts.applied++; else if (s === 'hold') counts.hold++; else if (!p.ghost) { counts.open++; if (s === 'plan') counts.plan++; } else if (s === 'plan') counts.plan++; });
+    if (s === 'hidden') counts.hidden++; else if (s === 'applied') counts.applied++; else if (s === 'hold') counts.hold++; else if (s === 'plan') counts.plan++; else if (s !== 'dup' && !p.ghost) counts.open++; });
   $('#nOpen').textContent = counts.open; $('#nPlan').textContent = counts.plan; $('#nApplied').textContent = counts.applied; $('#nHold').textContent = counts.hold; $('#nHidden').textContent = counts.hidden;
 
   const rows = all.filter(p => {
     const s = stateOf(p);
-    if (view === 'open' && (s === 'hidden' || s === 'applied' || s === 'hold' || p.ghost)) return false;
+    if (view === 'open' && (s === 'hidden' || s === 'applied' || s === 'hold' || s === 'plan' || s === 'dup' || p.ghost)) return false;
     if (view === 'plan' && s !== 'plan') return false;
     if (view === 'applied' && s !== 'applied') return false;
     if (view === 'hold' && s !== 'hold') return false;
