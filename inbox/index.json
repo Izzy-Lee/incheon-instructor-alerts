@@ -54,18 +54,18 @@
   "title": "2027년 제2회 검단근로자복합문화센터 평생교육 프로그램 위탁강사 모집공고",
   "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=139032",
   "folderName": "2026-12-03 인천시설공단 - 2027년 제2회 검단근로자복합문화센터 평생교육 프로그램 위탁강사 모집공고",
-  "tries": 5,
-  "at": "2026-12-05 04:25",
+  "tries": 6,
+  "at": "2026-12-05 11:04",
   "status": "failed",
-  "note": "HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /jobs/main/recruit/public/view.do?rcrut_info_sn=139032 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x7dc8175236b0>, 'Connection to www.incheon.go.kr timed out. (connect "
+  "note": "첨부파일을 못 찾음 (페이지 1,403자, 제목 '일자리플랫폼')"
  },
  "1928ad138676": {
   "key": "2027년초등방과후프로그램운영담당자모집",
   "title": "2027년 초등 방과후 프로그램 운영 담당자 모집",
   "url": "https://zighang.com/recruitment/16832218-deb7-4ec4-8e32-3f0dd80bb392",
   "folderName": "2026-12-31 아이젠테크 - 2027년 초등 방과후 프로그램 운영 담당자 모집",
-  "tries": 5,
-  "at": "2026-12-05 04:27",
+  "tries": 6,
+  "at": "2026-12-05 11:04",
   "status": "failed",
   "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/16832218-deb7-4ec4-8e32-3f0dd80bb392"
  },
@@ -74,8 +74,8 @@
   "title": "2027년도 남동구치매안심센터 프로그램 강사 모집 공고",
   "url": "https://www.namdong.go.kr/main/eminwon/eminwonJobDetail.do?mgt_no=72872",
   "folderName": "2026-12-07 남동구 - 2027년도 남동구치매안심센터 프로그램 강사 모집 공고",
-  "tries": 4,
-  "at": "2026-12-05 04:27",
+  "tries": 5,
+  "at": "2026-12-05 11:04",
   "status": "failed",
   "note": "첨부파일을 못 찾음 (페이지 467자, 제목 '남동구청')"
  },
@@ -84,8 +84,8 @@
   "title": "[늘봄 기타>기타] 2027 돌봄교실 특별활동 (미술활동) 강사 모집",
   "url": "https://neulbomhub.kosac.re.kr/hmpg/prpb/papr/paprDetail.do?prgrm_pbanc_mng_no=5BF02682EDF211F1BFA8F220EF1D716C",
   "folderName": "2026-12-08 인천간재울초등학교 (인천광역시 서부) - [늘봄 기타>기타] 2027 돌봄교실 특별활동 (미술활동) 강사 모집",
-  "tries": 4,
-  "at": "2026-12-05 04:27",
+  "tries": 5,
+  "at": "2026-12-05 11:05",
   "status": "failed",
   "note": "첨부파일을 못 찾음 (페이지 36,701자, 제목 '학교별 요청 공고 - 프로그램 요청하기  - 늘봄허브')"
  },
@@ -94,8 +94,8 @@
   "title": "[늘봄 기타>기타] 2026 돌봄교실 겨울방학 (미술) 강사 모집",
   "url": "https://neulbomhub.kosac.re.kr/hmpg/prpb/papr/paprDetail.do?prgrm_pbanc_mng_no=0A5905DDEDEE11F1BFA8F220EF1D716C",
   "folderName": "2026-12-08 인천간재울초등학교 (인천광역시 서부) - [늘봄 기타>기타] 2026 돌봄교실 겨울방학 (미술) 강사 모집",
-  "tries": 4,
-  "at": "2026-12-05 04:28",
+  "tries": 5,
+  "at": "2026-12-05 11:05",
   "status": "failed",
   "note": "첨부파일을 못 찾음 (페이지 36,589자, 제목 '학교별 요청 공고 - 프로그램 요청하기  - 늘봄허브')"
  },
@@ -104,78 +104,116 @@
   "title": "[12.2.~12.8.]2027년 정규 프로그램 강사 공개 모집",
   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390100",
   "folderName": "2026-12-08 인천광역시교육청평생학습관 - [12.2.~12.8.]2027년 정규 프로그램 강사 공개 모집",
-  "tries": 4,
-  "at": "2026-12-05 04:28",
+  "tries": 5,
+  "at": "2026-12-05 11:06",
   "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 77자, 제목 '-')"
+  "note": "첨부파일을 못 찾음 (페이지 226,080자, 제목 '공고 < 채용공고 < 채용 < 채용/시험 | 인천광역시교육청')"
  },
  "86185a100551": {
   "key": "2027학년도초등방과후돌봄개인위탁외부강사모집공고",
   "title": "2027학년도 초등 방과후·돌봄 개인위탁 외부강사 모집 공고",
   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390724",
   "folderName": "2026-12-07 인천용유초등학교 - 2027학년도 초등 방과후·돌봄 개인위탁 외부강사 모집 공고",
-  "tries": 1,
-  "at": "2026-12-05 04:29",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 77자, 제목 '-')"
+  "tries": 2,
+  "at": "2026-12-05 11:07",
+  "files": [
+   {
+    "stored": "1.pdf",
+    "name": "2027학년도 인천용유초등학교 초등 방과후돌봄 개인위탁 외부강사 모집 공고.pdf"
+   },
+   {
+    "stored": "2.hwpx",
+    "name": "2027학년도 인천용유초등학교 초등 방과후돌봄 개인위탁 외부강사 지원서 양식.hwpx"
+   }
+  ],
+  "status": "ready",
+  "note": ""
  },
  "49b78603633c": {
   "key": "2027학년도초등돌봄교실특기적성프로그램외부강사모집",
   "title": "2027학년도 초등돌봄교실 특기적성 프로그램 외부강사 모집",
   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390726",
   "folderName": "2026-12-09 인천장수초등학교 - 2027학년도 초등돌봄교실 특기적성 프로그램 외부강사 모집",
-  "tries": 1,
-  "at": "2026-12-05 04:30",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 77자, 제목 '-')"
+  "tries": 2,
+  "at": "2026-12-05 11:07",
+  "files": [
+   {
+    "stored": "1.hwp",
+    "name": "2027학년도 초등돌봄교실 특기적성 프로그램 외부강사 모집 공고(게시용).hwp"
+   }
+  ],
+  "status": "ready",
+  "note": ""
  },
  "44ade62fd57c": {
   "key": "동부2027지역연계초등방과후돌봄개인위탁외부강사모집공고정정",
   "title": "[동부]2027 지역연계 초등 방과후·돌봄 개인위탁 외부강사 모집 공고(정정)",
   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390402",
   "folderName": "2026-12-10 인천광역시동부교육지원청 - [동부]2027 지역연계 초등 방과후·돌봄 개인위탁 외부강사 모집 공고(정정)",
-  "tries": 1,
-  "at": "2026-12-05 04:30",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 77자, 제목 '-')"
+  "tries": 2,
+  "at": "2026-12-05 11:07",
+  "files": [
+   {
+    "stored": "1.hwpx",
+    "name": "2027 지역연계 초등 방과후·돌봄 프로그램 운영 개인위탁 외부강사 모집 공고(정정).hwpx"
+   },
+   {
+    "stored": "2.xlsx",
+    "name": "2027 지역연계 초등 방과후·돌봄 프로그램 운영 개인위탁 외부강사 모집 세부내역(정정).xlsx"
+   }
+  ],
+  "status": "ready",
+  "note": ""
  },
  "681393874245": {
   "key": "2027학년도초등돌봄교실특기적성교육프로그램개인위탁외부강사선정공고",
   "title": "2027학년도 초등돌봄교실 특기적성교육 프로그램 개인위탁 외부강사 선정 공고",
   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390702",
   "folderName": "2026-12-11 인천완정초등학교 - 2027학년도 초등돌봄교실 특기적성교육 프로그램 개인위탁 외부강사 선정 공고",
-  "tries": 1,
-  "at": "2026-12-05 04:31",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 77자, 제목 '-')"
+  "tries": 2,
+  "at": "2026-12-05 11:07",
+  "files": [
+   {
+    "stored": "1.hwp",
+    "name": "2027학년도 특기적성교육 프로그램 개인위탁 외부강사 선정 공고.hwp"
+   }
+  ],
+  "status": "ready",
+  "note": ""
  },
  "ad78fd7bbb18": {
   "key": "2027학년도초등방과후돌봄특기적성프로그램강사모집공고",
   "title": "2027학년도 초등방과후.돌봄특기적성 프로그램 강사 모집 공고",
   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390678",
   "folderName": "2026-12-11 인천만석초등학교 - 2027학년도 초등방과후.돌봄특기적성 프로그램 강사 모집 공고",
-  "tries": 1,
-  "at": "2026-12-05 04:31",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 77자, 제목 '-')"
+  "tries": 2,
+  "at": "2026-12-05 11:07",
+  "files": [
+   {
+    "stored": "1.hwp",
+    "name": "2027학년도방과후.돌봄(오후돌봄교실)특기적성프로그램강사모집 공고문.hwp"
+   }
+  ],
+  "status": "ready",
+  "note": ""
  },
  "4182e447424f": {
   "key": "2027년관교노인복지관평생교육프로그램강사채용",
   "title": "2027년 관교노인복지관 평생교육 프로그램 강사 채용",
   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25027&page=1&code=jobinfo#sub_bbs",
   "folderName": "2026-12-21 인천 사회복지기관 - 2027년 관교노인복지관 평생교육 프로그램 강사 채용",
-  "tries": 1,
-  "at": "2026-12-05 04:32",
+  "tries": 2,
+  "at": "2026-12-05 11:07",
   "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 28,356자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
+  "note": "첨부파일을 못 찾음 (페이지 28,357자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
  },
  "6f5da908a3f7": {
   "key": "2027년관교노인복지관평생교육프로그램강사채용모집",
   "title": "2027년 관교노인복지관 평생교육 프로그램 강사 채용 모집",
   "url": "https://zighang.com/recruitment/a6ad5c8b-ec38-4071-b471-fb8ba2a24ac0",
   "folderName": "2026-12-21 관교노인복지관 - 2027년 관교노인복지관 평생교육 프로그램 강사 채용 모집",
-  "tries": 1,
-  "at": "2026-12-05 04:32",
+  "tries": 2,
+  "at": "2026-12-05 11:07",
   "status": "failed",
   "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/a6ad5c8b-ec38-4071-b471-fb8ba2a24ac0"
  }
