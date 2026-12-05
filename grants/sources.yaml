@@ -96,3 +96,40 @@
   type: links
   url: https://www.insiseol.or.kr/main/notice/news.jsp
   exclude: [자전거, 이용안내, 이용 안내, 운영 안내, 체험, 수강생, 독서, 행정예고, 카드뉴스, 합격자, 채용, 그늘막, 화장, 평가위원, 휴관, 공사, 주차, 결과]   # 시설 이용·민원 소식은 빼고 모집·공모만
+
+- id: bizok
+  name: 인천 비즈오케이 기업지원사업
+  org: 인천광역시 비즈OK
+  type: links
+  url: https://bizok.incheon.go.kr/open_content/support.do?act=list&pgno=1
+  urls:
+    - https://bizok.incheon.go.kr/open_content/support.do?act=list&pgno=1
+    - https://bizok.incheon.go.kr/open_content/support.do?act=list&pgno=2
+    - https://bizok.incheon.go.kr/open_content/support.do?act=list&pgno=3
+
+- id: bizinfo-incheon
+  name: 기업마당 지원사업 (인천)
+  org: 기업마당
+  type: links
+  url: https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?schAreaDetailCodes=6280000&cpage=1
+  urls:   # 지역=인천 필터, 접수 중인 공고
+    - https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?schAreaDetailCodes=6280000&cpage=1
+    - https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?schAreaDetailCodes=6280000&cpage=2
+    - https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?schAreaDetailCodes=6280000&cpage=3
+    - https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?schAreaDetailCodes=6280000&cpage=4
+  exclude: [어촌, 어업, 어업인, 수산, 농업, 농산물, 축산, 직불, 직접지불, 건강검진, 특례보증, 저온저장]
+
+- id: idsc
+  name: 인천디자인지원센터 사업공고
+  org: 인천디자인지원센터
+  type: links
+  url: https://idsc.kr/_NBoard/board.php?bo_table=business
+  urls:
+    - https://idsc.kr/_NBoard/board.php?bo_table=business    # 사업고시/공고
+    - https://idsc.kr/_NBoard/board.php?bo_table=business2   # 유관사업 고시/공고
+
+- id: kcdf
+  name: 한국공예디자인문화진흥원 사업공모
+  org: 한국공예디자인문화진흥원
+  type: links
+  url: https://www.kcdf.or.kr/brd/board/337/L/menu/284

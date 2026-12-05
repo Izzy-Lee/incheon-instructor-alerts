@@ -34,6 +34,7 @@ SHORT_DATE_RE = re.compile(r"(?<![\d.])(\d{2})[-.](\d{2})[-.](\d{2})(?![\d.])") 
 RANGE_RE = re.compile(
     r"(20\d\d\s*[-./]\s*\d{1,2}\s*[-./]\s*\d{1,2})\s*[~∼-]\s*(20\d\d\s*[-./]\s*\d{1,2}\s*[-./]\s*\d{1,2})"
 )
+RANGE2_RE = re.compile(r"(?<![\d.])(\d{2}[-.]\d{2}[-.]\d{2})\s*[~∼]\s*(\d{2}[-.]\d{2}[-.]\d{2})(?![\d.])")  # 26-11-10~26-12-10
 WEEK = "월화수목금토일"
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
@@ -204,7 +205,7 @@ def _parse_links_page(src, seen):
         if key in seen:
             continue
         seen.add(key)
-        rng = RANGE_RE.search(row_text)
+        rng = RANGE_RE.search(row_text) or RANGE2_RE.search(row_text)
         dates = [d for d in (to_date(x.group(0)) for x in DATE_RE.finditer(row_text)) if d] or [
             d for d in (to_date(x.group(0)) for x in SHORT_DATE_RE.finditer(row_text)) if d
         ]
