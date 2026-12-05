@@ -238,3 +238,18 @@
   urls:
     - https://www.insiseol.or.kr/main/notice/job2.jsp   # 기간제근로자 채용공고 (강사·프로그램 운영 인력이 주로 여기)
     - https://www.insiseol.or.kr/main/notice/job.jsp    # 직원 채용공고
+
+- id: itle
+  name: 인천인재평생교육진흥원 소식
+  org: 인천인재평생교육진흥원
+  type: links
+  url: https://itle.or.kr/user/board/list.do?bbs_id=bbs_18
+  urls:
+    - https://itle.or.kr/user/board/list.do?bbs_id=bbs_18   # 유관기관소식 (구별 평생학습관 강사 모집 홍보가 모임)
+    - https://itle.or.kr/user/board/list.do?bbs_id=bbs_1    # 공지사항
+
+- id: yeongjong-edu
+  name: 영종구 교육포털 공지
+  org: 영종구
+  type: links
+  url: https://edu.yeongjong.go.kr/open/notice.jsp
