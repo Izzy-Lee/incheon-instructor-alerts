@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 02:24",
+ "updated": "2026-12-05 12:03",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
@@ -166,8 +166,8 @@
   {
    "name": "직행 채용공고",
    "ok": true,
-   "total": 145,
-   "hits": 43
+   "total": 148,
+   "hits": 44
   },
   {
    "name": "늘봄허브 학교별 요청",
@@ -2362,6 +2362,19 @@
    "last_seen": "2026-12-01"
   },
   {
+   "title": "주간방과후 활동서비스 행정직원 모집",
+   "org": "김윤서심리운동발달센터",
+   "kind": "경영지원",
+   "via": "직행 채용공고",
+   "url": "https://zighang.com/recruitment/c880da23-d7a4-475d-8212-6930af38108b",
+   "posted": "2026-12-05",
+   "deadline": "2026-12-17",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "title": "2027년 혜윤뮤직 서울,경기지역 유아음악강사 정기채용 (오르프)",
    "org": "혜윤",
    "kind": "기타교육",
@@ -2906,6 +2919,20 @@
    "kind": "방과후_시간교사",
    "via": "직행 채용공고",
    "url": "https://zighang.com/recruitment/d616f3a9-e7ce-4029-af00-ac672cfdcf14",
+   "posted": "2026-12-05",
+   "deadline": null,
+   "category": "학교·방과후",
+   "mine": false,
+   "dl_checked": 2,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "2026년도 김포 걸포북변 인근 초등학교 방과후학교 코디네이터 모집(경력자우대) , 유사업종근무자 우대",
+   "org": "움터사회적협동조합",
+   "kind": "기타교육",
+   "via": "직행 채용공고",
+   "url": "https://zighang.com/recruitment/f9b04851-ac99-4b7c-a5bb-0a8356d466b7",
    "posted": "2026-12-05",
    "deadline": null,
    "category": "학교·방과후",

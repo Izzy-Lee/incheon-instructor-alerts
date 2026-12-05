@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 07:30",
+ "updated": "2026-12-05 12:07",
  "status": [
   {
    "name": "인천관광공사 공지사항",
@@ -8,16 +8,34 @@
    "hits": 2
   },
   {
+   "name": "인천콘텐츠코리아랩 공지",
+   "ok": true,
+   "total": 12,
+   "hits": 0
+  },
+  {
    "name": "인천테크노파크 지원사업",
    "ok": true,
    "total": 10,
    "hits": 2
   },
   {
+   "name": "드림파크문화재단 알림마당",
+   "ok": true,
+   "total": 14,
+   "hits": 0
+  },
+  {
    "name": "인천관광기업지원센터 공지",
    "ok": true,
    "total": 14,
    "hits": 1
+  },
+  {
+   "name": "K-Startup 모집중 공고",
+   "ok": true,
+   "total": 39,
+   "hits": 13
   },
   {
    "name": "인천문화재단 재단소식",
@@ -30,6 +48,30 @@
    "ok": true,
    "total": 13,
    "hits": 6
+  },
+  {
+   "name": "인천문화재단 타 기관 지원사업",
+   "ok": true,
+   "total": 10,
+   "hits": 4
+  },
+  {
+   "name": "미추홀구립도서관 공지",
+   "ok": true,
+   "total": 10,
+   "hits": 3
+  },
+  {
+   "name": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
+   "ok": true,
+   "total": 7,
+   "hits": 0
+  },
+  {
+   "name": "인천시설공단 새소식",
+   "ok": true,
+   "total": 55,
+   "hits": 0
   }
  ],
  "postings": [
@@ -549,6 +591,18 @@
    "last_seen": "2026-12-05"
   },
   {
+   "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 14,224",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-07",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "title": "2026년 하반기 양주시 스타트업 성장 지원센터 입주기업 모집",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -777,7 +831,7 @@
   {
    "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
    "org": "인천테크노파크",
-   "via": "인천테크노파크 지원사업",
+   "via": "인천테크노파크 지원사업, K-Startup 모집중 공고",
    "url": "https://www.itp.or.kr/intro.asp?tmid=13",
    "posted": "2026-12-01",
    "deadline": "2026-12-21",
