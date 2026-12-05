@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 12:07",
+ "updated": "2026-12-05 13:00",
  "status": [
   {
    "name": "인천관광공사 공지사항",
@@ -72,6 +72,30 @@
    "ok": true,
    "total": 55,
    "hits": 0
+  },
+  {
+   "name": "인천 비즈오케이 기업지원사업",
+   "ok": true,
+   "total": 36,
+   "hits": 0
+  },
+  {
+   "name": "기업마당 지원사업 (인천)",
+   "ok": true,
+   "total": 48,
+   "hits": 7
+  },
+  {
+   "name": "인천디자인지원센터 사업공고",
+   "ok": true,
+   "total": 25,
+   "hits": 1
+  },
+  {
+   "name": "한국공예디자인문화진흥원 사업공모",
+   "ok": true,
+   "total": 10,
+   "hits": 1
   }
  ],
  "postings": [
@@ -603,6 +627,18 @@
    "last_seen": "2026-12-05"
   },
   {
+   "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 14,284",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-07",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "title": "2026년 하반기 양주시 스타트업 성장 지원센터 입주기업 모집",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -781,6 +817,18 @@
    "last_seen": "2026-12-05"
   },
   {
+   "title": "2026 공공디자인 종합 라운드 참여자 모집",
+   "org": "한국공예디자인문화진흥원",
+   "via": "한국공예디자인문화진흥원 사업공모",
+   "url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284?brdType=R&thisPage=1&bbIdx=9266&brdCodeValue=",
+   "posted": "2026-11-23",
+   "deadline": "2026-12-11",
+   "category": "디자인·상품·콘텐츠",
+   "mine": true,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "title": "2026년 제2차 공간정보 창업지원센터 입주기업 모집공고",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -841,6 +889,18 @@
    "last_seen": "2026-12-05"
   },
   {
+   "title": "[인천] 인천스타트업파크 부스트 스타트업(MWC 2027) 참가기업 모집 공고",
+   "org": "기업마당",
+   "via": "기업마당 지원사업 (인천)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6280000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128218",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-21",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "title": "2027년 한국장학재단 창업기숙사 입주생 모집 안내",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -886,6 +946,54 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-02",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "2026년 하반기 인천 단체관광객 유치 인센티브제 운영 공고",
+   "org": "기업마당",
+   "via": "기업마당 지원사업 (인천)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=1&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6280000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000126743",
+   "posted": "2026-09-16",
+   "deadline": "2026-12-31",
+   "category": "관광·판로·마케팅",
+   "mine": true,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "[인천] 2026년 시제품제작 장비 (3D 프린팅) 공동활용 지원 공고",
+   "org": "기업마당",
+   "via": "기업마당 지원사업 (인천)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6280000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000120679",
+   "posted": "2026-04-01",
+   "deadline": "2026-12-31",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "2026년 유니버설디자인리빙랩 제품 사용성조사 장비 공동활용 지원안내 공고",
+   "org": "기업마당",
+   "via": "기업마당 지원사업 (인천)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6280000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000119272",
+   "posted": "2026-03-06",
+   "deadline": "2026-12-31",
+   "category": "디자인·상품·콘텐츠",
+   "mine": true,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "[인천] 2026년 가상융합산업 콘텐츠 제작 장비 임차지원 공고(인천 가상융합산업 혁신센터)",
+   "org": "기업마당",
+   "via": "기업마당 지원사업 (인천)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=4&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6280000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000117307",
+   "posted": "2026-01-23",
+   "deadline": "2026-12-31",
+   "category": "디자인·상품·콘텐츠",
+   "mine": true,
+   "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   }
  ]
