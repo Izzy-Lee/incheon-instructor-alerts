@@ -172,7 +172,9 @@ def parse_links(src):
 
 def _parse_links_page(src, seen):
     if src.get("post"):  # 목록을 POST로 불러오는 게시판 (예: 상공회의소)
-        r = session.post(src["post_url"], data=src["post"], timeout=20, headers={"Referer": src["url"]})
+        session.get(src["url"], timeout=20)  # 목록 페이지를 먼저 열어 세션을 받은 뒤
+        r = session.post(src["post_url"], data=src["post"], timeout=20,
+                         headers={"Referer": src["url"], "X-Requested-With": "XMLHttpRequest"})
         r.raise_for_status()
         html = r.text
     else:

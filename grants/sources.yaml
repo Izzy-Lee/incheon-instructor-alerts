@@ -157,9 +157,11 @@
   org: 국립박물관문화재단
   type: links
   url: https://www.nmf.or.kr/user/board/20180830162104393100_list.do
+  exclude: [스태프, 채용, 사칭, 설문, 결과, 합격, 대관, 휴관, 이용 안내]
 
 - id: kh
   name: 국가유산진흥원 공지 (K-Heritage 상품공모)
   org: 국가유산진흥원
   type: links
   url: https://www.kh.or.kr/brd/board/644/L/SITES/100/menu/371
+  exclude: [인턴십, 연습실, 공연, 지방자치단체, 채용, 이벤트, 만족도, 결과, 합격, 휴관, 관람]
