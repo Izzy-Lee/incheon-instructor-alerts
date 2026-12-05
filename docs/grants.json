@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 13:00",
+ "updated": "2026-12-05 13:23",
  "status": [
   {
    "name": "인천관광공사 공지사항",
@@ -96,6 +96,29 @@
    "ok": true,
    "total": 10,
    "hits": 1
+  },
+  {
+   "name": "인천소상공인종합지원센터 공지",
+   "ok": true,
+   "total": 23,
+   "hits": 1
+  },
+  {
+   "name": "인천상공회의소 정부지원사업",
+   "ok": false,
+   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://incheon.korcham.net/front/board/boardContentsList.do"
+  },
+  {
+   "name": "국립박물관문화재단 공지 (뮷즈 공모)",
+   "ok": true,
+   "total": 12,
+   "hits": 6
+  },
+  {
+   "name": "국가유산진흥원 공지 (K-Heritage 상품공모)",
+   "ok": true,
+   "total": 13,
+   "hits": 3
   }
  ],
  "postings": [
@@ -639,6 +662,18 @@
    "last_seen": "2026-12-05"
   },
   {
+   "title": "스타트업 찾아가는 법률상담회 in ComeUp 2026 참여기업 모집 스타트업법률지원 창업진흥원 조회 14,304",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-07",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "title": "2026년 하반기 양주시 스타트업 성장 지원센터 입주기업 모집",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -781,6 +816,19 @@
    "dl_checked": true
   },
   {
+   "title": "(직접일자리사업) 국가유산 산업 인턴십 지원 사업 - 2027년 인턴십 운영기관 공개모집 공고",
+   "org": "국가유산진흥원",
+   "via": "국가유산진흥원 공지 (K-Heritage 상품공모)",
+   "url": "https://www.kh.or.kr/brd/board/644/L/SITES/100/menu/371?brdType=R&thisPage=1&bbIdx=120048&searchField=&searchText=",
+   "posted": "2026-11-19",
+   "deadline": "2026-12-09",
+   "category": "기타",
+   "mine": false,
+   "dl_checked": 2,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
    "title": "[알파브라더스] 「2026 충청 스타트업 벤처포럼」 3회차-파트너링 참가 기업 모집",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -874,6 +922,32 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-04",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "2027년 상반기 국가무형유산전수교육관 유휴 예능연습실 활용 공고",
+   "org": "국가유산진흥원",
+   "via": "국가유산진흥원 공지 (K-Heritage 상품공모)",
+   "url": "https://www.kh.or.kr/brd/board/644/L/SITES/100/menu/371?brdType=R&thisPage=1&bbIdx=120151&searchField=&searchText=",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-18",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "dl_checked": 2,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05"
+  },
+  {
+   "title": "2027년 굿GOOD보러가자 공연 지방자치단체 공모 안내",
+   "org": "국가유산진흥원",
+   "via": "국가유산진흥원 공지 (K-Heritage 상품공모)",
+   "url": "https://www.kh.or.kr/brd/board/644/L/SITES/100/menu/371?brdType=R&thisPage=1&bbIdx=120128&searchField=&searchText=",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-20",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "dl_checked": 2,
+   "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
   {

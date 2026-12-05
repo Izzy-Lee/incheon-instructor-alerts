@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 13:05",
+ "updated": "2026-12-05 13:28",
  "watch": [
   "ifac-notice",
   "ifac-support",
@@ -619,6 +619,48 @@
    "who": "관내 창업 7년이내 인천시 6대 전략 사업분야 기업"
   },
   {
+   "key": "국가유산진흥원kheritage상품전",
+   "kind": "annual",
+   "name": "국가유산진흥원 K-Heritage 상품 공모전",
+   "org": "국가유산진흥원",
+   "date": "2027-02-01",
+   "plan_months": "2~4월",
+   "category": "디자인·상품·콘텐츠",
+   "mine": true,
+   "basis": [
+    {
+     "type": "매년 정기 공모",
+     "title": "국가유산진흥원 K-Heritage 상품 공모전",
+     "date": "매년 2~4월 · 궁궐·고궁박물관·인천공항 매장 입점",
+     "url": "https://www.kh.or.kr/brd/board/644/L/SITES/100/menu/371",
+     "via": "국가유산진흥원",
+     "source_id": "kh"
+    }
+   ],
+   "status": "예고"
+  },
+  {
+   "key": "kcdf우수문화상품k리본지정특화상품개발",
+   "kind": "annual",
+   "name": "KCDF 우수문화상품(K-리본) 지정·특화상품 개발 공모",
+   "org": "한국공예디자인문화진흥원",
+   "date": "2027-02-01",
+   "plan_months": "2월",
+   "category": "디자인·상품·콘텐츠",
+   "mine": true,
+   "basis": [
+    {
+     "type": "매년 정기 공모",
+     "title": "KCDF 우수문화상품(K-리본) 지정·특화상품 개발 공모",
+     "date": "매년 2월",
+     "url": "https://www.kcdf.or.kr/brd/board/337/L/menu/284",
+     "via": "한국공예디자인문화진흥원",
+     "source_id": "kcdf"
+    }
+   ],
+   "status": "예고"
+  },
+  {
    "key": "교육청연계인천바로알기현장체험학습참여체험공방",
    "kind": "history",
    "name": "교육청 연계 인천바로알기 현장체험학습 참여 체험공방 모집공고",
@@ -1065,6 +1107,35 @@
    ],
    "status": "예고",
    "who": "창업 7년 이내 기업(인천소재)"
+  },
+  {
+   "key": "국립박물관문화재단뮷즈",
+   "kind": "annual",
+   "name": "국립박물관문화재단 뮷즈 상반기 공모",
+   "org": "국립박물관문화재단",
+   "date": "2027-03-01",
+   "plan_months": "3월",
+   "category": "디자인·상품·콘텐츠",
+   "mine": true,
+   "basis": [
+    {
+     "type": "매년 정기 공모",
+     "title": "국립박물관문화재단 뮷즈 상반기 공모",
+     "date": "매년 3월 · 공예·생활소품·문구·패션잡화·어린이상품, 국내 제작 필수, 여성·창업기업 가산점",
+     "url": "https://www.nmf.or.kr/user/board/20180830162104393100_list.do",
+     "via": "국립박물관문화재단",
+     "source_id": "nmf"
+    },
+    {
+     "type": "매년 정기 공모",
+     "title": "국립박물관문화재단 뮷즈 하반기 공모",
+     "date": "매년 7~8월 · 공예·생활소품·문구·패션잡화·어린이상품, 국내 제작 필수",
+     "url": "https://www.nmf.or.kr/user/board/20180830162104393100_list.do",
+     "via": "국립박물관문화재단",
+     "source_id": "nmf"
+    }
+   ],
+   "status": "예고"
   },
   {
    "key": "해외단체관광객유치인센티브지원사업",
@@ -1747,6 +1818,27 @@
    "status": "예고"
   },
   {
+   "key": "대한민국관광전기념품부문",
+   "kind": "annual",
+   "name": "대한민국 관광공모전 기념품 부문",
+   "org": "한국관광공사",
+   "date": "2027-05-01",
+   "plan_months": "5월",
+   "category": "디자인·상품·콘텐츠",
+   "mine": true,
+   "basis": [
+    {
+     "type": "매년 정기 공모",
+     "title": "대한민국 관광공모전 기념품 부문",
+     "date": "매년 5월 · 30만원 이하 국내 생산 기념품, 법인 출품 가능",
+     "url": "https://kto.visitkorea.or.kr/kor/souvenir/main.kto",
+     "via": "한국관광공사",
+     "source_id": ""
+    }
+   ],
+   "status": "예고"
+  },
+  {
    "key": "인천기업경영지원센터혁신기업육성프로젝트인천형퍼스트펭귄지원프로그램",
    "kind": "history",
    "name": "인천기업경영지원센터 혁신기업 육성 프로젝트 2026년「인천형 퍼스트펭귄 지원 프로그램」참여기업 모집 공고",
@@ -1950,6 +2042,27 @@
      "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=3",
      "via": "인천관광기업지원센터 공지",
      "source_id": "tourbiz"
+    }
+   ],
+   "status": "예고"
+  },
+  {
+   "key": "국립농업박물관굿즈",
+   "kind": "annual",
+   "name": "국립농업박물관 굿즈 공모",
+   "org": "국립농업박물관",
+   "date": "2027-06-01",
+   "plan_months": "6~7월",
+   "category": "디자인·상품·콘텐츠",
+   "mine": true,
+   "basis": [
+    {
+     "type": "매년 정기 공모",
+     "title": "국립농업박물관 굿즈 공모",
+     "date": "매년 6~7월 · 소장유물 활용 굿즈, 선정 시 작품당 1,000만원 내 구매",
+     "url": "https://www.namuk.or.kr/bbs/kr/95/1870/artclView.do",
+     "via": "국립농업박물관",
+     "source_id": ""
     }
    ],
    "status": "예고"
@@ -2486,6 +2599,27 @@
      "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=1",
      "via": "인천관광기업지원센터 공지",
      "source_id": "tourbiz"
+    }
+   ],
+   "status": "예고"
+  },
+  {
+   "key": "인천관광기념품전",
+   "kind": "annual",
+   "name": "인천관광기념품 공모전",
+   "org": "인천광역시",
+   "date": "2027-09-01",
+   "plan_months": "9~10월",
+   "category": "관광·판로·마케팅",
+   "mine": true,
+   "basis": [
+    {
+     "type": "매년 정기 공모",
+     "title": "인천관광기념품 공모전",
+     "date": "매년 9~10월 · 인천 사업자 대상 10만원 이하 로컬 굿즈 (인천시 새소식 공고)",
+     "url": "https://www.incheon.go.kr/IC010101",
+     "via": "인천광역시",
+     "source_id": ""
     }
    ],
    "status": "예고"
