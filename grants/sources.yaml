@@ -143,14 +143,15 @@
     - https://www.insupport.or.kr/sub/?mcode=0404010000   # 공지사항 (강소 소공인·경영환경개선·판로)
     - https://www.insupport.or.kr/sub/?mcode=0404030000   # 사업 공고
 
-- id: korcham
-  name: 인천상공회의소 정부지원사업
-  org: 인천상공회의소
-  type: links
-  url: https://incheon.korcham.net/front/board/boardContentsListPage.do?boardId=51418
-  post_url: https://incheon.korcham.net/front/board/boardContentsList.do
-  post: {boardId: "51418", mode: W, delYn: N, readRat: A, boardCd: N, searchKey: A, miv_pageNo: "1"}
-  detail: https://incheon.korcham.net/front/board/boardContentsView.do?boardId=51418&contId={id}&menuId=10223
+# 인천상공회의소: GitHub 서버에서 목록 요청이 500 오류로 거절돼 꺼 둠 (내용도 무역·세미나 위주)
+# - id: korcham
+#   name: 인천상공회의소 정부지원사업
+#   org: 인천상공회의소
+#   type: links
+#   url: https://incheon.korcham.net/front/board/boardContentsListPage.do?boardId=51418
+#   post_url: https://incheon.korcham.net/front/board/boardContentsList.do
+#   post: {boardId: "51418", mode: W, delYn: N, readRat: A, boardCd: N, searchKey: A, miv_pageNo: "1"}
+#   detail: https://incheon.korcham.net/front/board/boardContentsView.do?boardId=51418&contId={id}&menuId=10223
 
 - id: nmf
   name: 국립박물관문화재단 공지 (뮷즈 공모)
