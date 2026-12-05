@@ -253,3 +253,9 @@
   org: 영종구
   type: links
   url: https://edu.yeongjong.go.kr/open/notice.jsp
+
+- id: michu-lib-inst
+  name: 미추홀구립도서관 공지 (강사 모집)
+  org: 미추홀구립도서관
+  type: links
+  url: https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do

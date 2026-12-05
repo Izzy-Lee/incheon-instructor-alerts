@@ -171,7 +171,13 @@ def parse_links(src):
 
 
 def _parse_links_page(src, seen):
-    soup = BeautifulSoup(fetch(src["url"]), "html.parser")
+    if src.get("post"):  # 목록을 POST로 불러오는 게시판 (예: 상공회의소)
+        r = session.post(src["post_url"], data=src["post"], timeout=20, headers={"Referer": src["url"]})
+        r.raise_for_status()
+        html = r.text
+    else:
+        html = fetch(src["url"])
+    soup = BeautifulSoup(html, "html.parser")
     out = []
     for a in soup.find_all("a"):
         text = (tidy_title if src.get("tidy") else clean)(a.get("title") if (a.get_text(strip=True).endswith("...") and a.get("title")) else a.get_text(" "))

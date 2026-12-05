@@ -1,0 +1,41 @@
+# 매년 정기적으로 뜨는 공모 — 지원사업 예고 캘린더에 '🔮 예고'로 들어감
+# months: 공고가 보통 뜨는 달, source_id: 그 시기에 집중 확인할 게시판(grants/sources.yaml의 id)
+- name: 국립박물관문화재단 뮷즈 상반기 공모
+  org: 국립박물관문화재단
+  months: [3]
+  note: 공예·생활소품·문구·패션잡화·어린이상품, 국내 제작 필수, 여성·창업기업 가산점
+  url: https://www.nmf.or.kr/user/board/20180830162104393100_list.do
+  source_id: nmf
+- name: 국립박물관문화재단 뮷즈 하반기 공모
+  org: 국립박물관문화재단
+  months: [7, 8]
+  note: 공예·생활소품·문구·패션잡화·어린이상품, 국내 제작 필수
+  url: https://www.nmf.or.kr/user/board/20180830162104393100_list.do
+  source_id: nmf
+- name: 국가유산진흥원 K-Heritage 상품 공모전
+  org: 국가유산진흥원
+  months: [2, 4]
+  note: 궁궐·고궁박물관·인천공항 매장 입점
+  url: https://www.kh.or.kr/brd/board/644/L/SITES/100/menu/371
+  source_id: kh
+- name: KCDF 우수문화상품(K-리본) 지정·특화상품 개발 공모
+  org: 한국공예디자인문화진흥원
+  months: [2]
+  url: https://www.kcdf.or.kr/brd/board/337/L/menu/284
+  source_id: kcdf
+- name: 대한민국 관광공모전 기념품 부문
+  org: 한국관광공사
+  months: [5]
+  note: 30만원 이하 국내 생산 기념품, 법인 출품 가능
+  url: https://kto.visitkorea.or.kr/kor/souvenir/main.kto
+- name: 국립농업박물관 굿즈 공모
+  org: 국립농업박물관
+  months: [6, 7]
+  note: 소장유물 활용 굿즈, 선정 시 작품당 1,000만원 내 구매
+  url: https://www.namuk.or.kr/bbs/kr/95/1870/artclView.do
+- name: 인천관광기념품 공모전
+  org: 인천광역시
+  months: [9, 10]
+  note: 인천 사업자 대상 10만원 이하 로컬 굿즈 (인천시 새소식 공고)
+  url: https://www.incheon.go.kr/IC010101
+  category: 관광·판로·마케팅

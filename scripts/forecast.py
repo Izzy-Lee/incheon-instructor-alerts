@@ -309,6 +309,25 @@ def build(kw, history, plan, current):
                            "category": cat["name"], "mine": bool(cat.get("mine")), "basis": [basis],
                            "status": "예고" if estimated else "계획", "who": row["who"]}
 
+    # 2-1) 매년 정기 공모 (grants/annual.yaml에 직접 적어 둔 것: 박물관 굿즈·관광기념품 공모전 등)
+    annual_file = ROOT / "grants" / "annual.yaml"
+    for a in (collect.load_yaml("grants/annual.yaml") if annual_file.exists() else []) or []:
+        m1, m2 = a["months"][0], a["months"][-1]
+        start = date(TODAY.year, m1, 1)
+        if date(TODAY.year, m2, 28) < TODAY - timedelta(days=WATCH_AFTER):
+            start = start.replace(year=start.year + 1)
+        key = prog_key(a["name"])
+        months = f"{m1}~{m2}월" if m2 != m1 else f"{m1}월"
+        basis = {"type": "매년 정기 공모", "title": a["name"], "date": f"매년 {months}" + (f" · {a['note']}" if a.get("note") else ""),
+                 "url": a.get("url", ""), "via": a.get("org", ""), "source_id": a.get("source_id", "")}
+        hit = next((e for k, e in events.items() if same_program(k, key)), None)
+        if hit:
+            hit["basis"].append(basis)
+            continue
+        events[key] = {"key": key, "kind": "annual", "name": a["name"], "org": a.get("org", ""),
+                       "date": start.isoformat(), "plan_months": months, "category": a.get("category", "디자인·상품·콘텐츠"),
+                       "mine": a.get("mine", True), "basis": [basis], "status": "예고"}
+
     # 3) 실제로 뜬 공고와 맞추기
     for p in current:
         pk = prog_key(p["title"])

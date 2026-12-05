@@ -133,3 +133,33 @@
   org: 한국공예디자인문화진흥원
   type: links
   url: https://www.kcdf.or.kr/brd/board/337/L/menu/284
+
+- id: insupport
+  name: 인천소상공인종합지원센터 공지
+  org: 인천소상공인종합지원센터
+  type: links
+  url: https://www.insupport.or.kr/sub/?mcode=0404010000
+  urls:
+    - https://www.insupport.or.kr/sub/?mcode=0404010000   # 공지사항 (강소 소공인·경영환경개선·판로)
+    - https://www.insupport.or.kr/sub/?mcode=0404030000   # 사업 공고
+
+- id: korcham
+  name: 인천상공회의소 정부지원사업
+  org: 인천상공회의소
+  type: links
+  url: https://incheon.korcham.net/front/board/boardContentsListPage.do?boardId=51418
+  post_url: https://incheon.korcham.net/front/board/boardContentsList.do
+  post: {boardId: "51418", mode: W, delYn: N, readRat: A, boardCd: N, searchKey: A, miv_pageNo: "1"}
+  detail: https://incheon.korcham.net/front/board/boardContentsView.do?boardId=51418&contId={id}&menuId=10223
+
+- id: nmf
+  name: 국립박물관문화재단 공지 (뮷즈 공모)
+  org: 국립박물관문화재단
+  type: links
+  url: https://www.nmf.or.kr/user/board/20180830162104393100_list.do
+
+- id: kh
+  name: 국가유산진흥원 공지 (K-Heritage 상품공모)
+  org: 국가유산진흥원
+  type: links
+  url: https://www.kh.or.kr/brd/board/644/L/SITES/100/menu/371
