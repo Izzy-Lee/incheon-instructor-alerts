@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 02:28",
+ "updated": "2026-12-06 11:44",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
@@ -166,8 +166,8 @@
   {
    "name": "직행 채용공고",
    "ok": true,
-   "total": 151,
-   "hits": 46
+   "total": 150,
+   "hits": 49
   },
   {
    "name": "늘봄허브 학교별 요청",
@@ -2417,6 +2417,45 @@
    "category": "학교·방과후",
    "mine": false,
    "first_seen": "2026-12-03",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "title": "신정종합사회복지관 금다래학당(어르신 프로그램) 건강체조 강사 모집",
+   "org": "신정종합사회복지관",
+   "kind": "기술_전문강사",
+   "via": "직행 채용공고",
+   "url": "https://zighang.com/recruitment/946c3b85-8e4c-4e37-a975-fc416478a12b",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-18",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "title": "신정종합사회복지관 금다래학당(어르신 프로그램) 우쿨렐레 강사 모집",
+   "org": "신정종합사회복지관",
+   "kind": "기술_전문강사",
+   "via": "직행 채용공고",
+   "url": "https://zighang.com/recruitment/a0cb3d5f-d729-4286-a272-dec41b2ac355",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-18",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06"
+  },
+  {
+   "title": "신정종합사회복지관 금다래학당(어르신 프로그램) 캘리그라피 강사 모집",
+   "org": "신정종합사회복지관",
+   "kind": "기술_전문강사",
+   "via": "직행 채용공고",
+   "url": "https://zighang.com/recruitment/2d71e12b-3597-4a0f-9e2e-0d0ceb1ec996",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-18",
+   "category": "미술·공예",
+   "mine": true,
+   "first_seen": "2026-12-06",
    "last_seen": "2026-12-06"
   },
   {
