@@ -1,53 +1,11 @@
 {
- "updated": "2026-12-06 16:34",
+ "updated": "2026-12-07 02:36",
  "watch": [
   "ifac-notice",
   "ifac-support",
-  "ito",
-  "itp",
-  "tourbiz"
+  "ito"
  ],
  "events": [
-  {
-   "key": "제조혁신센터스마트제조혁신지원사업통합",
-   "kind": "history",
-   "name": "스마트 제조혁신 지원사업 통합공고",
-   "org": "인천테크노파크",
-   "date": "2026-11-11",
-   "category": "기타",
-   "mine": false,
-   "basis": [
-    {
-     "type": "작년 공고",
-     "title": "[제조혁신센터] 2026년 스마트 제조혁신 지원사업 통합공고",
-     "date": "2025-11-11",
-     "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=6",
-     "via": "인천테크노파크 지원사업",
-     "source_id": "itp"
-    }
-   ],
-   "status": "예고"
-  },
-  {
-   "key": "인천관광기업지원센터입주기업수정",
-   "kind": "history",
-   "name": "인천관광기업지원센터 입주기업 모집(수정)",
-   "org": "인천관광기업지원센터",
-   "date": "2026-11-11",
-   "category": "관광·판로·마케팅",
-   "mine": true,
-   "basis": [
-    {
-     "type": "작년 공고",
-     "title": "2026년 인천관광기업지원센터 입주기업 모집(수정)",
-     "date": "2025-11-11",
-     "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=6",
-     "via": "인천관광기업지원센터 공지",
-     "source_id": "tourbiz"
-    }
-   ],
-   "status": "예고"
-  },
   {
    "key": "인천관광기업지원센터신규입주기업",
    "kind": "history",
@@ -2916,6 +2874,46 @@
      "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
      "via": "인천테크노파크 지원사업",
      "source_id": "itp"
+    }
+   ],
+   "status": "예고"
+  },
+  {
+   "key": "제조혁신센터스마트제조혁신지원사업통합",
+   "kind": "history",
+   "name": "스마트 제조혁신 지원사업 통합공고",
+   "org": "인천테크노파크",
+   "date": "2027-11-11",
+   "category": "기타",
+   "mine": false,
+   "basis": [
+    {
+     "type": "작년 공고",
+     "title": "[제조혁신센터] 2026년 스마트 제조혁신 지원사업 통합공고",
+     "date": "2025-11-11",
+     "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=6",
+     "via": "인천테크노파크 지원사업",
+     "source_id": "itp"
+    }
+   ],
+   "status": "예고"
+  },
+  {
+   "key": "인천관광기업지원센터입주기업수정",
+   "kind": "history",
+   "name": "인천관광기업지원센터 입주기업 모집(수정)",
+   "org": "인천관광기업지원센터",
+   "date": "2027-11-11",
+   "category": "관광·판로·마케팅",
+   "mine": true,
+   "basis": [
+    {
+     "type": "작년 공고",
+     "title": "2026년 인천관광기업지원센터 입주기업 모집(수정)",
+     "date": "2025-11-11",
+     "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=6",
+     "via": "인천관광기업지원센터 공지",
+     "source_id": "tourbiz"
     }
    ],
    "status": "예고"
