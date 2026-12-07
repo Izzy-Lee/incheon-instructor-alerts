@@ -128,25 +128,5 @@
   "at": "2026-12-06 17:48",
   "status": "failed",
   "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/a6ad5c8b-ec38-4071-b471-fb8ba2a24ac0"
- },
- "6d79be03b465": {
-  "key": "2027년도1분기송도4동주민자치센터강사모집공고",
-  "title": "2027년도 1분기 송도4동 주민자치센터 강사 모집 공고",
-  "url": "https://eminwon.yeonsu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?not_ancmt_mgt_no=51825&pageIndex=1&jndinm=OfrNotAncmtEJB&context=NTIS&homepage_pbs_yn=Y&subCheck=Y&ofr_pageSize=15&not_ancmt_se_code=05&initValue=Y&countYn=Y&not_ancmt_sj=&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst",
-  "folderName": "2026-12-14 연수구 - 2027년도 1분기 송도4동 주민자치센터 강사 모집 공고",
-  "tries": 1,
-  "at": "2026-12-07 17:53",
-  "files": [
-   {
-    "stored": "1.pdf",
-    "name": "송도4동 주민자치센터 강사모집공고문(12월).pdf"
-   },
-   {
-    "stored": "2.hwpx",
-    "name": "송도4동 주민자치센터 강사지원서(12월).hwpx"
-   }
-  ],
-  "status": "ready",
-  "note": ""
  }
 }
