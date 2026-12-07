@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07 02:32",
+ "updated": "2026-12-07 11:59",
  "status": [
   {
    "name": "나라장터 입찰공고",
    "ok": true,
    "total": 546,
-   "hits": 45
+   "hits": 46
   }
  ],
  "postings": [
@@ -358,6 +358,19 @@
    "category": "방과후·늘봄 위탁운영",
    "mine": false,
    "first_seen": "2026-11-27",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "2027년 문화예술회관 공영주차장 주차(출차)유도 용역",
+   "org": "인천시설공단",
+   "kind": "일반용역 · 3,736만원 · 인천·근교",
+   "via": "나라장터 입찰공고",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881678&bidPbancOrd=000",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-11",
+   "category": "교육·체험·문화예술",
+   "mine": true,
+   "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
   },
   {
@@ -757,6 +770,20 @@
    "mine": false,
    "dl_checked": 2,
    "first_seen": "2026-12-03",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "오감통 브랜드 콘텐츠 및 굿즈 개발 용역(긴급)",
+   "org": "강진읍자율상권협동조합",
+   "kind": "일반용역 · 17,000만원 · 전국",
+   "via": "나라장터 입찰공고",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883638&bidPbancOrd=000",
+   "posted": "2026-12-07",
+   "deadline": null,
+   "category": "전국 (지역제한 확인)",
+   "mine": false,
+   "dl_checked": 2,
+   "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
   }
  ]

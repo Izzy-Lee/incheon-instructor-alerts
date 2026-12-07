@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 09:14",
+ "updated": "2026-12-07 11:57",
  "status": [
   {
    "name": "인천관광공사 공지사항",
@@ -8,16 +8,111 @@
    "hits": 2
   },
   {
+   "name": "인천콘텐츠코리아랩 공지",
+   "ok": true,
+   "total": 12,
+   "hits": 0
+  },
+  {
+   "name": "인천테크노파크 지원사업",
+   "ok": true,
+   "total": 10,
+   "hits": 2
+  },
+  {
+   "name": "드림파크문화재단 알림마당",
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.dreamparkcf.com', port=443): Max retries exceeded with url: /sub/board.php?mn=notice&fn=bo"
+  },
+  {
+   "name": "인천관광기업지원센터 공지",
+   "ok": true,
+   "total": 14,
+   "hits": 1
+  },
+  {
+   "name": "K-Startup 모집중 공고",
+   "ok": true,
+   "total": 39,
+   "hits": 11
+  },
+  {
    "name": "인천문화재단 재단소식",
    "ok": true,
    "total": 20,
-   "hits": 9
+   "hits": 8
   },
   {
    "name": "인천문화재단 지원사업 공고",
    "ok": true,
    "total": 13,
    "hits": 6
+  },
+  {
+   "name": "인천문화재단 타 기관 지원사업",
+   "ok": true,
+   "total": 10,
+   "hits": 4
+  },
+  {
+   "name": "미추홀구립도서관 공지",
+   "ok": true,
+   "total": 10,
+   "hits": 3
+  },
+  {
+   "name": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
+   "ok": true,
+   "total": 7,
+   "hits": 0
+  },
+  {
+   "name": "인천시설공단 새소식",
+   "ok": true,
+   "total": 55,
+   "hits": 0
+  },
+  {
+   "name": "인천 비즈오케이 기업지원사업",
+   "ok": true,
+   "total": 36,
+   "hits": 0
+  },
+  {
+   "name": "기업마당 지원사업 (인천)",
+   "ok": true,
+   "total": 48,
+   "hits": 7
+  },
+  {
+   "name": "인천디자인지원센터 사업공고",
+   "ok": true,
+   "total": 25,
+   "hits": 1
+  },
+  {
+   "name": "한국공예디자인문화진흥원 사업공모",
+   "ok": true,
+   "total": 10,
+   "hits": 1
+  },
+  {
+   "name": "인천소상공인종합지원센터 공지",
+   "ok": true,
+   "total": 23,
+   "hits": 1
+  },
+  {
+   "name": "국립박물관문화재단 공지 (뮷즈 공모)",
+   "ok": true,
+   "total": 12,
+   "hits": 2
+  },
+  {
+   "name": "국가유산진흥원 공지 (K-Heritage 상품공모)",
+   "ok": true,
+   "total": 13,
+   "hits": 0
   }
  ],
  "postings": [

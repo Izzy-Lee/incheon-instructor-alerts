@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07 02:26",
+ "updated": "2026-12-07 11:52",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
    "ok": true,
-   "total": 127,
+   "total": 128,
    "hits": 6
   },
   {
@@ -29,7 +29,7 @@
    "name": "연수구 채용공고",
    "ok": true,
    "total": 30,
-   "hits": 2
+   "hits": 3
   },
   {
    "name": "남동구 채용공고",
@@ -83,7 +83,7 @@
    "name": "연수구 평생학습 강사모집",
    "ok": true,
    "total": 15,
-   "hits": 1
+   "hits": 2
   },
   {
    "name": "숭의종합사회복지관 공지",
@@ -119,7 +119,7 @@
    "name": "인천시 고시공고(강사)",
    "ok": true,
    "total": 10,
-   "hits": 4
+   "hits": 5
   },
   {
    "name": "양천50플러스센터 공지",
@@ -136,7 +136,7 @@
   {
    "name": "미추홀구 고시공고",
    "ok": true,
-   "total": 9,
+   "total": 6,
    "hits": 0
   },
   {
@@ -1597,6 +1597,19 @@
    "last_seen": "2026-12-07"
   },
   {
+   "title": "2027년 인천광역시여성복지관 사회교육강사 공개모집 최종합결자 결정 공고",
+   "org": "인천광역시",
+   "via": "인천시 고시공고(강사)",
+   "url": "https://www.incheon.go.kr/IC010307/view?sno=68985&gosigbn=A&curPage=1&srchTitle=%EA%B0%95%EC%82%AC",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-07",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "dl_checked": 2,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
+  },
+  {
    "title": "2027학년도 초등돌봄교실 특기적성 프로그램 강사 모집",
    "org": "인천경원초등학교",
    "kind": "기타",
@@ -2233,6 +2246,32 @@
    "mine": false,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06"
+  },
+  {
+   "title": "2027년도 1분기 송도4동 주민자치센터 강사 모집 공고",
+   "org": "연수구",
+   "via": "연수구 채용공고",
+   "url": "https://eminwon.yeonsu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?not_ancmt_mgt_no=51825&pageIndex=1&jndinm=OfrNotAncmtEJB&context=NTIS&homepage_pbs_yn=Y&subCheck=Y&ofr_pageSize=15&not_ancmt_se_code=05&initValue=Y&countYn=Y&not_ancmt_sj=&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-14",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "dl_checked": 2,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
+  },
+  {
+   "title": "2027년도 인천여성가족재단 평생교육강사 추가 공개모집",
+   "org": "연수구 평생학습관",
+   "via": "연수구 평생학습 강사모집",
+   "url": "https://www.yeonsu.go.kr/lll/notice/teacher_job.asp?page=v&gotopage=1&seq=390&keyfield=&keyword=&s_date=&e_date=&eminwon=&dept_idx=&head_idx=&se_dept_idx=&category=&head_idx_cateYN=&listCnt=",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-14",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "dl_checked": 2,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07"
   },
   {
    "title": "Claude Code 및 생성형 AI 활용 실무교육 강사 모집",
