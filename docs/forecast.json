@@ -1,31 +1,10 @@
 {
- "updated": "2026-12-07 17:22",
+ "updated": "2026-12-08 07:17",
  "watch": [
   "ifac-notice",
-  "ifac-support",
-  "ito"
+  "ifac-support"
  ],
  "events": [
-  {
-   "key": "인천관광기업지원센터신규입주기업",
-   "kind": "history",
-   "name": "인천관광기업지원센터 신규 입주기업 모집",
-   "org": "인천관광공사",
-   "date": "2026-11-12",
-   "category": "관광·판로·마케팅",
-   "mine": true,
-   "basis": [
-    {
-     "type": "작년 공고",
-     "title": "2026년 인천관광기업지원센터 신규 입주기업 모집",
-     "date": "2025-11-12",
-     "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1013&bcd=notice&pgno=13",
-     "via": "인천관광공사 공지사항",
-     "source_id": "ito"
-    }
-   ],
-   "status": "예고"
-  },
   {
    "key": "공상주단체육성지원사업참여공",
    "kind": "history",
@@ -2914,6 +2893,26 @@
      "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=6",
      "via": "인천관광기업지원센터 공지",
      "source_id": "tourbiz"
+    }
+   ],
+   "status": "예고"
+  },
+  {
+   "key": "인천관광기업지원센터신규입주기업",
+   "kind": "history",
+   "name": "인천관광기업지원센터 신규 입주기업 모집",
+   "org": "인천관광공사",
+   "date": "2027-11-12",
+   "category": "관광·판로·마케팅",
+   "mine": true,
+   "basis": [
+    {
+     "type": "작년 공고",
+     "title": "2026년 인천관광기업지원센터 신규 입주기업 모집",
+     "date": "2025-11-12",
+     "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1013&bcd=notice&pgno=13",
+     "via": "인천관광공사 공지사항",
+     "source_id": "ito"
     }
    ],
    "status": "예고"
