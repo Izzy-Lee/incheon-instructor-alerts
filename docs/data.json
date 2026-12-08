@@ -1558,19 +1558,6 @@
    "last_seen": "2026-12-07"
   },
   {
-   "title": "2026년 평생교육 강사모집 공고",
-   "org": "인천 사회복지기관",
-   "via": "인천사회복지사협회 구인정보",
-   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25049&page=1&code=jobinfo#sub_bbs",
-   "posted": "2026-12-07",
-   "deadline": "2026-12-07",
-   "category": "주민자치·평생교육",
-   "mine": false,
-   "dl_checked": 3,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
    "title": "2027학년도 초등돌봄교실 특기적성 프로그램 강사 모집",
    "org": "인천경원초등학교",
    "kind": "기타",
@@ -2932,6 +2919,19 @@
    "deadline": "2026-12-21",
    "category": "학교·방과후",
    "mine": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "2026년 평생교육 강사모집 공고",
+   "org": "인천 사회복지기관",
+   "via": "인천사회복지사협회 구인정보",
+   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25049&page=1&code=jobinfo#sub_bbs",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-22",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "dl_checked": 3,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
