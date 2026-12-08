@@ -128,5 +128,55 @@
   "at": "2026-12-06 17:48",
   "status": "failed",
   "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/a6ad5c8b-ec38-4071-b471-fb8ba2a24ac0"
+ },
+ "6d29fedc3cbf": {
+  "key": "2027학년도인동초등학교오후돌봄교실특기적성프로그램강사모집공고",
+  "title": "2027학년도 인동초등학교 오후돌봄교실 특기적성프로그램 강사 모집 공고",
+  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390857",
+  "folderName": "2026-12-11 인천인동초등학교 - 2027학년도 인동초등학교 오후돌봄교실 특기적성프로그램 강사 모집 공고",
+  "tries": 1,
+  "at": "2026-12-08 17:08",
+  "status": "failed",
+  "note": "첨부파일을 못 찾음 (페이지 77자, 제목 '-')"
+ },
+ "a557b38e4de1": {
+  "key": "2027년동부거점형늘봄센터단체활동프로그램개인위탁외부강사채용공고",
+  "title": "2027년 동부 거점형 늘봄센터 단체활동 프로그램 개인위탁 외부강사 채용 공고",
+  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390870",
+  "folderName": "2026-12-14 인천광역시동부교육지원청 - 2027년 동부 거점형 늘봄센터 단체활동 프로그램 개인위탁 외부강사 채용 공고",
+  "tries": 1,
+  "at": "2026-12-08 17:09",
+  "status": "failed",
+  "note": "첨부파일을 못 찾음 (페이지 77자, 제목 '-')"
+ },
+ "59dc5c86ab77": {
+  "key": "2027학년초등돌봄교실오후프로그램특기적성단체활동강사모집공고",
+  "title": "2027학년 초등돌봄교실(오후 프로그램)특기적성 단체활동 강사 모집 공고",
+  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3391226",
+  "folderName": "2026-12-14 인천아라초등학교 - 2027학년 초등돌봄교실(오후 프로그램)특기적성 단체활동 강사 모집 공고",
+  "tries": 1,
+  "at": "2026-12-08 17:09",
+  "status": "failed",
+  "note": "첨부파일을 못 찾음 (페이지 77자, 제목 '-')"
+ },
+ "f98c29be6ba9": {
+  "key": "늘봄문화예술미술2027돌봄교실특기적성미술강사모집",
+  "title": "[늘봄 문화·예술>미술] 2027 돌봄교실 특기적성(미술) 강사 모집",
+  "url": "https://neulbomhub.kosac.re.kr/hmpg/prpb/papr/paprDetail.do?prgrm_pbanc_mng_no=6008C494F2AA11F19D1CF220EFB29E4C",
+  "folderName": "2026-12-18 인천한길초등학교 (인천광역시 북부) - [늘봄 문화·예술>미술] 2027 돌봄교실 특기적성(미술) 강사 모집",
+  "tries": 1,
+  "at": "2026-12-08 17:10",
+  "status": "failed",
+  "note": "첨부파일을 못 찾음 (페이지 36,442자, 제목 '학교별 요청 공고 - 프로그램 요청하기  - 늘봄허브')"
+ },
+ "ac3111356b02": {
+  "key": "2026년평생교육강사모집공고",
+  "title": "2026년 평생교육 강사모집 공고",
+  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25049&page=1&code=jobinfo#sub_bbs",
+  "folderName": "2026-12-22 인천 사회복지기관 - 2026년 평생교육 강사모집 공고",
+  "tries": 1,
+  "at": "2026-12-08 17:11",
+  "status": "failed",
+  "note": "첨부파일을 못 찾음 (페이지 14,014자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
  }
 }
