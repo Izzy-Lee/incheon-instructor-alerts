@@ -12,7 +12,8 @@
 
 const REPO = 'Izzy-Lee/incheon-instructor-alerts';
 const BRANCH = 'main';
-const HEAD = ['key', 'state', 'title', 'url', 'org', 'deadline', 'at', 'saved', 'folder', 'note', 'tries'];
+const HEAD = ['key', 'state', 'title', 'url', 'org', 'deadline', 'at', 'saved', 'folder', 'note', 'tries', 'result'];
+const RESULTS = ['', 'doc_pass', 'interview', 'final', 'fail', 'noshow', 'giveup']; // 지원완료 공고의 결과
 const P = PropertiesService.getScriptProperties();
 
 /** 처음 한 번 실행: 시트·드라이브 폴더·10분 트리거를 만든다. 여러 번 실행해도 괜찮음. */
@@ -70,6 +71,7 @@ function doGet(e) {
     marks[r.key] = {
       state: r.state, title: r.title, url: r.url, org: r.org, deadline: r.deadline,
       at: r.at, saved: r.saved || '', folder: r.folder || '', note: r.note || '', tries: Number(r.tries) || 0,
+      result: r.result || '',
     };
   });
   return out_({ ok: true, marks });
@@ -93,19 +95,31 @@ function doPost(e) {
 function clip_(s, n) { return String(s || '').slice(0, n); }
 
 /** 표시 저장. state 가 비어 있으면 표시 지움. 이미 받은 첨부 기록(saved/folder)은 그대로 둔다. */
+/** 예전 시트에 'result' 칸이 없으면 머리줄에 붙인다. 결과 칸 번호를 돌려줌 */
+function resultCol_(sh) {
+  const head = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0];
+  let i = head.indexOf('result');
+  if (i < 0) { i = Math.max(head.length, HEAD.length - 1); sh.getRange(1, i + 1).setValue('result').setFontWeight('bold'); }
+  return i + 1;
+}
+
 function mark_(b) {
   if (!b.key) return { ok: false, error: 'key' };
   if (b.state && ['plan', 'applied', 'hold', 'hidden'].indexOf(b.state) < 0) return { ok: false, error: 'state' };
+  if (b.result !== undefined && RESULTS.indexOf(b.result) < 0) return { ok: false, error: 'result' };
   const sh = sheet_();
+  const rc = b.result !== undefined ? resultCol_(sh) : 0;
   const r = rows_().find(x => x.key === b.key);
   const at = clip_(b.at, 10) || Utilities.formatDate(new Date(), 'Asia/Seoul', 'yyyy-MM-dd');
   if (!r) {
     if (!b.state) return { ok: true };
     sh.appendRow([clip_(b.key, 200), b.state, clip_(b.title, 300), clip_(b.url, 1000), clip_(b.org, 100), clip_(b.deadline, 10), at, '', '', '', 0]);
+    if (rc) sh.getRange(sh.getLastRow(), rc).setValue(b.result);
     return { ok: true };
   }
   const vals = [r.key, b.state || '', clip_(b.title, 300) || r.title, clip_(b.url, 1000) || r.url, clip_(b.org, 100) || r.org, clip_(b.deadline, 10) || r.deadline, at];
   sh.getRange(r._row, 1, 1, vals.length).setValues([vals]);
+  if (rc) sh.getRange(r._row, rc).setValue(b.result);
   return { ok: true };
 }
 

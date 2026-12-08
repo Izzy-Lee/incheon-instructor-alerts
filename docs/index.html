@@ -25,6 +25,10 @@
   .item.applied { border-left-color:#2e8b57; background:#f4fbf6; }
   .item.hold { border-left-color:#c9a227; background:#fdfaf0; }
   .act.holdOn { background:#c9a227; border-color:#c9a227; color:#fff; font-weight:700; }
+  .res { border:1px solid #ccc; border-radius:8px; padding:5px 6px; font-size:13px; background:#fff; }
+  .res.final { border-color:#2e8b57; color:#2e8b57; font-weight:700; } .res.fail, .res.noshow, .res.giveup { color:#888; }
+  .rtag { display:inline-block; font-size:12px; padding:1px 7px; border-radius:10px; margin-right:6px; background:#eef4ff; color:#3559b7; }
+  .rtag.final { background:#e5f5ec; color:#2e8b57; font-weight:700; } .rtag.fail, .rtag.noshow, .rtag.giveup { background:#f1f1f1; color:#777; }
   .act.doneOn { background:#2e8b57; border-color:#2e8b57; color:#fff; font-weight:700; }
   .item.hidden { opacity:.55; }
   .body { flex:1; min-width:0; }
@@ -102,7 +106,7 @@ async function post(body) {
   const d = await r.json(); if (!d.ok) throw new Error(d.error || 'fail'); return d;
 }
 function payload(k, m) {
-  return {key: k, state: m ? m.state : '', title: m?.title || '', url: m?.url || '', org: m?.org || '', deadline: m?.deadline || '', at: m?.at || ''};
+  return {key: k, state: m ? m.state : '', title: m?.title || '', url: m?.url || '', org: m?.org || '', deadline: m?.deadline || '', at: m?.at || '', ...(m && m.result !== undefined ? {result: m.result || ''} : {})};
 }
 function pushMark(k) {
   if (!API) return;
@@ -124,6 +128,7 @@ async function syncMarks() {
       try { localStorage.setItem(SYNCED, '1'); } catch (e) {}
       if (up.length) toast(`이 기기의 표시 ${up.length}개를 모든 기기에 공유했어요`);
     }
+    Object.keys(server).forEach(k => { if (server[k] && server[k].result === undefined && marks[k]?.result) server[k].result = marks[k].result; });
     marks = server; saveMarks(); sync = 'on'; addGhosts();
   } catch (e) { sync = 'fail'; }
   renderNote(); render();
@@ -151,6 +156,18 @@ function setMark(p, state) {
   saveMarks(); pushMark(k);
   lastUndo = () => { if (prev) marks[k] = prev; else delete marks[k]; saveMarks(); pushMark(k); render(); };
   toast(state === 'plan' ? (prev?.state === 'applied' || prev?.state === 'hold' ? '지원예정으로 되돌렸어요' : API ? '⭐ 지원예정 탭으로 옮겼어요 · 첨부는 1시간 안에 드라이브로 저장돼요' : '⭐ 지원예정 탭으로 옮겼어요') : state === 'applied' ? '지원완료로 옮겼어요 ✅' : state === 'hold' ? '지원보류로 옮겼어요 ⏸ (첨부는 그대로 저장돼요)' : state === 'hidden' ? '숨겼어요 · 같은 공고가 다시 올라와도 자동으로 숨겨요' : state === 'shown' ? '다시 보이게 했어요' : '표시를 지웠어요', true);
+  render();
+}
+// 지원완료한 공고의 결과
+const RESULTS = [['', '결과 입력'], ['doc_pass', '📄 서류 합격'], ['interview', '🗣 면접 예정'], ['final', '🎉 최종 합격'], ['fail', '❌ 불합격'], ['noshow', '🚫 면접 불참·일정 안 맞음'], ['giveup', '↩ 포기']];
+const resultLabel = r => (RESULTS.find(x => x[0] === r) || ['', ''])[1];
+function setResult(p, r) {
+  const k = keyOf(p); if (!marks[k]) return;
+  const prev = marks[k].result || '';
+  marks[k] = {...marks[k], result: r};
+  saveMarks(); pushMark(k);
+  lastUndo = () => { marks[k] = {...marks[k], result: prev}; saveMarks(); pushMark(k); render(); };
+  toast(r ? `결과를 「${resultLabel(r)}」(으)로 적었어요` : '결과를 지웠어요', true);
   render();
 }
 function fileInfo(m) {
@@ -209,14 +226,15 @@ function render() {
     return `<div class="item ${s}" data-i="${all.indexOf(p)}">
       <div class="body">
         <span class="tag ${p.mine ? 'mine' : ''}">${esc(p.category)}</span>
-        <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
+        ${s === 'applied' && marks[keyOf(p)]?.result ? `<span class="rtag ${marks[keyOf(p)].result}">${esc(resultLabel(marks[keyOf(p)].result))}</span>` : ''}<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
         <div class="meta">${esc(p.org)}${p.kind ? ' · ' + esc(p.kind) : ''} · 마감 ${esc(p.deadline || '미기재')} <span class="dd">${dday(p.deadline)}</span> · 처음 본 날 ${esc(p.first_seen)} · ${esc(p.via)}${s && marks[keyOf(p)]?.at ? (s === 'applied' ? ' · 지원한 날 ' : s === 'hold' ? ' · 보류한 날 ' : ' · 표시한 날 ') + esc(marks[keyOf(p)].at) : ''}${fileInfo(marks[keyOf(p)])}${autoHiddenBy(p) ? ` · <b>자동 숨김</b> (숨긴 「${esc(autoHiddenBy(p))}」와 같은 공고)` : ''}</div>
       </div>
       <div class="acts">
         ${s === 'hidden'
           ? `<button class="act" data-a="${autoHiddenBy(p) ? 'shown' : ''}">다시 보기</button>`
           : s === 'applied'
-          ? `<button class="act doneOn" data-a="plan" title="누르면 지원예정으로 되돌려요">✅ 지원완료</button>`
+          ? `<select class="res ${marks[keyOf(p)]?.result || 'none'}" title="지원 결과">${RESULTS.map(([v, l]) => `<option value="${v}"${(marks[keyOf(p)]?.result || '') === v ? ' selected' : ''}>${l}</option>`).join('')}</select>
+             <button class="act doneOn" data-a="plan" title="누르면 지원예정으로 되돌려요">✅ 지원완료</button>`
           : s === 'hold'
           ? `<button class="act holdOn" data-a="plan" title="누르면 지원예정으로 되돌려요">⏸ 지원보류</button>
              <button class="act" data-a="hidden">숨기기</button>`
@@ -232,6 +250,10 @@ function render() {
 $('#list').addEventListener('click', e => {
   const b = e.target.closest('button.act'); if (!b) return;
   const p = all[+b.closest('.item').dataset.i]; setMark(p, b.dataset.a || null);
+});
+$('#list').addEventListener('change', e => {
+  const sel = e.target.closest('select.res'); if (!sel) return;
+  setResult(all[+sel.closest('.item').dataset.i], sel.value);
 });
 $('#tabs').addEventListener('click', e => {
   const b = e.target.closest('.tab'); if (!b) return; view = b.dataset.v;
