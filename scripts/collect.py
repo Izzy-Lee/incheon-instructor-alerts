@@ -681,12 +681,16 @@ def detail_deadline(url, posted=None):
         t.decompose()
     text = re.sub(r"\s+", " ", soup.get_text(" "))
     base = to_date(posted) or TODAY
+    same_day = None  # 게시일과 같은 날짜는 작성일을 잘못 읽었을 가능성이 커서 마지막 후보로만
     for rx in (DL_STRONG_RE, DL_WEAK_RE):  # '접수기간' 같은 분명한 항목부터 보고, 없으면 일반 단어로
         for m in rx.finditer(text):
             dl = _dl_from_window(text[m.end(): m.end() + 120], base)
+            if dl and posted and dl == str(posted)[:10]:
+                same_day = same_day or dl
+                continue
             if dl:
                 return dl
-    return None
+    return same_day
 
 
 # ---------- 메인 ----------
@@ -750,37 +754,41 @@ def main():
         time.sleep(1)
 
     # 마감일 모르는 공고는 상세 페이지 본문에서 한 번만 찾아본다 (한 번에 최대 40건)
+    # 예전 방식으로 찾아서 게시일과 같은 날로 잘못 잡힌 마감일도 한 번 다시 확인 (DL_VER)
+    DL_VER = 3
+    def needs_check(x):
+        if x.get("dl_checked") == DL_VER:
+            return False
+        return not x.get("deadline") or (x.get("dl_checked") and x.get("deadline") == x.get("posted"))
     looked = 0
+    def check(x):
+        nonlocal looked
+        looked += 1
+        try:
+            x["deadline"] = detail_deadline(x["url"], x.get("posted"))
+        except Exception as e:  # noqa: BLE001
+            print(f"  마감일 확인 실패: {x['title'][:30]} — {type(e).__name__}", flush=True)
+        x["dl_checked"] = DL_VER
+        time.sleep(0.5)
     for pid, it in found.items():
         if it.get("deadline"):
-            continue
+            continue  # 목록에 마감일이 있음
         prev = db.get(pid) or {}
-        if prev.get("deadline"):
-            it["deadline"] = prev["deadline"]
+        if prev.get("deadline") and not needs_check(prev):
+            it["deadline"], it["dl_checked"] = prev["deadline"], prev.get("dl_checked")
             continue
-        if prev.get("dl_checked") == 2 or looked >= 40 or not str(it.get("url", "")).startswith("http"):
+        if looked >= 40 or not str(it.get("url", "")).startswith("http") or not needs_check({**prev, "posted": it.get("posted")}):
             continue
-        looked += 1
-        try:
-            it["deadline"] = detail_deadline(it["url"], it.get("posted"))
-        except Exception as e:  # noqa: BLE001
-            print(f"  마감일 확인 실패: {it['title'][:30]} — {type(e).__name__}", flush=True)
-        it["dl_checked"] = 2
-        time.sleep(0.5)
+        it["deadline"] = None
+        check(it)
     for pid, p in db.items():  # 이번에 목록에서 안 보였지만 페이지에 남아 있는 공고도 한 번 확인
-        if pid in found or p.get("deadline") or p.get("dl_checked") == 2 or looked >= 40 or not str(p.get("url", "")).startswith("http"):
+        if pid in found or looked >= 40 or not str(p.get("url", "")).startswith("http") or not needs_check(p):
             continue
-        looked += 1
-        try:
-            p["deadline"] = detail_deadline(p["url"], p.get("posted"))
-        except Exception as e:  # noqa: BLE001
-            print(f"  마감일 확인 실패: {p['title'][:30]} — {type(e).__name__}", flush=True)
-        p["dl_checked"] = 2
-        time.sleep(0.5)
+        check(p)
     for pid in [k for k, v in found.items() if to_date(v.get("deadline")) and to_date(v["deadline"]) < TODAY]:
         gone = found.pop(pid)  # 상세에서 찾은 마감일이 이미 지남
         if pid in db:
-            db[pid].update(deadline=gone["deadline"], dl_checked=2)
+            db[pid].update(deadline=gone["deadline"], dl_checked=gone.get("dl_checked"))
 
     today = TODAY.isoformat()
     new, changed = [], []
