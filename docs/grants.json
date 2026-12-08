@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 16:22",
+ "updated": "2026-12-08 16:48",
  "status": [
   {
    "name": "인천관광공사 공지사항",
@@ -128,7 +128,7 @@
    "mine": true,
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-03",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "2027 꿈의 극단 ‘부평’ 창작인력 모집 공고 부평구문화재단",
@@ -233,6 +233,32 @@
    "last_seen": "2026-12-02"
   },
   {
+   "title": "이랑 [안내] 2026 이랑도서관 12월 재능나눔프로그램 <크리스마스 마크라메 소품 만들기>접수안내",
+   "org": "미추홀구립도서관",
+   "via": "미추홀구립도서관 공지",
+   "url": "https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-02",
+   "category": "기타",
+   "mine": false,
+   "dl_checked": 3,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
+   "title": "쑥골 [안내] 쑥골 겨울방학 <놀이로 마음 성장, 사회정서 보드게임> 모집",
+   "org": "미추홀구립도서관",
+   "via": "미추홀구립도서관 공지",
+   "url": "https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-02",
+   "category": "기타",
+   "mine": false,
+   "dl_checked": 3,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03"
+  },
+  {
    "title": "용비 [모집] [2026 수과학특화프로그램] 「찾아가는 천문대 겨울 별자리 알아보기」",
    "org": "미추홀구립도서관",
    "via": "미추홀구립도서관 공지",
@@ -244,32 +270,6 @@
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "dl_checked": true
-  },
-  {
-   "title": "이랑 [안내] 2026 이랑도서관 12월 재능나눔프로그램 <크리스마스 마크라메 소품 만들기>접수안내",
-   "org": "미추홀구립도서관",
-   "via": "미추홀구립도서관 공지",
-   "url": "https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-03",
-   "category": "기타",
-   "mine": false,
-   "dl_checked": 2,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "쑥골 [안내] 쑥골 겨울방학 <놀이로 마음 성장, 사회정서 보드게임> 모집",
-   "org": "미추홀구립도서관",
-   "via": "미추홀구립도서관 공지",
-   "url": "https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-03",
-   "category": "기타",
-   "mine": false,
-   "dl_checked": 2,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03"
   },
   {
    "title": "장사래 [안내] 2027년 장사래도서관 겨울방학특강 <호기심 팡팡! 과학실험실> 접수 안내",

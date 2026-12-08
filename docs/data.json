@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 16:16",
+ "updated": "2026-12-08 16:42",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
@@ -10,13 +10,13 @@
   {
    "name": "인천광역시교육청 채용공고",
    "ok": true,
-   "total": 200,
-   "hits": 50
+   "total": 0,
+   "hits": 0
   },
   {
    "name": "나라일터",
    "ok": true,
-   "total": 43,
+   "total": 42,
    "hits": 4
   },
   {
@@ -202,19 +202,6 @@
  ],
  "postings": [
   {
-   "title": "주안4동 주민자치센터 프로그램 강사 모집 공고",
-   "org": "미추홀구 주민자치센터",
-   "via": "미추홀구 동 주민자치센터 소식",
-   "url": "https://www.michuhol.go.kr/dongoffice/board/view.do?sq=363602&board_code=board_77&dept_sq=299&search=eyJkZXB0X3NxIjoiMjk5IiwiYm9hcmRfY29kZSI6ImJvYXJkXzc3In0=",
-   "posted": "2026-11-24",
-   "deadline": "2026-11-24",
-   "category": "주민자치·평생교육",
-   "mine": false,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-03",
-   "dl_checked": 2
-  },
-  {
    "title": "2026학년도 계약제교원(시간강사 수학) 채용공고 ２차 [인천해원중학교]",
    "org": "인천광역시교육청 인천광역시서부교육지원청 인천해원중학교",
    "via": "인사혁신처-나라일터",
@@ -253,19 +240,6 @@
    "mine": false,
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25"
-  },
-  {
-   "title": "2027년 1분기 연수2동 주민자치센터 프로그램 강사 모집 공고",
-   "org": "연수구",
-   "via": "연수구 채용공고",
-   "url": "https://eminwon.yeonsu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?not_ancmt_mgt_no=51686&pageIndex=1&jndinm=OfrNotAncmtEJB&context=NTIS&homepage_pbs_yn=Y&subCheck=Y&ofr_pageSize=15&not_ancmt_se_code=05&initValue=Y&countYn=Y&not_ancmt_sj=&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst",
-   "posted": "2026-11-25",
-   "deadline": "2026-11-25",
-   "category": "주민자치·평생교육",
-   "mine": false,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
-   "dl_checked": true
   },
   {
    "title": "2026학년도 인천하늘중학교 시간강사 채용 공고(국어)",
@@ -440,19 +414,6 @@
    "mine": false,
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26"
-  },
-  {
-   "title": "2027년 용현5동 주민자치센터 프로그램 강사 공개모집 면접 일정 안내",
-   "org": "미추홀구 주민자치센터",
-   "via": "미추홀구 동 주민자치센터 소식",
-   "url": "https://www.michuhol.go.kr/dongoffice/board/view.do?sq=365691&board_code=board_77&dept_sq=292&search=eyJkZXB0X3NxIjoiMjkyIiwiYm9hcmRfY29kZSI6ImJvYXJkXzc3In0=",
-   "posted": "2026-11-26",
-   "deadline": "2026-11-26",
-   "category": "주민자치·평생교육",
-   "mine": false,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
-   "dl_checked": 2
   },
   {
    "title": "인천여자상업고등학교 시간강사 공고",
@@ -630,20 +591,7 @@
    "mine": false,
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-02",
-   "dl_checked": true
-  },
-  {
-   "title": "2027년도 1분기 송도4동 주민자치센터 프로그램 강사 모집 공고",
-   "org": "연수구",
-   "via": "연수구 채용공고",
-   "url": "https://eminwon.yeonsu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?not_ancmt_mgt_no=51696&pageIndex=1&jndinm=OfrNotAncmtEJB&context=NTIS&homepage_pbs_yn=Y&subCheck=Y&ofr_pageSize=15&not_ancmt_se_code=05&initValue=Y&countYn=Y&not_ancmt_sj=&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst",
-   "posted": "2026-11-27",
-   "deadline": "2026-11-27",
-   "category": "주민자치·평생교육",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "2027년도 영종2동 주민자치센터 프로그램 강사 모집 결과 정정 공고",
@@ -656,7 +604,7 @@
    "mine": false,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-02",
-   "dl_checked": true
+   "dl_checked": 3
   },
   {
    "title": "2026학년도 인천생활과학고등학교 시간강사(의상, 조리) 채용 공고",
@@ -848,19 +796,6 @@
    "last_seen": "2026-11-27"
   },
   {
-   "title": "연수구립도서관 2027년 교육프로그램 강사 공개 모집 홍보",
-   "org": "연수구 평생학습관",
-   "via": "연수구 평생학습 강사모집",
-   "url": "https://www.yeonsu.go.kr/lll/notice/teacher_job.asp?page=v&gotopage=1&seq=388&keyfield=&keyword=&s_date=&e_date=&eminwon=&dept_idx=&head_idx=&se_dept_idx=&category=&head_idx_cateYN=&listCnt=",
-   "posted": "2026-11-30",
-   "deadline": "2026-11-30",
-   "category": "주민자치·평생교육",
-   "mine": false,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-03",
-   "dl_checked": 2
-  },
-  {
    "title": "2026학년도 강화중학교 국어 시간강사 채용 공고",
    "org": "인천광역시교육청 인천광역시강화교육지원청 강화중학교",
    "via": "인사혁신처-나라일터",
@@ -954,6 +889,19 @@
    "last_seen": "2026-12-01"
   },
   {
+   "title": "2027년 용현5동 주민자치센터 프로그램 강사 공개모집 면접 일정 안내",
+   "org": "미추홀구 주민자치센터",
+   "via": "미추홀구 동 주민자치센터 소식",
+   "url": "https://www.michuhol.go.kr/dongoffice/board/view.do?sq=365691&board_code=board_77&dept_sq=292&search=eyJkZXB0X3NxIjoiMjkyIiwiYm9hcmRfY29kZSI6ImJvYXJkXzc3In0=",
+   "posted": "2026-11-26",
+   "deadline": "2026-12-01",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "dl_checked": 3
+  },
+  {
    "title": "인천루원중학교 계약제교원(시간강사) 채용 공고",
    "org": "인천광역시교육청 인천광역시서부교육지원청 인천루원중학교",
    "via": "인사혁신처-나라일터",
@@ -1003,30 +951,17 @@
    "last_seen": "2026-12-01"
   },
   {
-   "title": "연수구립도서관 2027년 교육프로그램 강사 공개모집",
+   "title": "2027년 1분기 연수2동 주민자치센터 프로그램 강사 모집 공고",
    "org": "연수구",
    "via": "연수구 채용공고",
-   "url": "https://eminwon.yeonsu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?not_ancmt_mgt_no=51707&pageIndex=1&jndinm=OfrNotAncmtEJB&context=NTIS&homepage_pbs_yn=Y&subCheck=Y&ofr_pageSize=15&not_ancmt_se_code=05&initValue=Y&countYn=Y&not_ancmt_sj=&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-01",
+   "url": "https://eminwon.yeonsu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?not_ancmt_mgt_no=51686&pageIndex=1&jndinm=OfrNotAncmtEJB&context=NTIS&homepage_pbs_yn=Y&subCheck=Y&ofr_pageSize=15&not_ancmt_se_code=05&initValue=Y&countYn=Y&not_ancmt_sj=&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst",
+   "posted": "2026-11-25",
+   "deadline": "2026-12-02",
    "category": "주민자치·평생교육",
    "mine": false,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
-   "dl_checked": 2
-  },
-  {
-   "title": "2027년도 1분기 연수1동 주민자치센터 프로그램 강사 모집 공고",
-   "org": "연수구",
-   "via": "연수구 채용공고",
-   "url": "https://eminwon.yeonsu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?not_ancmt_mgt_no=51760&pageIndex=1&jndinm=OfrNotAncmtEJB&context=NTIS&homepage_pbs_yn=Y&subCheck=Y&ofr_pageSize=15&not_ancmt_se_code=05&initValue=Y&countYn=Y&not_ancmt_sj=&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-01",
-   "category": "주민자치·평생교육",
-   "mine": false,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
-   "dl_checked": 2
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-02",
+   "dl_checked": 3
   },
   {
    "title": "마곡안전체험관 교육강사(기간제 근로자) 채용 공고",
@@ -1277,6 +1212,19 @@
    "last_seen": "2026-12-04"
   },
   {
+   "title": "2027년도 1분기 송도4동 주민자치센터 프로그램 강사 모집 공고",
+   "org": "연수구",
+   "via": "연수구 채용공고",
+   "url": "https://eminwon.yeonsu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?not_ancmt_mgt_no=51696&pageIndex=1&jndinm=OfrNotAncmtEJB&context=NTIS&homepage_pbs_yn=Y&subCheck=Y&ofr_pageSize=15&not_ancmt_se_code=05&initValue=Y&countYn=Y&not_ancmt_sj=&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst",
+   "posted": "2026-11-27",
+   "deadline": "2026-12-04",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-03",
+   "dl_checked": 3
+  },
+  {
    "title": "[시흥시] 소래고등학교 계약제 교원(시간강사) 채용공고(미술-7시간)",
    "org": "경기도교육청",
    "kind": "기간제_사립교사",
@@ -1463,6 +1411,19 @@
    "last_seen": "2026-12-07"
   },
   {
+   "title": "2027년도 1분기 연수1동 주민자치센터 프로그램 강사 모집 공고",
+   "org": "연수구",
+   "via": "연수구 채용공고",
+   "url": "https://eminwon.yeonsu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?not_ancmt_mgt_no=51760&pageIndex=1&jndinm=OfrNotAncmtEJB&context=NTIS&homepage_pbs_yn=Y&subCheck=Y&ofr_pageSize=15&not_ancmt_se_code=05&initValue=Y&countYn=Y&not_ancmt_sj=&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-07",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
+   "dl_checked": 3
+  },
+  {
    "title": "2027년도 남동구치매안심센터 프로그램 강사 모집 공고",
    "org": "남동구",
    "via": "남동구 채용공고",
@@ -1592,9 +1553,22 @@
    "deadline": "2026-12-07",
    "category": "주민자치·평생교육",
    "mine": false,
-   "dl_checked": 2,
+   "dl_checked": 3,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07"
+  },
+  {
+   "title": "2026년 평생교육 강사모집 공고",
+   "org": "인천 사회복지기관",
+   "via": "인천사회복지사협회 구인정보",
+   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25049&page=1&code=jobinfo#sub_bbs",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-07",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "dl_checked": 3,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
   },
   {
    "title": "2027학년도 초등돌봄교실 특기적성 프로그램 강사 모집",
@@ -2074,6 +2048,19 @@
    "last_seen": "2026-12-08"
   },
   {
+   "title": "주안4동 주민자치센터 프로그램 강사 모집 공고",
+   "org": "미추홀구 주민자치센터",
+   "via": "미추홀구 동 주민자치센터 소식",
+   "url": "https://www.michuhol.go.kr/dongoffice/board/view.do?sq=363602&board_code=board_77&dept_sq=299&search=eyJkZXB0X3NxIjoiMjk5IiwiYm9hcmRfY29kZSI6ImJvYXJkXzc3In0=",
+   "posted": "2026-11-24",
+   "deadline": "2026-12-11",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-08",
+   "dl_checked": 3
+  },
+  {
    "title": "[늘봄 기타>기타] 2027학년도 초등돌봄교실 어린이 중국어",
    "org": "인천부곡초등학교 (인천광역시 북부)",
    "kind": "늘봄 강사 요청",
@@ -2185,7 +2172,7 @@
   {
    "title": "2026학년도 가정고등학교 전일제강사(보건) 채용 공고",
    "org": "인천광역시교육청 가정고등학교",
-   "via": "인사혁신처-나라일터, 인천광역시교육청 채용공고, 직행 채용공고",
+   "via": "인사혁신처-나라일터, 직행 채용공고",
    "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=143382",
    "posted": null,
    "deadline": "2026-12-11",
@@ -2294,11 +2281,11 @@
   },
   {
    "title": "2026학년도 인천아라중학교 시간강사 채용 (국어)",
-   "org": "인천아라중학교",
+   "org": "인천광역시교육청 인천광역시서부교육지원청 인천아라중학교",
    "kind": "시간강사",
    "status": "모집중",
-   "via": "인천광역시교육청 채용공고, 나라일터",
-   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3391109",
+   "via": "나라일터",
+   "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&searchJobsecode=020&empmnsn=401549",
    "posted": "2026-12-08",
    "deadline": "2026-12-11",
    "category": "학교·방과후",
@@ -2949,6 +2936,32 @@
    "last_seen": "2026-12-08"
   },
   {
+   "title": "연수구립도서관 2027년 교육프로그램 강사 공개 모집 홍보",
+   "org": "연수구 평생학습관",
+   "via": "연수구 평생학습 강사모집",
+   "url": "https://www.yeonsu.go.kr/lll/notice/teacher_job.asp?page=v&gotopage=1&seq=388&keyfield=&keyword=&s_date=&e_date=&eminwon=&dept_idx=&head_idx=&se_dept_idx=&category=&head_idx_cateYN=&listCnt=",
+   "posted": "2026-11-30",
+   "deadline": "2026-12-22",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-08",
+   "dl_checked": 3
+  },
+  {
+   "title": "연수구립도서관 2027년 교육프로그램 강사 공개모집",
+   "org": "연수구",
+   "via": "연수구 채용공고",
+   "url": "https://eminwon.yeonsu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?not_ancmt_mgt_no=51707&pageIndex=1&jndinm=OfrNotAncmtEJB&context=NTIS&homepage_pbs_yn=Y&subCheck=Y&ofr_pageSize=15&not_ancmt_se_code=05&initValue=Y&countYn=Y&not_ancmt_sj=&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-22",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-08",
+   "dl_checked": 3
+  },
+  {
    "title": "방과후활동서비스 제공인력 채용 공고",
    "org": "늘푸른나무복지관",
    "kind": "아동_청소년복지",
@@ -3287,6 +3300,32 @@
    "last_seen": "2026-12-08"
   },
   {
+   "title": "2027년 인천광역시 여성의광장 교육강사 공개모집(추가) 공고",
+   "org": "인천여성의광장",
+   "via": "인천 여성의광장 공지, 인천시 고시공고(강사)",
+   "url": "https://www.incheon.go.kr/wp/WP020101/3094773",
+   "posted": "2026-11-13",
+   "deadline": "2027-01-04",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "dl_checked": 3,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
+   "title": "2027년 인천광역시 여성의광장 교육강사 공개모집 공고",
+   "org": "인천여성의광장",
+   "via": "인천 여성의광장 공지, 인천시 고시공고(강사)",
+   "url": "https://www.incheon.go.kr/wp/WP020101/3094725",
+   "posted": "2026-11-13",
+   "deadline": "2027-01-04",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "dl_checked": 3,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08"
+  },
+  {
    "title": "오전수업 / 초.중 .고 디지털 진로직업 코칭 강사 모집",
    "org": "와이즈교육",
    "kind": "기술_전문강사",
@@ -3414,7 +3453,7 @@
    "mine": false,
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-01",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "김포 만화학원 애니톡 고등반 보조강사 모집",
@@ -3428,7 +3467,7 @@
    "mine": true,
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-07",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "[김포] 유치원 어린이집 특기강사 모집",
@@ -3442,7 +3481,7 @@
    "mine": false,
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-08",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "[시흥시] 대흥중학교 기간제교원(국어 시간강사) 채용 공고",
@@ -3456,7 +3495,7 @@
    "mine": false,
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-01",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "김포 사회복지 수풀림 월-토 오후 방과후교사 모집",
@@ -3470,7 +3509,7 @@
    "mine": false,
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-08",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "항공정비교강사 채용공고(기관/기체/역학/전자)",
@@ -3482,7 +3521,7 @@
    "deadline": null,
    "category": "학교·방과후",
    "mine": false,
-   "dl_checked": 2,
+   "dl_checked": 3,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-08"
   },
@@ -3495,7 +3534,7 @@
    "deadline": null,
    "category": "기타",
    "mine": false,
-   "dl_checked": 2,
+   "dl_checked": 3,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-08"
   },
@@ -3509,7 +3548,7 @@
    "deadline": null,
    "category": "학교·방과후",
    "mine": false,
-   "dl_checked": 2,
+   "dl_checked": 3,
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05"
   },
@@ -3523,7 +3562,7 @@
    "deadline": null,
    "category": "학교·방과후",
    "mine": false,
-   "dl_checked": 2,
+   "dl_checked": 3,
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-08"
   },
@@ -3537,7 +3576,7 @@
    "deadline": null,
    "category": "기타",
    "mine": false,
-   "dl_checked": 2,
+   "dl_checked": 3,
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-08"
   },
@@ -3550,7 +3589,7 @@
    "deadline": null,
    "category": "주민자치·평생교육",
    "mine": false,
-   "dl_checked": 2,
+   "dl_checked": 3,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   },
@@ -3564,20 +3603,7 @@
    "deadline": null,
    "category": "기타",
    "mine": false,
-   "dl_checked": 2,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "title": "2026년 평생교육 강사모집 공고",
-   "org": "인천 사회복지기관",
-   "via": "인천사회복지사협회 구인정보",
-   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25049&page=1&code=jobinfo#sub_bbs",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "category": "주민자치·평생교육",
-   "mine": false,
-   "dl_checked": 2,
+   "dl_checked": 3,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   }

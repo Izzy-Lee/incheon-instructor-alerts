@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 16:24",
+ "updated": "2026-12-08 16:50",
  "status": [
   {
    "name": "나라장터 입찰공고",
@@ -697,7 +697,7 @@
    "mine": true,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-08",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "[협상에 의한 계약]원주시립미술관 MI 개발 및 사이니지 디자인 설계 용역",
@@ -711,7 +711,7 @@
    "mine": false,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-08",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "[재공고] 운리단길 골목상권 브랜드 및 캐릭터 개발 용역",
@@ -725,7 +725,7 @@
    "mine": false,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-08",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "(유망골목상권)상대원1동 해피마을 브랜드 및 굿즈제작 용역(협상에의한계약)",
@@ -739,7 +739,7 @@
    "mine": false,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-08",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "한양사이버대학교 캐릭터 홍보물 제작 (캐릭터 봉제 인형, 피규어 키링)",
@@ -753,7 +753,7 @@
    "mine": false,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-08",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "박인환 문학 굿즈 개발 제작 및 유통 활성화 용역",
@@ -767,7 +767,7 @@
    "mine": false,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-05",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "2027년 구로창의융합교육장 프로그램 운영 용역",
@@ -781,7 +781,7 @@
    "mine": true,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-07",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "「그림책정원1937」2026년 주제 기획전시 기획 및 조성 용역",
@@ -795,7 +795,7 @@
    "mine": false,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-04",
-   "dl_checked": 2
+   "dl_checked": 3
   },
   {
    "title": "[긴급]2026 순천 IP 활용 프리미엄 굿즈 공모전 대행 용역(협상계약)",
@@ -807,7 +807,7 @@
    "deadline": null,
    "category": "전국 (지역제한 확인)",
    "mine": false,
-   "dl_checked": 2,
+   "dl_checked": 3,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-08"
   },
@@ -821,7 +821,7 @@
    "deadline": null,
    "category": "전국 (지역제한 확인)",
    "mine": false,
-   "dl_checked": 2,
+   "dl_checked": 3,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-08"
   },
@@ -835,7 +835,7 @@
    "deadline": null,
    "category": "전국 (지역제한 확인)",
    "mine": false,
-   "dl_checked": 2,
+   "dl_checked": 3,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
   }
