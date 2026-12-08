@@ -788,5 +788,45 @@
   "mine": false,
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-08"
+ },
+ "826f68bd9bca": {
+  "title": "한국항공대학교 굿즈 제작 구매",
+  "org": "한국항공대학교",
+  "kind": "일반용역 · 3,727만원 · 전국",
+  "via": "나라장터 입찰공고",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886722&bidPbancOrd=000",
+  "posted": "2026-12-08",
+  "deadline": null,
+  "category": "전국 (지역제한 확인)",
+  "mine": false,
+  "dl_checked": 2,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "c080ba2ae03c": {
+  "title": "2027~2028년 울산시립미술관 전시관리 용역(긴급, 장기계속계약)",
+  "org": "울산광역시",
+  "kind": "일반용역 · 126,256만원 · 전국",
+  "via": "나라장터 입찰공고",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886613&bidPbancOrd=000",
+  "posted": "2026-12-08",
+  "deadline": "2026-12-15",
+  "category": "전국 (지역제한 확인)",
+  "mine": false,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "5f18dbe81e85": {
+  "title": "2027학년도 인천상정초등학교 방과후 프로그램 운영 용역 2단계 [규격가격 동시] 입찰 공고",
+  "org": "인천광역시북부교육청 인천상정초등학교",
+  "kind": "일반용역 · 7,406만원 · 인천·근교",
+  "via": "나라장터 입찰공고",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886897&bidPbancOrd=000",
+  "posted": "2026-12-08",
+  "deadline": "2026-12-21",
+  "category": "방과후·늘봄 위탁운영",
+  "mine": false,
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
  }
 }
