@@ -854,5 +854,44 @@
   "mine": false,
   "first_seen": "2026-12-09",
   "last_seen": "2026-12-09"
+ },
+ "4ade153a68d1": {
+  "title": "2027~2028년 서울시립 서서울미술관 시설관리 용역 (장기계속)",
+  "org": "서울특별시 시립미술관",
+  "kind": "일반용역 · 157,601만원 · 전국",
+  "via": "나라장터 입찰공고",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01891616&bidPbancOrd=000",
+  "posted": "2026-12-09",
+  "deadline": "2026-12-15",
+  "category": "전국 (지역제한 확인)",
+  "mine": false,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ "2d80fa2bfce0": {
+  "title": "2027년 지방세 고지서 인쇄 단가계약(소사)",
+  "org": "경기도 부천시 소사구",
+  "kind": "일반용역 · 4,730만원 · 인천·근교",
+  "via": "나라장터 입찰공고",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886835&bidPbancOrd=000",
+  "posted": "2026-12-09",
+  "deadline": "2026-12-15",
+  "category": "인쇄·출판",
+  "mine": true,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ "3047c1d55912": {
+  "title": "2027년 지방세 및 과태료 고지서 등 인쇄ㆍ출력 및 봉합ㆍ봉입 연간 단가계약",
+  "org": "인천광역시 부평구",
+  "kind": "물품 · 17,412만원 · 인천·근교",
+  "via": "나라장터 입찰공고",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01889783&bidPbancOrd=000",
+  "posted": "2026-12-09",
+  "deadline": "2026-12-17",
+  "category": "인쇄·출판",
+  "mine": true,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 05:50",
+ "updated": "2026-12-09 15:07",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
@@ -10,8 +10,8 @@
   {
    "name": "인천광역시교육청 채용공고",
    "ok": true,
-   "total": 200,
-   "hits": 48
+   "total": 0,
+   "hits": 0
   },
   {
    "name": "나라일터",
@@ -46,13 +46,13 @@
   {
    "name": "서해구 채용공고",
    "ok": true,
-   "total": 9,
+   "total": 10,
    "hits": 0
   },
   {
    "name": "검단구 채용공고",
    "ok": true,
-   "total": 9,
+   "total": 8,
    "hits": 0
   },
   {
@@ -70,7 +70,7 @@
   {
    "name": "옹진군 채용공고",
    "ok": true,
-   "total": 9,
+   "total": 10,
    "hits": 0
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "미추홀구 고시공고",
    "ok": true,
-   "total": 10,
+   "total": 8,
    "hits": 0
   },
   {
@@ -167,7 +167,7 @@
    "name": "직행 채용공고",
    "ok": true,
    "total": 158,
-   "hits": 59
+   "hits": 58
   },
   {
    "name": "늘봄허브 학교별 요청",
@@ -178,7 +178,7 @@
   {
    "name": "인천시설공단 채용정보 (직원·기간제)",
    "ok": true,
-   "total": 62,
+   "total": 64,
    "hits": 0
   },
   {
@@ -2159,7 +2159,7 @@
   {
    "title": "2026학년도 가정고등학교 전일제강사(보건) 채용 공고",
    "org": "인천광역시교육청 가정고등학교",
-   "via": "인사혁신처-나라일터, 인천광역시교육청 채용공고, 직행 채용공고",
+   "via": "인사혁신처-나라일터, 직행 채용공고",
    "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=143382",
    "posted": null,
    "deadline": "2026-12-11",
@@ -2271,7 +2271,7 @@
    "org": "인천광역시교육청 인천광역시서부교육지원청 인천아라중학교",
    "kind": "시간강사",
    "status": "모집중",
-   "via": "인사혁신처-나라일터, 인천광역시교육청 채용공고",
+   "via": "인사혁신처-나라일터",
    "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=144279",
    "posted": null,
    "deadline": "2026-12-11",

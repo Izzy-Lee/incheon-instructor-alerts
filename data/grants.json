@@ -864,7 +864,7 @@
   "title": "2026년 유니버설디자인리빙랩 제품 사용성조사 장비 공동활용 지원안내 공고",
   "org": "기업마당",
   "via": "기업마당 지원사업 (인천)",
-  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6280000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000119272",
+  "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=3&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6280000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000119272",
   "posted": "2026-03-06",
   "deadline": "2026-12-31",
   "category": "디자인·상품·콘텐츠",
@@ -989,6 +989,19 @@
   "deadline": "2026-12-21",
   "category": "기타",
   "mine": false,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ "41cddde514c3": {
+  "title": "인천스타트업파크 2027년 1차 신규 입주기업 모집공고",
+  "org": "인천테크노파크",
+  "via": "인천테크노파크 지원사업",
+  "url": "https://www.itp.or.kr/intro.asp?tmid=13",
+  "posted": "2026-12-07",
+  "deadline": "2026-12-09",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "dl_checked": 3,
   "first_seen": "2026-12-09",
   "last_seen": "2026-12-09"
  }
