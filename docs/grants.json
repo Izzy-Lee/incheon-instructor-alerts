@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 15:16",
+ "updated": "2026-12-10 19:06",
  "status": [
   {
    "name": "인천관광공사 공지사항",
@@ -35,7 +35,7 @@
    "name": "K-Startup 모집중 공고",
    "ok": true,
    "total": 38,
-   "hits": 13
+   "hits": 12
   },
   {
    "name": "인천문화재단 재단소식",
@@ -64,13 +64,13 @@
   {
    "name": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
    "ok": true,
-   "total": 8,
+   "total": 9,
    "hits": 0
   },
   {
    "name": "인천시설공단 새소식",
    "ok": true,
-   "total": 54,
+   "total": 55,
    "hits": 0
   },
   {

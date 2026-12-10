@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 15:07",
+ "updated": "2026-12-10 18:57",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
@@ -10,8 +10,8 @@
   {
    "name": "인천광역시교육청 채용공고",
    "ok": true,
-   "total": 200,
-   "hits": 32
+   "total": 0,
+   "hits": 0
   },
   {
    "name": "나라일터",
@@ -86,9 +86,8 @@
   },
   {
    "name": "숭의종합사회복지관 공지",
-   "ok": true,
-   "total": 29,
-   "hits": 0
+   "ok": false,
+   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://sewel.or.kr/post/notice"
   },
   {
    "name": "선학종합사회복지관 채용",
@@ -130,12 +129,12 @@
    "name": "인천사회복지사협회 구인정보",
    "ok": true,
    "total": 63,
-   "hits": 5
+   "hits": 4
   },
   {
    "name": "미추홀구 고시공고",
    "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Max retries exceeded with url: /main/board/list.do?board_code="
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Read timed out. (read timeout=20)"
   },
   {
    "name": "미추홀구 동 주민자치센터 소식",
@@ -162,14 +161,14 @@
   {
    "name": "직행 채용공고",
    "ok": true,
-   "total": 159,
+   "total": 158,
    "hits": 58
   },
   {
    "name": "늘봄허브 학교별 요청",
    "ok": true,
-   "total": 11,
-   "hits": 9
+   "total": 17,
+   "hits": 14
   },
   {
    "name": "인천시설공단 채용정보 (직원·기간제)",
@@ -3207,7 +3206,7 @@
   {
    "title": "2027학년도 인천연일학교 학교방과후교육활동 및 초등 방과후·돌봄(늘봄학교) 개인위탁 강사 공고",
    "org": "인천광역시교육청 인천연일학교",
-   "via": "인사혁신처-나라일터, 인천광역시교육청 채용공고",
+   "via": "인사혁신처-나라일터",
    "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=144971",
    "posted": null,
    "deadline": "2026-12-24",
@@ -3513,6 +3512,71 @@
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-08",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "[늘봄 교과교육>교과교육] 2027학년도 초등 방과후 돌봄 맞춤형 프로그램 강사 모집(교과교육)",
+   "org": "인천선학초등학교 (인천광역시 동부)",
+   "kind": "늘봄 강사 요청",
+   "via": "늘봄허브 학교별 요청",
+   "url": "https://neulbomhub.kosac.re.kr/hmpg/prpb/papr/paprDetail.do?prgrm_pbanc_mng_no=325DC7B2F46511F19D1CF220EFB29E4C",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-04",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "[늘봄 창의·과학>과학] 2027학년도 초등 방과후 돌봄 맞춤형 프로그램 강사 모집(창의과학)",
+   "org": "인천선학초등학교 (인천광역시 동부)",
+   "kind": "늘봄 강사 요청",
+   "via": "늘봄허브 학교별 요청",
+   "url": "https://neulbomhub.kosac.re.kr/hmpg/prpb/papr/paprDetail.do?prgrm_pbanc_mng_no=DBE66067F46411F19D1CF220EFB29E4C",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-04",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "[늘봄 문화·예술>문화] 2027학년도 초등 방과후 돌봄 맞춤형 프로그램 강사 모집(문화예술-책놀이)",
+   "org": "인천선학초등학교 (인천광역시 동부)",
+   "kind": "늘봄 강사 요청",
+   "via": "늘봄허브 학교별 요청",
+   "url": "https://neulbomhub.kosac.re.kr/hmpg/prpb/papr/paprDetail.do?prgrm_pbanc_mng_no=47FE10CEF46411F19D1CF220EFB29E4C",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-04",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "[늘봄 문화·예술>음악] 2027학년도 초등 방과후 돌봄 맞춤형 프로그램 강사 모집(문화예술-음악)",
+   "org": "인천선학초등학교 (인천광역시 동부)",
+   "kind": "늘봄 강사 요청",
+   "via": "늘봄허브 학교별 요청",
+   "url": "https://neulbomhub.kosac.re.kr/hmpg/prpb/papr/paprDetail.do?prgrm_pbanc_mng_no=E2F52B64F46311F19D1CF220EFB29E4C",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-04",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10"
+  },
+  {
+   "title": "[늘봄 문화·예술>미술] 2027학년도 초등 방과후 돌봄 맞춤형 프로그램 강사 모집(문화예술-미술)",
+   "org": "인천선학초등학교 (인천광역시 동부)",
+   "kind": "늘봄 강사 요청",
+   "via": "늘봄허브 학교별 요청",
+   "url": "https://neulbomhub.kosac.re.kr/hmpg/prpb/papr/paprDetail.do?prgrm_pbanc_mng_no=8D509CA5F46311F19D1CF220EFB29E4C",
+   "posted": "2026-12-21",
+   "deadline": "2027-01-04",
+   "category": "미술·공예",
+   "mine": true,
+   "first_seen": "2026-12-10",
    "last_seen": "2026-12-10"
   },
   {
