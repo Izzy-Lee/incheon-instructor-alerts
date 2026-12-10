@@ -722,7 +722,16 @@ def main():
     for src in sources:
         print(f"수집: {src['name']}", flush=True)
         try:
-            items = PARSERS[src["type"]](src)
+            # 한 사이트가 느려도 전체 수집이 멈추지 않게 사이트마다 시간 제한 (기본 2분 30초)
+            import signal
+            def _too_slow(*_):
+                raise TimeoutError("시간 초과")
+            signal.signal(signal.SIGALRM, _too_slow)
+            signal.alarm(int(src.get("time_limit", 150)))
+            try:
+                items = PARSERS[src["type"]](src)
+            finally:
+                signal.alarm(0)
             hits = 0
             src_ex = src.get("exclude") or []
             for it in items:
@@ -761,6 +770,7 @@ def main():
             return False
         return not x.get("deadline") or (x.get("dl_checked") and x.get("deadline") == x.get("posted"))
     looked = 0
+    dl_t0 = time.time()  # 상세 확인은 한 번에 최대 4분
     def check(x):
         nonlocal looked
         looked += 1
@@ -777,12 +787,12 @@ def main():
         if prev.get("deadline") and not needs_check(prev):
             it["deadline"], it["dl_checked"] = prev["deadline"], prev.get("dl_checked")
             continue
-        if looked >= 40 or not str(it.get("url", "")).startswith("http") or not needs_check({**prev, "posted": it.get("posted")}):
+        if (looked >= 40 or time.time() - dl_t0 > 240) or not str(it.get("url", "")).startswith("http") or not needs_check({**prev, "posted": it.get("posted")}):
             continue
         it["deadline"] = None
         check(it)
     for pid, p in db.items():  # 이번에 목록에서 안 보였지만 페이지에 남아 있는 공고도 한 번 확인
-        if pid in found or looked >= 40 or not str(p.get("url", "")).startswith("http") or not needs_check(p):
+        if pid in found or (looked >= 40 or time.time() - dl_t0 > 240) or not str(p.get("url", "")).startswith("http") or not needs_check(p):
             continue
         check(p)
     for pid in [k for k, v in found.items() if to_date(v.get("deadline")) and to_date(v["deadline"]) < TODAY]:
