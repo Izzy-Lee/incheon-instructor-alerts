@@ -163,6 +163,7 @@
   name: 미추홀구 동 주민자치센터 소식
   org: 미추홀구 주민자치센터
   type: links
+  time_limit: 240   # 동 게시판 21개를 동시에 읽음 (미추홀구 사이트가 느림)
   url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_77
   urls:
     - https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_77&dept_sq=287

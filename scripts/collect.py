@@ -157,16 +157,27 @@ def parse_platform(src):
 
 
 def parse_links(src):
-    """일반 게시판: 날짜가 함께 적힌 줄(tr/li)의 링크를 공고로 본다. urls 목록이 있으면 모두 읽는다."""
+    """일반 게시판: 날짜가 함께 적힌 줄(tr/li)의 링크를 공고로 본다. urls 목록이 있으면 모두 읽는다.
+    게시판이 여러 개면 동시에 읽고, 시간 제한 안에 끝난 것만 쓴다 (느린 사이트 하나가 전체를 막지 않게)."""
     urls = src.get("urls") or [src["url"]]
+    if len(urls) == 1:
+        return _parse_links_page({**src, "url": urls[0]}, set())
+    from concurrent.futures import ThreadPoolExecutor, wait
+    limit = int(src.get("time_limit", 150)) - 15
+    pool = ThreadPoolExecutor(max_workers=min(8, len(urls)))
+    futs = [pool.submit(_parse_links_page, {**src, "url": u}, set()) for u in urls]
+    done, pending = wait(futs, timeout=limit)
+    pool.shutdown(wait=False, cancel_futures=True)
     out, seen = [], set()
-    for u in urls:
-        try:
-            out += _parse_links_page({**src, "url": u}, seen)
-        except Exception:  # noqa: BLE001
-            if len(urls) == 1:
-                raise
-        time.sleep(0.3)
+    for f in futs:
+        if f in done and not f.exception():
+            for it in f.result():
+                if it["url"] not in seen:
+                    seen.add(it["url"]); out.append(it)
+    if pending:
+        print(f"  {len(pending)}/{len(urls)}개 게시판은 시간 안에 못 읽음", flush=True)
+    if not out and all(f in done and f.exception() for f in futs):
+        raise futs[0].exception()
     return out
 
 
@@ -727,7 +738,7 @@ def main():
             def _too_slow(*_):
                 raise TimeoutError("시간 초과")
             signal.signal(signal.SIGALRM, _too_slow)
-            signal.alarm(int(src.get("time_limit", 150)))
+            signal.alarm(int(src.get("time_limit", 150)) + 30)
             try:
                 items = PARSERS[src["type"]](src)
             finally:
