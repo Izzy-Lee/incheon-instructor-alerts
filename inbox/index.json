@@ -154,67 +154,35 @@
   "title": "[연수구노인복지관]2027년 노년사회화교육 프로그램 유급강사 모집공고",
   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25073&page=1&code=jobinfo#sub_bbs",
   "folderName": "2026-12-22 인천 사회복지기관 - [연수구노인복지관]2027년 노년사회화교육 프로그램 유급강사 모집공고",
-  "tries": 3,
-  "at": "2026-12-11 11:54",
+  "tries": 4,
+  "at": "2026-12-12 04:21",
   "status": "failed",
   "note": "첨부파일을 못 찾음 (페이지 23,778자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
- },
- "1944899244fe": {
-  "key": "2027연송초문화예술강사모집",
-  "title": "2027 연송초 문화예술강사 모집",
-  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3391657",
-  "folderName": "2026-12-14 인천연송초등학교 - 2027 연송초 문화예술강사 모집",
-  "tries": 1,
-  "at": "2026-12-11 11:55",
-  "files": [
-   {
-    "stored": "1.hwpx",
-    "name": "2027학년도 문화예술교육강사 모집 공고문.hwpx"
-   }
-  ],
-  "status": "ready",
-  "note": ""
- },
- "c28cc0b5993e": {
-  "key": "2027학년도인천석암초등학교초등돌봄교실특기적성개인위탁강사채용공고",
-  "title": "2027학년도 인천석암초등학교 초등돌봄교실 특기적성 개인위탁강사 채용 공고",
-  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3391688",
-  "folderName": "2026-12-17 인천석암초등학교 - 2027학년도 인천석암초등학교 초등돌봄교실 특기적성 개인위탁강사 채용 공고",
-  "tries": 1,
-  "at": "2026-12-11 11:55",
-  "files": [
-   {
-    "stored": "1.hwpx",
-    "name": "2027학년도 초등돌봄교실  특기적성 프로그램 개인위탁강사 채용 공고.hwpx"
-   }
-  ],
-  "status": "ready",
-  "note": ""
- },
- "a22e3d5786e0": {
-  "key": "2027학년도인천연일학교학교방과후교육활동및초등방과후돌봄늘봄학교개인위탁강사공고",
-  "title": "2027학년도 인천연일학교 학교방과후교육활동 및 초등 방과후·돌봄(늘봄학교) 개인위탁 강사 공고",
-  "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=144971",
-  "folderName": "2026-12-24 인천광역시교육청 인천연일학교 - 2027학년도 인천연일학교 학교방과후교육활동 및 초등 방과후·돌봄(늘봄학교) 개인위탁 강사 공고",
-  "tries": 1,
-  "at": "2026-12-11 11:55",
-  "files": [
-   {
-    "stored": "1.hwp",
-    "name": "2027학년도 학교방과후교육활동 및 초등 방과후·돌봄(늘봄) 강사 채용 공고.hwp"
-   }
-  ],
-  "status": "ready",
-  "note": ""
  },
  "b8b1e2c02e19": {
   "key": "영종노인복지관2027년노년사회화교육건강생활지원프로그램강사모집공고",
   "title": "[영종노인복지관] 2027년 노년사회화교육 · 건강생활지원 프로그램 강사 모집 공고",
   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25089&page=1&code=jobinfo#sub_bbs",
   "folderName": "인천 사회복지기관 - [영종노인복지관] 2027년 노년사회화교육 · 건강생활지원 프로그램 강사 모집 공고",
-  "tries": 1,
-  "at": "2026-12-11 11:55",
+  "tries": 2,
+  "at": "2026-12-12 04:22",
   "status": "failed",
   "note": "첨부파일을 못 찾음 (페이지 14,320자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
+ },
+ "3e329f323cc8": {
+  "key": "인천송현초등학교특기적성프로그램외부강사모집공고",
+  "title": "인천송현초등학교 특기적성 프로그램 외부 강사 모집 공고",
+  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3391885",
+  "folderName": "2026-12-17 인천송현초등학교 - 인천송현초등학교 특기적성 프로그램 외부 강사 모집 공고",
+  "tries": 1,
+  "at": "2026-12-12 04:22",
+  "files": [
+   {
+    "stored": "1.hwp",
+    "name": "2027학년도 초등돌봄교실 특기적성프로그램 외부 강사 모집 공고.hwp"
+   }
+  ],
+  "status": "ready",
+  "note": ""
  }
 }
