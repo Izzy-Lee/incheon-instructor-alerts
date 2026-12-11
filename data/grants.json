@@ -1001,5 +1001,42 @@
   "dl_checked": 3,
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-10"
+ },
+ "9def7dcdbf68": {
+  "title": "2027년 디지털기술융합센터 입주기업 모집공고(1차)",
+  "org": "인천테크노파크",
+  "via": "인천테크노파크 지원사업",
+  "url": "https://www.itp.or.kr/intro.asp?tmid=13",
+  "posted": "2026-12-10",
+  "deadline": "2026-12-11",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "f5210de19152": {
+  "title": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179986",
+  "posted": "2026-12-11",
+  "deadline": "2026-12-16",
+  "category": "기타",
+  "mine": false,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ "d4ec8cf1046c": {
+  "title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985",
+  "posted": "2026-12-11",
+  "deadline": "2027-01-05",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
  }
 }

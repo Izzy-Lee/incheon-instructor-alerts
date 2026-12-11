@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 10:59",
+ "updated": "2026-12-11 20:09",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
@@ -11,13 +11,13 @@
    "name": "인천광역시교육청 채용공고",
    "ok": true,
    "total": 200,
-   "hits": 38
+   "hits": 34
   },
   {
    "name": "나라일터",
    "ok": true,
-   "total": 47,
-   "hits": 13
+   "total": 46,
+   "hits": 14
   },
   {
    "name": "미추홀구 채용공고",
@@ -44,14 +44,13 @@
   },
   {
    "name": "서해구 채용공고",
-   "ok": true,
-   "total": 9,
-   "hits": 0
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.seohae.go.kr', port=443): Read timed out. (read timeout=20)"
   },
   {
    "name": "검단구 채용공고",
    "ok": true,
-   "total": 8,
+   "total": 7,
    "hits": 0
   },
   {
@@ -162,8 +161,8 @@
   {
    "name": "직행 채용공고",
    "ok": true,
-   "total": 161,
-   "hits": 59
+   "total": 163,
+   "hits": 62
   },
   {
    "name": "늘봄허브 학교별 요청",
@@ -174,7 +173,7 @@
   {
    "name": "인천시설공단 채용정보 (직원·기간제)",
    "ok": true,
-   "total": 62,
+   "total": 58,
    "hits": 0
   },
   {
@@ -2515,7 +2514,7 @@
    "org": "명신여자고등학교",
    "kind": "시간강사",
    "status": "모집중",
-   "via": "인천광역시교육청 채용공고, 나라일터",
+   "via": "인천광역시교육청 채용공고, 나라일터, 직행 채용공고",
    "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392004",
    "posted": "2026-12-11",
    "deadline": "2026-12-15",
@@ -2615,6 +2614,20 @@
    "posted": "2026-12-10",
    "deadline": "2026-12-16",
    "category": "주민자치·평생교육",
+   "mine": false,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "2027학년도 1인3악기 강사 채용공고",
+   "org": "인천명선초등학교",
+   "kind": "시간강사, 예체능강사",
+   "status": "모집중",
+   "via": "인천광역시교육청 채용공고",
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392067",
+   "posted": "2026-12-11",
+   "deadline": "2026-12-16",
+   "category": "학교·방과후",
    "mine": false,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11"
@@ -2763,6 +2776,34 @@
    "via": "인천광역시교육청 채용공고",
    "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3391885",
    "posted": "2026-12-10",
+   "deadline": "2026-12-17",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "2027학년도 대중예술영재교육원 강사 채용 공고",
+   "org": "인천대중예술고등학교",
+   "kind": "시간강사, 예체능강사, 방과후강사, 기타",
+   "status": "모집중",
+   "via": "인천광역시교육청 채용공고, 나라일터",
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392084",
+   "posted": "2026-12-11",
+   "deadline": "2026-12-17",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "2027학년도 인천화전유치원 특수학급 종일제 특성화 활동 강사(오르프) 채용공고",
+   "org": "인천화전유치원",
+   "kind": "예체능강사",
+   "status": "대기중",
+   "via": "인천광역시교육청 채용공고",
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392046",
+   "posted": "2026-12-11",
    "deadline": "2026-12-17",
    "category": "학교·방과후",
    "mine": false,
@@ -2971,7 +3012,7 @@
   {
    "title": "2026학년도 인천온라인학교 시간강사(보건) 채용 공고",
    "org": "인천광역시교육청 인천온라인학교",
-   "via": "나라일터",
+   "via": "나라일터, 직행 채용공고",
    "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&searchJobsecode=020&empmnsn=401874",
    "posted": "2026-12-11",
    "deadline": "2026-12-18",
@@ -3005,6 +3046,20 @@
    "mine": false,
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-30"
+  },
+  {
+   "title": "2027학년도 초등 방과후 돌봄교실 특기적성 강사 채용 공고(토탈공예,레크레이션)",
+   "org": "인천주원초등학교",
+   "kind": "돌봄",
+   "status": "모집중",
+   "via": "인천광역시교육청 채용공고",
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392124",
+   "posted": "2026-12-11",
+   "deadline": "2026-12-19",
+   "category": "미술·공예",
+   "mine": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
   },
   {
    "title": "강서구립봉제산어르신복지센터 건강교실 강사 채용 공고",
@@ -3101,7 +3156,7 @@
    "title": "2026년 평생교육 강사모집 공고",
    "org": "인천 사회복지기관",
    "via": "인천사회복지사협회 구인정보",
-   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25049&page=1&code=jobinfo#sub_bbs",
+   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25049&page=2&code=jobinfo#sub_bbs",
    "posted": "2026-12-07",
    "deadline": "2026-12-22",
    "category": "주민자치·평생교육",
@@ -3825,6 +3880,32 @@
    "last_seen": "2026-12-11"
   },
   {
+   "title": "[편집디자인] 초등학생 방과후 및 늘봄 교재 편집디자이너 모집",
+   "org": "창의개발",
+   "kind": "출판_편집",
+   "via": "직행 채용공고",
+   "url": "https://zighang.com/recruitment/c8da4f3c-fa3d-4cdb-8169-df10723f73be",
+   "posted": "2026-12-11",
+   "deadline": "2027-01-10",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "2027 (인천) 음악,오감 특강 강사님 모십니다.",
+   "org": "상상교육",
+   "kind": "학습지_방문교사",
+   "via": "직행 채용공고",
+   "url": "https://zighang.com/recruitment/ae2ec2a6-eb4c-4142-96c7-7725f916fdd5",
+   "posted": "2026-12-11",
+   "deadline": "2027-01-11",
+   "category": "기타",
+   "mine": false,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11"
+  },
+  {
    "title": "강서SLP 유치부 방과후수업선생님",
    "org": "에스엘피에듀",
    "kind": "방과후_시간교사",
@@ -3913,6 +3994,19 @@
    "category": "학교·방과후",
    "mine": false,
    "first_seen": "2026-12-08",
+   "last_seen": "2026-12-11"
+  },
+  {
+   "title": "공예보조강사",
+   "org": "한국공예전승협회",
+   "kind": "기타교육",
+   "via": "직행 채용공고",
+   "url": "https://zighang.com/recruitment/6136684a-566b-4164-a9d8-d72d48497cad",
+   "posted": "2026-12-11",
+   "deadline": "2027-02-10",
+   "category": "미술·공예",
+   "mine": true,
+   "first_seen": "2026-12-11",
    "last_seen": "2026-12-11"
   },
   {
