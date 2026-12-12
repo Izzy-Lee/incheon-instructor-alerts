@@ -1,60 +1,10 @@
 {
- "updated": "2026-12-12 20:41",
+ "updated": "2026-12-13 03:14",
  "watch": [
   "ifac-notice",
   "ito"
  ],
  "events": [
-  {
-   "key": "공상주단체육성지원사업참여공",
-   "kind": "history",
-   "name": "공연장상주단체 육성지원사업 참여 공연장 모집 공고",
-   "org": "인천문화재단",
-   "date": "2026-11-17",
-   "category": "예술·창작·교육",
-   "mine": true,
-   "basis": [
-    {
-     "type": "작년 공고",
-     "title": "2027 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
-     "date": "2026-11-03",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
-     "via": "인천문화재단 재단소식",
-     "source_id": "ifac-notice"
-    },
-    {
-     "type": "작년 공고",
-     "title": "2026 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
-     "date": "2025-11-17",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
-     "via": "인천문화재단 재단소식",
-     "source_id": "ifac-notice"
-    },
-    {
-     "type": "작년 공고",
-     "title": "2027 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
-     "date": "2026-11-03",
-     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
-     "via": "인천문화재단 지원사업 공고",
-     "source_id": "ifac-support"
-    },
-    {
-     "type": "작년 공고",
-     "title": "2026 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
-     "date": "2025-11-17",
-     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
-     "via": "인천문화재단 지원사업 공고",
-     "source_id": "ifac-support"
-    }
-   ],
-   "status": "공고 떴음",
-   "actual": {
-    "title": "2027 공연장상주단체 육성지원사업 공모 공고",
-    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-    "deadline": "2026-12-09",
-    "found": "2026-11-26"
-   }
-  },
   {
    "key": "예술창작지원사업설명회11261241226",
    "kind": "history",
@@ -2733,6 +2683,50 @@
      "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
+    }
+   ],
+   "status": "예고"
+  },
+  {
+   "key": "공상주단체육성지원사업참여공",
+   "kind": "history",
+   "name": "공연장상주단체 육성지원사업 참여 공연장 모집 공고",
+   "org": "인천문화재단",
+   "date": "2027-11-03",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "basis": [
+    {
+     "type": "작년 공고",
+     "title": "2027 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
+     "date": "2026-11-03",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
+     "via": "인천문화재단 재단소식",
+     "source_id": "ifac-notice"
+    },
+    {
+     "type": "작년 공고",
+     "title": "2026 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
+     "date": "2025-11-17",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
+     "via": "인천문화재단 재단소식",
+     "source_id": "ifac-notice"
+    },
+    {
+     "type": "작년 공고",
+     "title": "2027 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
+     "date": "2026-11-03",
+     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
+     "via": "인천문화재단 지원사업 공고",
+     "source_id": "ifac-support"
+    },
+    {
+     "type": "작년 공고",
+     "title": "2026 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
+     "date": "2025-11-17",
+     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
+     "via": "인천문화재단 지원사업 공고",
+     "source_id": "ifac-support"
     }
    ],
    "status": "예고"
