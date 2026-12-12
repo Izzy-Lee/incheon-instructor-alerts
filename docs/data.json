@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 10:53",
+ "updated": "2026-12-12 20:29",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
@@ -11,7 +11,7 @@
    "name": "인천광역시교육청 채용공고",
    "ok": true,
    "total": 200,
-   "hits": 34
+   "hits": 32
   },
   {
    "name": "나라일터",
@@ -22,7 +22,7 @@
   {
    "name": "미추홀구 채용공고",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Read timed out. (read timeout=20)"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Max retries exceeded with url: /main/board/list.do?board_code="
   },
   {
    "name": "연수구 채용공고",
@@ -51,7 +51,7 @@
   {
    "name": "검단구 채용공고",
    "ok": true,
-   "total": 7,
+   "total": 10,
    "hits": 0
   },
   {
@@ -140,7 +140,7 @@
   {
    "name": "미추홀구 동 주민자치센터 소식",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Read timed out. (read timeout=20)"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Max retries exceeded with url: /dongoffice/board/list.do?board"
   },
   {
    "name": "미추홀구 평생학습관 공지",
@@ -162,8 +162,8 @@
   {
    "name": "직행 채용공고",
    "ok": true,
-   "total": 162,
-   "hits": 60
+   "total": 164,
+   "hits": 62
   },
   {
    "name": "늘봄허브 학교별 요청",
@@ -174,7 +174,7 @@
   {
    "name": "인천시설공단 채용정보 (직원·기간제)",
    "ok": true,
-   "total": 58,
+   "total": 62,
    "hits": 0
   },
   {
@@ -2979,7 +2979,7 @@
    "title": "[연수구노인복지관]2027년 노년사회화교육 프로그램 유급강사 모집공고",
    "org": "인천 사회복지기관",
    "via": "인천사회복지사협회 구인정보",
-   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25073&page=1&code=jobinfo#sub_bbs",
+   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25073&page=2&code=jobinfo#sub_bbs",
    "posted": "2026-12-08",
    "deadline": "2026-12-22",
    "category": "주민자치·평생교육",
@@ -3716,6 +3716,19 @@
    "last_seen": "2026-12-12"
   },
   {
+   "title": "연극영화과 뮤지컬과 고등부 무용강사 채용",
+   "org": "레이아트연기학원",
+   "kind": "기타교육",
+   "via": "직행 채용공고",
+   "url": "https://zighang.com/recruitment/7e5d7e12-58be-4aba-b894-c29ff4a67e52",
+   "posted": "2026-12-12",
+   "deadline": "2027-01-12",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  {
    "title": "강서SLP 유치부 방과후수업선생님",
    "org": "에스엘피에듀",
    "kind": "방과후_시간교사",
@@ -4034,6 +4047,20 @@
    "posted": "2026-12-12",
    "deadline": null,
    "category": "기타",
+   "mine": false,
+   "dl_checked": 3,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12"
+  },
+  {
+   "title": "[2027 용인,동탄,경기북부 관내초등학교] 방과후학교 미니어처 강사모집",
+   "org": "화담에듀",
+   "kind": "방과후_시간교사",
+   "via": "직행 채용공고",
+   "url": "https://zighang.com/recruitment/959ae886-817c-45b2-8f4f-abab9e8bdf8d",
+   "posted": "2026-12-12",
+   "deadline": null,
+   "category": "학교·방과후",
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-12",
