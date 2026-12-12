@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 20:18",
+ "updated": "2026-12-12 11:01",
  "status": [
   {
    "name": "인천관광공사 공지사항",
@@ -63,14 +63,13 @@
   },
   {
    "name": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
-   "ok": true,
-   "total": 9,
-   "hits": 0
+   "ok": false,
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.bojo.go.kr/da/retrieveTaskReqstList.do"
   },
   {
    "name": "인천시설공단 새소식",
    "ok": true,
-   "total": 54,
+   "total": 55,
    "hits": 0
   },
   {
@@ -82,7 +81,7 @@
   {
    "name": "기업마당 지원사업 (인천)",
    "ok": true,
-   "total": 52,
+   "total": 49,
    "hits": 9
   },
   {
@@ -95,7 +94,7 @@
    "name": "한국공예디자인문화진흥원 사업공모",
    "ok": true,
    "total": 10,
-   "hits": 1
+   "hits": 0
   },
   {
    "name": "인천소상공인종합지원센터 공지",
@@ -112,7 +111,7 @@
   {
    "name": "국가유산진흥원 공지 (K-Heritage 상품공모)",
    "ok": true,
-   "total": 13,
+   "total": 12,
    "hits": 0
   }
  ],
@@ -903,7 +902,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "2026년 모두의 창업 재도전 프로그램 2회차 \"Startup Re– AI로 다시 만드는 창업 아이디어\" 참여자 모집",
@@ -915,7 +914,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "문경시 1인 창조기업 지원센터 입주기업 모집 공고",
@@ -927,7 +926,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
@@ -939,7 +938,7 @@
    "category": "기타",
    "mine": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "2026년 강북창업지원센터 12월 창업상담 프로그램 참가자 모집",
@@ -951,7 +950,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
@@ -963,7 +962,7 @@
    "category": "기타",
    "mine": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "2027 상반기 중랑창업지원센터 신규 입주기업 모집",
@@ -975,7 +974,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
@@ -987,7 +986,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "[인천] 인천스타트업파크 부스트 스타트업(MWC 2027) 참가기업 모집 공고",
@@ -999,7 +998,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "[숭실대학교 캠퍼스타운] 프로그래밍 머슬캠프: 인공지능과 데이터 활용과정 참여자 모집",
@@ -1011,7 +1010,7 @@
    "category": "기타",
    "mine": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "2027년 한국장학재단 창업기숙사 입주생 모집 안내",
@@ -1023,7 +1022,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "[인천] 2027년 예비마을기업 모집 공고",
@@ -1035,7 +1034,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "[인천] 2027년 마을기업 모집 공고",
@@ -1047,7 +1046,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "2026년 인천상회 상생 파트너스 모집(2.23.~ 상시모집)",
@@ -1059,7 +1058,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "2026년 중앙부처 및 지자체 창업지원사업 통합공고",
@@ -1071,7 +1070,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "2026년 한라대학교 창업보육센터 12월 신규입주기업 모집 공고",
@@ -1083,7 +1082,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "2026년 하반기 인천 단체관광객 유치 인센티브제 운영 공고",
@@ -1095,7 +1094,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "[인천] 2026년 시제품제작 장비 (3D 프린팅) 공동활용 지원 공고",
@@ -1107,19 +1106,19 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "2026년 유니버설디자인리빙랩 제품 사용성조사 장비 공동활용 지원안내 공고",
    "org": "기업마당",
    "via": "기업마당 지원사업 (인천)",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=3&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6280000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000119272",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=2&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6280000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000119272",
    "posted": "2026-03-06",
    "deadline": "2026-12-31",
    "category": "디자인·상품·콘텐츠",
    "mine": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "[인천] 2026년 가상융합산업 콘텐츠 제작 장비 임차지원 공고(인천 가상융합산업 혁신센터)",
@@ -1131,7 +1130,7 @@
    "category": "디자인·상품·콘텐츠",
    "mine": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "[인천] 중국 선양시 온ㆍ오프라인 입점 지원사업 연계 지원 참가업체 모집 공고",
@@ -1143,7 +1142,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
@@ -1155,7 +1154,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   }
  ]
 }
