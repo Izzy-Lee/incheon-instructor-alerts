@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 09:31",
+ "updated": "2026-12-13 18:17",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
@@ -135,12 +135,12 @@
   {
    "name": "미추홀구 고시공고",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Read timed out. (read timeout=20)"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Max retries exceeded with url: /main/board/list.do?board_code="
   },
   {
    "name": "미추홀구 동 주민자치센터 소식",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Read timed out. (read timeout=20)"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Max retries exceeded with url: /dongoffice/board/list.do?board"
   },
   {
    "name": "미추홀구 평생학습관 공지",
