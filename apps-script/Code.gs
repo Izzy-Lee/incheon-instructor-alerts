@@ -13,7 +13,7 @@
 const REPO = 'Izzy-Lee/incheon-instructor-alerts';
 const BRANCH = 'main';
 const HEAD = ['key', 'state', 'title', 'url', 'org', 'deadline', 'at', 'saved', 'folder', 'note', 'tries', 'result'];
-const RESULTS = ['', 'doc_pass', 'interview', 'final', 'fail', 'noshow', 'giveup']; // 지원완료 공고의 결과
+const RESULTS = ['', 'waiting', 'doc_pass', 'interview', 'interviewed', 'final', 'fail', 'noshow', 'giveup']; // 지원완료 공고의 결과
 const P = PropertiesService.getScriptProperties();
 
 /** 처음 한 번 실행: 시트·드라이브 폴더·10분 트리거를 만든다. 여러 번 실행해도 괜찮음. */

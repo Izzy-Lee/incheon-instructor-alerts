@@ -165,7 +165,7 @@ function setMark(p, state) {
   render();
 }
 // 지원완료한 공고의 결과
-const RESULTS = [['', '결과 입력'], ['doc_pass', '📄 서류 합격'], ['interview', '🗣 면접 예정'], ['final', '🎉 최종 합격'], ['fail', '❌ 불합격'], ['noshow', '🚫 면접 불참·일정 안 맞음'], ['giveup', '↩ 포기']];
+const RESULTS = [['', '결과 입력'], ['waiting', '📮 접수 완료·결과 대기'], ['doc_pass', '📄 서류 합격'], ['interview', '🗣 면접 예정'], ['interviewed', '✔ 면접 완료'], ['final', '🎉 최종 합격'], ['fail', '❌ 불합격'], ['noshow', '🚫 면접 불참·일정 안 맞음'], ['giveup', '↩ 포기']];
 const resultLabel = r => (RESULTS.find(x => x[0] === r) || ['', ''])[1];
 function setResult(p, r) {
   const k = keyOf(p); if (!marks[k]) return;
