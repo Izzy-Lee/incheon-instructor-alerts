@@ -166,3 +166,11 @@
   type: links
   url: https://www.kh.or.kr/brd/board/644/L/SITES/100/menu/371
   exclude: [인턴십, 연습실, 공연, 지방자치단체, 채용, 이벤트, 만족도, 결과, 합격, 휴관, 관람]
+
+- id: newborn-letter
+  name: 뉴본 뉴스레터 (주간 스타트업 정책 모음)
+  org: 뉴본(아크디제이)
+  type: stibee
+  url: https://newborn.stibee.com
+  issues: 2        # 최근 2호만 (매주 월요일 발행)
+  exclude: [진주, 강원, 전남, 광주, 전북, 경북, 대구, 대전, 충북, 청주, 김해, 도봉, 부산, 울산, 세종, 제주, 경남, 충남, 베트남, 반도체, 스마트공장, 농·식품, 청년창업농]

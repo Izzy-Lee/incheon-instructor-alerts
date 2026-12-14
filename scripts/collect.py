@@ -614,7 +614,38 @@ def parse_bojo(src):
     return out
 
 
-PARSERS = {"losims": parse_losims, "bojo": parse_bojo, "g2b": parse_g2b, "neulbom": parse_neulbom, "zighang": parse_zighang, "eminwon": parse_eminwon, "platform": parse_platform, "links": parse_links, "gojobs": parse_gojobs, "ice": parse_ice, "rss": parse_rss}
+def parse_stibee(src):
+    """스티비 뉴스레터 아카이브: 최근 호(issues개)의 목록(li)에서 링크 걸린 지원사업을 공고로 본다. 제목 끝 (12/16) = 마감."""
+    base = src["url"].rstrip("/")
+    nums = sorted({int(n) for n in re.findall(r'href="/p/(\d+)"', fetch(base + "/"))}, reverse=True)[: src.get("issues", 2)]
+    out, seen = [], set()
+    for n in nums:
+        soup = BeautifulSoup(fetch(f"{base}/p/{n}"), "html.parser")
+        for li in soup.find_all("li"):
+            a = li.find("a", href=True)
+            if not a or not a["href"].startswith("http") or any(x in a["href"] for x in ("stib.ee", "stibee.com", "forms.gle", "instagram", "blog.naver")):
+                continue
+            text = clean(li.get_text(" "))
+            if a["href"] in seen or len(text) < 6:
+                continue
+            seen.add(a["href"])
+            dl = None
+            m = re.search(r"\((\d{1,2})/(\d{1,2})\)\s*$", text)
+            if m:
+                mo, dd = int(m[1]), int(m[2])
+                y = TODAY.year + (1 if mo < TODAY.month - 1 else 0)
+                try:
+                    dl = datetime(y, mo, dd).date().isoformat()
+                except ValueError:
+                    dl = None
+                text = text[: m.start()].strip()
+            out.append({"title": text, "org": src.get("org", ""), "kind": f"뉴스레터 {n}호", "via": src["name"],
+                        "url": a["href"], "posted": None, "deadline": dl, "extra": ""})
+        time.sleep(0.5)
+    return out
+
+
+PARSERS = {"stibee": parse_stibee, "losims": parse_losims, "bojo": parse_bojo, "g2b": parse_g2b, "neulbom": parse_neulbom, "zighang": parse_zighang, "eminwon": parse_eminwon, "platform": parse_platform, "links": parse_links, "gojobs": parse_gojobs, "ice": parse_ice, "rss": parse_rss}
 
 
 # ---------- 분류 ----------
