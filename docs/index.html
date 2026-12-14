@@ -243,7 +243,7 @@ function render() {
   if (view === 'applied') rows.forEach(p => gCount[RGROUP(marks[keyOf(p)]?.result || '')]++);
   let lastG = null;
 
-  $('#list').innerHTML = (view === 'applied' && rows.length ? `<div class="rsum">${['go', 'wait', 'end'].map(g => `<span class="rs ${g}"><b>${gCount[g]}</b> ${RGROUP_INFO[g][0].slice(3)}</span>`).join('')}</div>` : '') + (rows.length ? rows.map((p, i) => {
+  $('#list').innerHTML = (view === 'applied' && rows.length ? `<div class="rsum">${['go', 'wait', 'end'].map(g => `<span class="rs ${g}"><b>${gCount[g]}</b> ${({go: '합격·진행 중', wait: '결과 대기 중', end: '불합격·끝'})[g]}</span>`).join('')}</div>` : '') + (rows.length ? rows.map((p, i) => {
     let head = '';
     if (view === 'applied') { const g = RGROUP(marks[keyOf(p)]?.result || ''); if (g !== lastG) { lastG = g; head = `<div class="rhead ${g}">${RGROUP_INFO[g][0]} <small>${gCount[g]}건 · ${RGROUP_INFO[g][1]}</small></div>`; } }
     const s = stateOf(p);
