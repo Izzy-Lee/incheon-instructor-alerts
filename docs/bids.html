@@ -289,7 +289,8 @@ function render() {
              <button class="act doneOn" data-a="plan" title="누르면 지원예정으로 되돌려요">✅ 지원완료</button>
              <button class="act" data-a="hold" title="지원을 접었거나 잠시 미뤄 둘 때 지원보류 탭으로 옮겨요">⏸ 지원보류</button>`
           : s === 'hold'
-          ? `<button class="act holdOn" data-a="plan" title="누르면 지원예정으로 되돌려요">⏸ 지원보류</button>
+          ? `<button class="act" data-a="plan" title="지원예정 탭으로 옮겨요">☆ 지원예정</button>
+             <button class="act holdOn" data-a="plan" title="누르면 지원예정으로 되돌려요">⏸ 지원보류</button>
              <button class="act" data-a="hidden">숨기기</button>`
           : `<button class="act ${s === 'plan' ? 'planOn' : ''}" data-a="${s === 'plan' ? '' : 'plan'}">${s === 'plan' ? '★ 지원예정' : '☆ 지원예정'}</button>
              ${s === 'plan' ? `<button class="act" data-a="applied">✅ 지원완료</button>
