@@ -27,6 +27,12 @@
   .item.applied.rg-wait { border-left:6px solid #e0a800; background:#fffaeb; }
   .item.applied.rg-end { border-left:6px solid #b5b5b5; background:#f6f6f6; opacity:.7; }
   .item.applied.rg-end a { text-decoration:line-through; text-decoration-color:#bbb; }
+  .memo { margin-top:8px; padding:8px 10px; background:#fff; border:1px dashed #c9c9c9; border-radius:8px; font-size:13px; line-height:1.5; color:#333; cursor:pointer; white-space:normal; }
+  .memo:hover { border-color:#888; }
+  .mbtn { border:1px solid #ccc; background:#fff; border-radius:8px; padding:5px 12px; font-size:13px; cursor:pointer; margin-top:6px; }
+  .memoAdd { margin-top:6px; background:none; border:none; color:#777; font-size:12px; cursor:pointer; padding:2px 0; }
+  .memoAdd:hover { color:#222; text-decoration:underline; }
+  .memoEdit textarea { width:100%; margin-top:8px; font:inherit; font-size:13px; padding:8px; border:1px solid #bbb; border-radius:8px; box-sizing:border-box; }
   .rsum { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0 10px; }
   .rs { padding:6px 12px; border-radius:20px; font-size:14px; }
   .rs b { font-size:18px; margin-right:2px; }
@@ -120,7 +126,7 @@ async function post(body) {
   const d = await r.json(); if (!d.ok) throw new Error(d.error || 'fail'); return d;
 }
 function payload(k, m) {
-  return {key: k, state: m ? m.state : '', title: m?.title || '', url: m?.url || '', org: m?.org || '', deadline: m?.deadline || '', at: m?.at || '', ...(m && m.result !== undefined ? {result: m.result || ''} : {})};
+  return {key: k, state: m ? m.state : '', title: m?.title || '', url: m?.url || '', org: m?.org || '', deadline: m?.deadline || '', at: m?.at || '', ...(m && m.result !== undefined ? {result: m.result || ''} : {}), ...(m && m.memo !== undefined ? {memo: m.memo || ''} : {})};
 }
 function pushMark(k) {
   if (!API) return;
@@ -142,7 +148,7 @@ async function syncMarks() {
       try { localStorage.setItem(SYNCED, '1'); } catch (e) {}
       if (up.length) toast(`이 기기의 표시 ${up.length}개를 모든 기기에 공유했어요`);
     }
-    Object.keys(server).forEach(k => { if (server[k] && server[k].result === undefined && marks[k]?.result) server[k].result = marks[k].result; });
+    Object.keys(server).forEach(k => { if (!server[k]) return; if (server[k].result === undefined && marks[k]?.result) server[k].result = marks[k].result; if (server[k].memo === undefined && marks[k]?.memo) server[k].memo = marks[k].memo; });
     marks = server; saveMarks(); sync = 'on'; addGhosts();
   } catch (e) { sync = 'fail'; }
   renderNote(); render();
@@ -186,6 +192,21 @@ function setResult(p, r) {
   lastUndo = () => { marks[k] = {...marks[k], result: prev}; saveMarks(); pushMark(k); render(); };
   toast(r ? `결과를 「${resultLabel(r)}」(으)로 적었어요` : '결과를 지웠어요', true);
   render();
+}
+// 연락 기록(면접·탈락 문자 등) — 지원예정·보류·완료 공고에 메모로 남김
+let memoOpen = null;
+function setMemo(k, text) {
+  if (!marks[k]) return;
+  marks[k] = {...marks[k], memo: text.trim()};
+  saveMarks(); pushMark(k); memoOpen = null;
+  toast(text.trim() ? '연락 기록을 저장했어요' : '연락 기록을 지웠어요', false);
+  render();
+}
+function memoHtml(p, s) {
+  if (!['plan', 'applied', 'hold'].includes(s)) return '';
+  const k = keyOf(p), m = marks[k]?.memo || '';
+  if (memoOpen === k) return `<div class="memoEdit"><textarea data-k="${esc(k)}" rows="5" placeholder="받은 문자나 통화 내용을 붙여 넣으세요 (예: 12/14 면접 안내 — 12/15 10시 2층 교무실)">${esc(m)}</textarea><div><button class="mbtn" data-memo-save="${esc(k)}">저장</button> <button class="mbtn" data-memo-cancel="1">취소</button></div></div>`;
+  return m ? `<div class="memo" data-memo-open="${esc(k)}" title="눌러서 고치기">📩 ${esc(m).replace(/\n/g, '<br>')}</div>` : `<button class="memoAdd" data-memo-open="${esc(k)}">📩 연락 기록 추가</button>`;
 }
 function fileInfo(m) {
   if (!m || !['plan', 'applied', 'hold'].includes(m.state) || !API) return '';
@@ -252,6 +273,7 @@ function render() {
         <span class="tag ${p.mine ? 'mine' : ''}">${esc(p.category)}</span>
         ${s === 'applied' && marks[keyOf(p)]?.result ? `<span class="rtag ${marks[keyOf(p)].result}">${esc(resultLabel(marks[keyOf(p)].result))}</span>` : ''}<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
         <div class="meta">${esc(p.org)}${p.kind ? ' · ' + esc(p.kind) : ''} · 마감 ${esc(p.deadline || '미기재')} <span class="dd">${dday(p.deadline)}</span> · 처음 본 날 ${esc(p.first_seen)} · ${esc(p.via)}${s && marks[keyOf(p)]?.at ? (s === 'applied' ? ' · 지원한 날 ' : s === 'hold' ? ' · 보류한 날 ' : ' · 표시한 날 ') + esc(marks[keyOf(p)].at) : ''}${fileInfo(marks[keyOf(p)])}${autoHiddenBy(p) ? ` · <b>자동 숨김</b> (숨긴 「${esc(autoHiddenBy(p))}」와 같은 공고)` : ''}</div>
+        ${memoHtml(p, s)}
       </div>
       <div class="acts">
         ${s === 'hidden'
@@ -274,6 +296,11 @@ function render() {
 $('#list').addEventListener('click', e => {
   const b = e.target.closest('button.act'); if (!b) return;
   const p = all[+b.closest('.item').dataset.i]; setMark(p, b.dataset.a || null);
+});
+$('#list').addEventListener('click', e => {
+  const o = e.target.closest('[data-memo-open]'); if (o) { memoOpen = o.dataset.memoOpen; render(); const ta = document.querySelector('.memoEdit textarea'); ta && ta.focus(); return; }
+  const sv = e.target.closest('[data-memo-save]'); if (sv) { setMemo(sv.dataset.memoSave, document.querySelector('.memoEdit textarea').value); return; }
+  if (e.target.closest('[data-memo-cancel]')) { memoOpen = null; render(); }
 });
 $('#list').addEventListener('change', e => {
   const sel = e.target.closest('select.res'); if (!sel) return;
