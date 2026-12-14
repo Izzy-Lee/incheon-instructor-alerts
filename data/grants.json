@@ -1038,5 +1038,18 @@
   "mine": false,
   "first_seen": "2026-12-11",
   "last_seen": "2026-12-14"
+ },
+ "748e0c5e2ebd": {
+  "title": "글로벌 액셀러레이팅(GMEP)- 운영비 지원",
+  "org": "뉴본(아크디제이)",
+  "kind": "뉴스레터 304호",
+  "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+  "url": "https://www.k-startup.go.kr/web/s/N7c0ZDahmL",
+  "posted": null,
+  "deadline": "2026-12-28",
+  "category": "관광·판로·마케팅",
+  "mine": true,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
  }
 }
