@@ -40,9 +40,9 @@
   .item.hold { border-left-color:#c9a227; background:#fdfaf0; }
   .act.holdOn { background:#c9a227; border-color:#c9a227; color:#fff; font-weight:700; }
   .res { border:1px solid #ccc; border-radius:8px; padding:5px 6px; font-size:13px; background:#fff; }
-  .res.final { border-color:#2e8b57; color:#2e8b57; font-weight:700; } .res.fail, .res.noshow, .res.giveup { color:#888; }
+  .res.final { border-color:#2e8b57; color:#2e8b57; font-weight:700; } .res.fail, .res.noshow, .res.silent, .res.giveup { color:#888; }
   .rtag { display:inline-block; font-size:12px; padding:1px 7px; border-radius:10px; margin-right:6px; background:#eef4ff; color:#3559b7; }
-  .rtag.final { background:#e5f5ec; color:#2e8b57; font-weight:700; } .rtag.fail, .rtag.noshow, .rtag.giveup { background:#f1f1f1; color:#777; }
+  .rtag.final { background:#e5f5ec; color:#2e8b57; font-weight:700; } .rtag.fail, .rtag.noshow, .rtag.silent, .rtag.giveup { background:#f1f1f1; color:#777; }
   .act.doneOn { background:#2e8b57; border-color:#2e8b57; color:#fff; font-weight:700; }
   .item.hidden { opacity:.55; }
   .body { flex:1; min-width:0; }
@@ -179,11 +179,11 @@ function setMark(p, state) {
   render();
 }
 // 지원완료한 공고의 결과
-const RESULTS = [['', '결과 입력'], ['waiting', '📮 접수 완료·결과 대기'], ['doc_pass', '📄 서류 합격'], ['interview', '🗣 면접 예정'], ['interviewed', '✔ 면접 완료'], ['final', '🎉 최종 합격'], ['fail', '❌ 불합격'], ['noshow', '🚫 면접 불참·일정 안 맞음'], ['giveup', '↩ 포기']];
+const RESULTS = [['', '결과 입력'], ['waiting', '📮 접수 완료·결과 대기'], ['doc_pass', '📄 서류 합격'], ['interview', '🗣 면접 예정'], ['interviewed', '✔ 면접 완료'], ['final', '🎉 최종 합격'], ['noshow', '🚫 면접 불참'], ['fail', '❌ 탈락 문자 받음'], ['silent', '🔇 연락 없음·탈락 추정']];
 // 결과를 세 묶음으로: 진행·합격 / 결과 대기 / 불합격·끝
-const RGROUP = r => ['doc_pass', 'interview', 'interviewed', 'final'].includes(r) ? 'go' : ['fail', 'noshow', 'giveup'].includes(r) ? 'end' : 'wait';
-const RGROUP_INFO = {go: ['🟢 합격·진행 중', '서류 합격·면접 예정·면접 완료·최종 합격'], wait: ['🟡 결과 대기 중', '아직 결과를 모르는 지원'], end: ['⚪ 불합격·끝', '불합격·면접 불참·포기']};
-const resultLabel = r => (RESULTS.find(x => x[0] === r) || ['', ''])[1];
+const RGROUP = r => ['doc_pass', 'interview', 'interviewed', 'final'].includes(r) ? 'go' : ['fail', 'noshow', 'silent', 'giveup'].includes(r) ? 'end' : 'wait';
+const RGROUP_INFO = {go: ['🟢 합격·진행 중', '서류 합격·면접 예정·면접 완료·최종 합격'], wait: ['🟡 결과 대기 중', '아직 결과를 모르는 지원'], end: ['⚪ 불합격·끝', '면접 불참·탈락 문자·연락 없음(탈락 추정)']};
+const resultLabel = r => r === 'giveup' ? '↩ 포기' : (RESULTS.find(x => x[0] === r) || ['', ''])[1];
 function setResult(p, r) {
   const k = keyOf(p); if (!marks[k]) return;
   const prev = marks[k].result || '';
