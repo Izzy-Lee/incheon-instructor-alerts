@@ -23,6 +23,20 @@
   .item { display:flex; gap:12px; align-items:flex-start; border-bottom:1px solid var(--line); padding:14px 2px 14px 10px; border-left:4px solid transparent; }
   .item.plan { border-left-color:var(--pink2); background:#fff8f9; }
   .item.applied { border-left-color:#2e8b57; background:#f4fbf6; }
+  .item.applied.rg-go { border-left:6px solid #1f9d55; background:#eefaf2; }
+  .item.applied.rg-wait { border-left:6px solid #e0a800; background:#fffaeb; }
+  .item.applied.rg-end { border-left:6px solid #b5b5b5; background:#f6f6f6; opacity:.7; }
+  .item.applied.rg-end a { text-decoration:line-through; text-decoration-color:#bbb; }
+  .rsum { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0 10px; }
+  .rs { padding:6px 12px; border-radius:20px; font-size:14px; }
+  .rs b { font-size:18px; margin-right:2px; }
+  .rs.go { background:#dff5e7; color:#16703c; } .rs.wait { background:#fff1c2; color:#8a6700; } .rs.end { background:#ececec; color:#666; }
+  .rhead { margin:18px 0 4px; padding:6px 10px; font-weight:800; font-size:16px; border-radius:8px; }
+  .rhead small { font-weight:400; font-size:12px; color:#666; margin-left:6px; }
+  .rhead.go { background:#dff5e7; color:#16703c; } .rhead.wait { background:#fff1c2; color:#8a6700; } .rhead.end { background:#ececec; color:#555; }
+  .rtag { font-size:13px !important; font-weight:700; padding:2px 9px !important; }
+  .rtag.doc_pass, .rtag.interview, .rtag.interviewed { background:#dff5e7 !important; color:#16703c !important; }
+  .rtag.waiting { background:#fff1c2 !important; color:#8a6700 !important; }
   .item.hold { border-left-color:#c9a227; background:#fdfaf0; }
   .act.holdOn { background:#c9a227; border-color:#c9a227; color:#fff; font-weight:700; }
   .res { border:1px solid #ccc; border-radius:8px; padding:5px 6px; font-size:13px; background:#fff; }
@@ -160,6 +174,9 @@ function setMark(p, state) {
 }
 // 지원완료한 공고의 결과
 const RESULTS = [['', '결과 입력'], ['waiting', '📮 접수 완료·결과 대기'], ['doc_pass', '📄 서류 합격'], ['interview', '🗣 면접 예정'], ['interviewed', '✔ 면접 완료'], ['final', '🎉 최종 합격'], ['fail', '❌ 불합격'], ['noshow', '🚫 면접 불참·일정 안 맞음'], ['giveup', '↩ 포기']];
+// 결과를 세 묶음으로: 진행·합격 / 결과 대기 / 불합격·끝
+const RGROUP = r => ['doc_pass', 'interview', 'interviewed', 'final'].includes(r) ? 'go' : ['fail', 'noshow', 'giveup'].includes(r) ? 'end' : 'wait';
+const RGROUP_INFO = {go: ['🟢 합격·진행 중', '서류 합격·면접 예정·면접 완료·최종 합격'], wait: ['🟡 결과 대기 중', '아직 결과를 모르는 지원'], end: ['⚪ 불합격·끝', '불합격·면접 불참·포기']};
 const resultLabel = r => (RESULTS.find(x => x[0] === r) || ['', ''])[1];
 function setResult(p, r) {
   const k = keyOf(p); if (!marks[k]) return;
@@ -220,10 +237,17 @@ function render() {
   });
   // 마감 빠른 순 (마감일 없는 공고는 맨 뒤, 같으면 최근 올라온 것 먼저)
   rows.sort((a, b) => (a.deadline || '9999').localeCompare(b.deadline || '9999') || (b.posted || b.first_seen || '').localeCompare(a.posted || a.first_seen || ''));
+  const gOrder = {go: 0, wait: 1, end: 2};
+  if (view === 'applied') rows.sort((a, b) => gOrder[RGROUP(marks[keyOf(a)]?.result || '')] - gOrder[RGROUP(marks[keyOf(b)]?.result || '')]);
+  const gCount = {go: 0, wait: 0, end: 0};
+  if (view === 'applied') rows.forEach(p => gCount[RGROUP(marks[keyOf(p)]?.result || '')]++);
+  let lastG = null;
 
-  $('#list').innerHTML = rows.length ? rows.map((p, i) => {
+  $('#list').innerHTML = (view === 'applied' && rows.length ? `<div class="rsum">${['go', 'wait', 'end'].map(g => `<span class="rs ${g}"><b>${gCount[g]}</b> ${RGROUP_INFO[g][0].slice(3)}</span>`).join('')}</div>` : '') + (rows.length ? rows.map((p, i) => {
+    let head = '';
+    if (view === 'applied') { const g = RGROUP(marks[keyOf(p)]?.result || ''); if (g !== lastG) { lastG = g; head = `<div class="rhead ${g}">${RGROUP_INFO[g][0]} <small>${gCount[g]}건 · ${RGROUP_INFO[g][1]}</small></div>`; } }
     const s = stateOf(p);
-    return `<div class="item ${s}" data-i="${all.indexOf(p)}">
+    return head + `<div class="item ${s}${s === 'applied' ? ' rg-' + RGROUP(marks[keyOf(p)]?.result || '') : ''}" data-i="${all.indexOf(p)}">
       <div class="body">
         <span class="tag ${p.mine ? 'mine' : ''}">${esc(p.category)}</span>
         ${s === 'applied' && marks[keyOf(p)]?.result ? `<span class="rtag ${marks[keyOf(p)].result}">${esc(resultLabel(marks[keyOf(p)].result))}</span>` : ''}<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
@@ -244,7 +268,7 @@ function render() {
              <button class="act" data-a="hidden">숨기기</button>`}
       </div>
     </div>`;
-  }).join('') : `<div class="empty">${view === 'plan' ? '지원예정으로 표시한 공고가 없어요. 공고 옆 ☆ 지원예정을 눌러 보세요.' : view === 'applied' ? '지원완료한 공고가 없어요. ⭐ 지원예정 공고에서 ✅ 지원완료를 눌러 보세요.' : view === 'hold' ? '보류한 공고가 없어요. 일정이 겹치면 ⭐ 지원예정 공고에서 ⏸ 지원보류를 눌러 보세요.' : view === 'hidden' ? '숨긴 공고가 없어요.' : '조건에 맞는 공고가 없어요.'}</div>`;
+  }).join('') : `<div class="empty">${view === 'plan' ? '지원예정으로 표시한 공고가 없어요. 공고 옆 ☆ 지원예정을 눌러 보세요.' : view === 'applied' ? '지원완료한 공고가 없어요. ⭐ 지원예정 공고에서 ✅ 지원완료를 눌러 보세요.' : view === 'hold' ? '보류한 공고가 없어요. 일정이 겹치면 ⭐ 지원예정 공고에서 ⏸ 지원보류를 눌러 보세요.' : view === 'hidden' ? '숨긴 공고가 없어요.' : '조건에 맞는 공고가 없어요.'}</div>`);
 }
 
 $('#list').addEventListener('click', e => {
