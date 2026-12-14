@@ -1,21 +1,23 @@
 {
- "updated": "2026-12-14 15:20",
+ "updated": "2026-12-14 18:41",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /jobs/main/recruit/public/list.d"
+   "ok": true,
+   "total": 125,
+   "hits": 8
   },
   {
    "name": "인천광역시교육청 채용공고",
    "ok": true,
-   "total": 200,
-   "hits": 46
+   "total": 0,
+   "hits": 0
   },
   {
    "name": "나라일터",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gojobs.go.kr', port=443): Max retries exceeded with url: /apmList.do?menuNo=401&searchKeyw"
+   "ok": true,
+   "total": 45,
+   "hits": 10
   },
   {
    "name": "미추홀구 채용공고",
@@ -24,43 +26,51 @@
   },
   {
    "name": "연수구 채용공고",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeonsu.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr"
+   "ok": true,
+   "total": 29,
+   "hits": 3
   },
   {
    "name": "남동구 채용공고",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.namdong.go.kr', port=443): Max retries exceeded with url: /main/news/hireannounce.jsp (Cau"
+   "ok": true,
+   "total": 0,
+   "hits": 0
   },
   {
    "name": "부평구 채용공고",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.icbp.go.kr', port=443): Max retries exceeded with url: /main/participation/news/recruit.js"
+   "ok": true,
+   "total": 0,
+   "hits": 0
   },
   {
    "name": "서해구 채용공고",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.seohae.go.kr', port=443): Max retries exceeded with url: /open_content/main/part/job/news."
+   "ok": true,
+   "total": 8,
+   "hits": 0
   },
   {
    "name": "검단구 채용공고",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.geomdan.go.kr', port=443): Max retries exceeded with url: /main/community/news/job.jsp (Ca"
+   "ok": true,
+   "total": 9,
+   "hits": 0
   },
   {
    "name": "영종구 채용공고",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.yeongjong.go.kr', port=443): Max retries exceeded with url: /main/pst/list.do?pst_id=mn_rc"
+   "ok": true,
+   "total": 10,
+   "hits": 0
   },
   {
    "name": "강화군 채용공고",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ganghwa.go.kr', port=443): Max retries exceeded with url: /open_content/main/part/job/recr"
+   "ok": true,
+   "total": 0,
+   "hits": 0
   },
   {
    "name": "옹진군 채용공고",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ongjin.go.kr', port=443): Max retries exceeded with url: /open_content/job/sub/notice.jsp "
+   "ok": true,
+   "total": 10,
+   "hits": 0
   },
   {
    "name": "미추홀노인복지관 공지",
@@ -88,23 +98,27 @@
   },
   {
    "name": "인천 여성의광장 공지",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /wp/WP020101 (Caused by ConnectT"
+   "ok": true,
+   "total": 19,
+   "hits": 2
   },
   {
    "name": "인천 여성복지관 알림",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /wwc/WC030101 (Caused by Connect"
+   "ok": true,
+   "total": 19,
+   "hits": 3
   },
   {
    "name": "인천 서부여성회관 소식",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /wiw/WIW030101 (Caused by Connec"
+   "ok": true,
+   "total": 16,
+   "hits": 0
   },
   {
    "name": "인천시 고시공고(강사)",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /IC010307?srchTitle=%EA%B0%95%EC"
+   "ok": true,
+   "total": 10,
+   "hits": 5
   },
   {
    "name": "양천50플러스센터 공지",
@@ -115,8 +129,8 @@
   {
    "name": "인천사회복지사협회 구인정보",
    "ok": true,
-   "total": 0,
-   "hits": 0
+   "total": 63,
+   "hits": 6
   },
   {
    "name": "미추홀구 고시공고",
@@ -135,13 +149,15 @@
   },
   {
    "name": "검단구 고시공고",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.geomdan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/of"
+   "ok": true,
+   "total": 50,
+   "hits": 0
   },
   {
    "name": "제물포구 평생학습관 소식",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.jemulpo.go.kr', port=443): Max retries exceeded with url: /lll/bbs/bbsMsgList.do?bcd=ljuri"
+   "ok": true,
+   "total": 10,
+   "hits": 1
   },
   {
    "name": "직행 채용공고",
@@ -158,7 +174,7 @@
   {
    "name": "인천시설공단 채용정보 (직원·기간제)",
    "ok": true,
-   "total": 63,
+   "total": 58,
    "hits": 0
   },
   {
@@ -175,8 +191,9 @@
   },
   {
    "name": "미추홀구립도서관 공지 (강사 모집)",
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='hnrl.michu.incheon.kr', port=443): Max retries exceeded with url: /mchglib/hp/open/notice/noti"
+   "ok": true,
+   "total": 10,
+   "hits": 0
   }
  ],
  "postings": [
@@ -2056,12 +2073,12 @@
   },
   {
    "title": "2026학년도 인천아라중학교 시간강사 채용 (과학)",
-   "org": "인천아라중학교",
+   "org": "인천광역시교육청 인천광역시서부교육지원청 인천아라중학교",
    "kind": "시간강사",
    "status": "모집중",
-   "via": "인천광역시교육청 채용공고",
-   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392034",
-   "posted": "2026-12-11",
+   "via": "인사혁신처-나라일터",
+   "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=146348",
+   "posted": null,
    "deadline": "2026-12-14",
    "category": "학교·방과후",
    "mine": false,
@@ -2236,12 +2253,12 @@
   },
   {
    "title": "2027학년도 명신여자고등학교 시간강사 채용 공고(미술)",
-   "org": "명신여자고등학교",
+   "org": "인천광역시교육청 명신여자고등학교",
    "kind": "시간강사",
    "status": "모집중",
-   "via": "인천광역시교육청 채용공고, 직행 채용공고",
-   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392004",
-   "posted": "2026-12-11",
+   "via": "인사혁신처-나라일터, 직행 채용공고",
+   "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=146345",
+   "posted": null,
    "deadline": "2026-12-15",
    "category": "미술·공예",
    "mine": true,
@@ -2378,6 +2395,18 @@
    "status": "모집중",
    "via": "인천광역시교육청 채용공고",
    "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392337",
+   "posted": "2026-12-14",
+   "deadline": "2026-12-16",
+   "category": "미술·공예",
+   "mine": true,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
+   "title": "인천하늘중학교 시간강사 채용 공고(미술, 가정)",
+   "org": "인천광역시교육청 인천광역시남부교육지원청 인천하늘중학교",
+   "via": "나라일터",
+   "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&searchJobsecode=020&empmnsn=402067",
    "posted": "2026-12-14",
    "deadline": "2026-12-16",
    "category": "미술·공예",
@@ -2536,13 +2565,13 @@
    "last_seen": "2026-12-14"
   },
   {
-   "title": "2027학년도 대중예술영재교육원 강사 채용 공고",
-   "org": "인천대중예술고등학교",
+   "title": "2027학년도 대중예술영재교육원 강사 채용(공고)",
+   "org": "인천광역시교육청 인천대중예술고등학교",
    "kind": "시간강사, 예체능강사, 방과후강사, 기타",
    "status": "모집중",
-   "via": "인천광역시교육청 채용공고",
-   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392084",
-   "posted": "2026-12-11",
+   "via": "인사혁신처-나라일터",
+   "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=146353",
+   "posted": null,
    "deadline": "2026-12-17",
    "category": "학교·방과후",
    "mine": false,
@@ -2793,9 +2822,9 @@
   {
    "title": "2026학년도 인천온라인학교 시간강사(보건) 채용 공고",
    "org": "인천광역시교육청 인천온라인학교",
-   "via": "직행 채용공고",
-   "url": "https://zighang.com/recruitment/a11c1d7a-1823-46d9-bbaa-9a14ca0e12e0",
-   "posted": "2026-12-11",
+   "via": "인사혁신처-나라일터, 직행 채용공고",
+   "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=146341",
+   "posted": null,
    "deadline": "2026-12-18",
    "category": "학교·방과후",
    "mine": false,
@@ -2902,7 +2931,7 @@
    "title": "2027년 관교노인복지관 평생교육 프로그램 강사 채용",
    "org": "인천 사회복지기관",
    "via": "인천사회복지사협회 구인정보",
-   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25027&page=2&code=jobinfo#sub_bbs",
+   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25027&page=3&code=jobinfo#sub_bbs",
    "posted": "2026-12-04",
    "deadline": "2026-12-21",
    "category": "주민자치·평생교육",
@@ -3064,7 +3093,7 @@
    "org": "인천 사회복지기관",
    "via": "인천사회복지사협회 구인정보",
    "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25049&page=2&code=jobinfo#sub_bbs",
-   "posted": "2026-12-07",
+   "posted": "2026-12-14",
    "deadline": "2026-12-22",
    "category": "주민자치·평생교육",
    "mine": false,
@@ -3437,6 +3466,19 @@
    "last_seen": "2026-12-14"
   },
   {
+   "title": "2027년 경로당여가문화보급사업 강사 모집 안내",
+   "org": "인천 사회복지기관",
+   "via": "인천사회복지사협회 구인정보",
+   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25127&page=1&code=jobinfo#sub_bbs",
+   "posted": "2026-12-14",
+   "deadline": "2026-12-29",
+   "category": "주민자치·평생교육",
+   "mine": false,
+   "dl_checked": 3,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14"
+  },
+  {
    "title": "[이젠아카데미인천] AI UI/UX 디자인 및 프론트엔드 실무 강의 강사 채용",
    "org": "이젠아카데미컴퓨터학원",
    "kind": "기술_전문강사",
@@ -3668,7 +3710,7 @@
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-14"
   },
   {
    "title": "오전수업 / 초.중 .고 디지털 진로직업 코칭 강사 모집",

@@ -1051,5 +1051,18 @@
   "mine": true,
   "first_seen": "2026-12-14",
   "last_seen": "2026-12-14"
+ },
+ "a80fa200f811": {
+  "title": "1447 공지사항 개인정보의 목적 외 이용 또는 제3자 제공 공고",
+  "org": "국립박물관문화재단",
+  "via": "국립박물관문화재단 공지 (뮷즈 공모)",
+  "url": "https://www.nmf.or.kr/user/board/20180830162104393100_view.do?article_id=20261214174736724100&page=1&article_category=&conditions=&words=",
+  "posted": "2026-12-14",
+  "deadline": null,
+  "category": "기타",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
  }
 }
