@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 11:28",
+ "updated": "2026-12-15 14:39",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
@@ -10,8 +10,8 @@
   {
    "name": "인천광역시교육청 채용공고",
    "ok": true,
-   "total": 200,
-   "hits": 38
+   "total": 0,
+   "hits": 0
   },
   {
    "name": "나라일터",
@@ -22,7 +22,7 @@
   {
    "name": "미추홀구 채용공고",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Read timed out. (read timeout=20)"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Max retries exceeded with url: /main/board/list.do?board_code="
   },
   {
    "name": "연수구 채용공고",
@@ -44,8 +44,9 @@
   },
   {
    "name": "서해구 채용공고",
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.seohae.go.kr', port=443): Read timed out. (read timeout=20)"
+   "ok": true,
+   "total": 8,
+   "hits": 0
   },
   {
    "name": "검단구 채용공고",
@@ -117,7 +118,7 @@
    "name": "인천시 고시공고(강사)",
    "ok": true,
    "total": 10,
-   "hits": 5
+   "hits": 3
   },
   {
    "name": "양천50플러스센터 공지",
@@ -144,7 +145,7 @@
   {
    "name": "미추홀구 평생학습관 공지",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Read timed out. (read timeout=20)"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Max retries exceeded with url: /lll/board/list.do?board_code=l"
   },
   {
    "name": "검단구 고시공고",
@@ -161,8 +162,8 @@
   {
    "name": "직행 채용공고",
    "ok": true,
-   "total": 171,
-   "hits": 64
+   "total": 170,
+   "hits": 63
   },
   {
    "name": "늘봄허브 학교별 요청",
@@ -173,7 +174,7 @@
   {
    "name": "인천시설공단 채용정보 (직원·기간제)",
    "ok": true,
-   "total": 58,
+   "total": 57,
    "hits": 0
   },
   {
@@ -193,11 +194,6 @@
    "ok": true,
    "total": 10,
    "hits": 0
-  },
-  {
-   "name": "beBee 채용 (인천)",
-   "ok": false,
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://bebee.com/kr/jobs?q=%EA%B0%95%EC%82%AC&location=incheon"
   }
  ],
  "postings": [
@@ -2139,7 +2135,7 @@
    "org": "인천광역시교육청 명신여자고등학교",
    "kind": "시간강사",
    "status": "모집중",
-   "via": "인사혁신처-나라일터, 인천광역시교육청 채용공고, 직행 채용공고",
+   "via": "인사혁신처-나라일터, 직행 채용공고",
    "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=146345",
    "posted": null,
    "deadline": "2026-12-15",
@@ -2452,7 +2448,7 @@
    "org": "인천광역시교육청 인천대중예술고등학교",
    "kind": "시간강사, 예체능강사, 방과후강사, 기타",
    "status": "모집중",
-   "via": "인사혁신처-나라일터, 인천광역시교육청 채용공고",
+   "via": "인사혁신처-나라일터",
    "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=146353",
    "posted": null,
    "deadline": "2026-12-17",
@@ -3710,7 +3706,7 @@
   {
    "title": "2027년 인천광역시 여성의광장 교육강사 공개모집 공고",
    "org": "인천여성의광장",
-   "via": "인천 여성의광장 공지, 인천시 고시공고(강사)",
+   "via": "인천 여성의광장 공지",
    "url": "https://www.incheon.go.kr/wp/WP020101/3094725",
    "posted": "2026-11-13",
    "deadline": "2027-01-04",
