@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 04:16",
+ "updated": "2026-12-15 11:39",
  "status": [
   {
    "name": "인천관광공사 공지사항",
@@ -8,10 +8,118 @@
    "hits": 2
   },
   {
+   "name": "인천콘텐츠코리아랩 공지",
+   "ok": true,
+   "total": 12,
+   "hits": 0
+  },
+  {
+   "name": "인천테크노파크 지원사업",
+   "ok": true,
+   "total": 10,
+   "hits": 3
+  },
+  {
+   "name": "드림파크문화재단 알림마당",
+   "ok": true,
+   "total": 14,
+   "hits": 0
+  },
+  {
+   "name": "인천관광기업지원센터 공지",
+   "ok": true,
+   "total": 14,
+   "hits": 1
+  },
+  {
+   "name": "K-Startup 모집중 공고",
+   "ok": true,
+   "total": 35,
+   "hits": 10
+  },
+  {
    "name": "인천문화재단 재단소식",
    "ok": true,
-   "total": 20,
+   "total": 19,
    "hits": 7
+  },
+  {
+   "name": "인천문화재단 지원사업 공고",
+   "ok": true,
+   "total": 13,
+   "hits": 6
+  },
+  {
+   "name": "인천문화재단 타 기관 지원사업",
+   "ok": true,
+   "total": 10,
+   "hits": 4
+  },
+  {
+   "name": "미추홀구립도서관 공지",
+   "ok": true,
+   "total": 10,
+   "hits": 3
+  },
+  {
+   "name": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
+   "ok": true,
+   "total": 11,
+   "hits": 1
+  },
+  {
+   "name": "인천시설공단 새소식",
+   "ok": true,
+   "total": 55,
+   "hits": 0
+  },
+  {
+   "name": "인천 비즈오케이 기업지원사업",
+   "ok": true,
+   "total": 36,
+   "hits": 0
+  },
+  {
+   "name": "기업마당 지원사업 (인천)",
+   "ok": true,
+   "total": 49,
+   "hits": 9
+  },
+  {
+   "name": "인천디자인지원센터 사업공고",
+   "ok": true,
+   "total": 23,
+   "hits": 1
+  },
+  {
+   "name": "한국공예디자인문화진흥원 사업공모",
+   "ok": true,
+   "total": 10,
+   "hits": 0
+  },
+  {
+   "name": "인천소상공인종합지원센터 공지",
+   "ok": true,
+   "total": 23,
+   "hits": 1
+  },
+  {
+   "name": "국립박물관문화재단 공지 (뮷즈 공모)",
+   "ok": true,
+   "total": 14,
+   "hits": 4
+  },
+  {
+   "name": "국가유산진흥원 공지 (K-Heritage 상품공모)",
+   "ok": true,
+   "total": 10,
+   "hits": 0
+  },
+  {
+   "name": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "ok": true,
+   "total": 57,
+   "hits": 1
   }
  ],
  "postings": [
@@ -828,6 +936,32 @@
    "last_seen": "2026-12-14"
   },
   {
+   "title": "이랑 [안내] 2027 이랑도서관 겨울방학특강프로그램 <그림책으로 만나는 나, 가족, 마음> 접수안내",
+   "org": "미추홀구립도서관",
+   "via": "미추홀구립도서관 공지",
+   "url": "https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do",
+   "posted": "2026-12-08",
+   "deadline": "2026-12-15",
+   "category": "기타",
+   "mine": false,
+   "dl_checked": 3,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "공지사항 2027년 지역국립박물관 문화향연「나의 박물관(MYSEUM) : 퓨전국악」예술단체 후보군 모집 공고",
+   "org": "국립박물관문화재단",
+   "via": "국립박물관문화재단 공지 (뮷즈 공모)",
+   "url": "https://www.nmf.or.kr/user/board/20180830162104393100_view.do?article_id=20261215111004090100&page=1&article_category=&conditions=&words=",
+   "posted": "2026-12-15",
+   "deadline": "2026-12-15",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "dl_checked": 3,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "title": "2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -837,7 +971,7 @@
    "category": "기타",
    "mine": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "2026년 강북창업지원센터 12월 창업상담 프로그램 참가자 모집",
@@ -849,7 +983,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
@@ -861,7 +995,7 @@
    "category": "기타",
    "mine": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "2027 상반기 중랑창업지원센터 신규 입주기업 모집",
@@ -873,7 +1007,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
@@ -885,7 +1019,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "[인천] 인천스타트업파크 부스트 스타트업(MWC 2027) 참가기업 모집 공고",
@@ -897,7 +1031,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "[숭실대학교 캠퍼스타운] 프로그래밍 머슬캠프: 인공지능과 데이터 활용과정 참여자 모집",
@@ -909,7 +1043,7 @@
    "category": "기타",
    "mine": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "2027년 한국장학재단 창업기숙사 입주생 모집 안내",
@@ -921,7 +1055,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "[인천] 2027년 예비마을기업 모집 공고",
@@ -933,7 +1067,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "[인천] 2027년 마을기업 모집 공고",
@@ -945,7 +1079,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "글로벌 액셀러레이팅(GMEP)- 운영비 지원",
@@ -958,7 +1092,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "2026년 인천상회 상생 파트너스 모집(2.23.~ 상시모집)",
@@ -970,7 +1104,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "2026년 중앙부처 및 지자체 창업지원사업 통합공고",
@@ -982,7 +1116,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "2026년 한라대학교 창업보육센터 12월 신규입주기업 모집 공고",
@@ -994,7 +1128,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "2026년 하반기 인천 단체관광객 유치 인센티브제 운영 공고",
@@ -1006,7 +1140,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "[인천] 2026년 시제품제작 장비 (3D 프린팅) 공동활용 지원 공고",
@@ -1018,7 +1152,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "2026년 유니버설디자인리빙랩 제품 사용성조사 장비 공동활용 지원안내 공고",
@@ -1030,7 +1164,7 @@
    "category": "디자인·상품·콘텐츠",
    "mine": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "[인천] 2026년 가상융합산업 콘텐츠 제작 장비 임차지원 공고(인천 가상융합산업 혁신센터)",
@@ -1042,7 +1176,7 @@
    "category": "디자인·상품·콘텐츠",
    "mine": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "[인천] 중국 선양시 온ㆍ오프라인 입점 지원사업 연계 지원 참가업체 모집 공고",
@@ -1054,7 +1188,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
@@ -1066,7 +1200,20 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
+  },
+  {
+   "title": "2027년 문예회관 특성화 지원 사업",
+   "org": "한국문화예술회관연합회",
+   "kind": "보조사업자(민간 등) · 900,000만원",
+   "via": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
+   "url": "https://www.bojo.go.kr/bojo.do#pssrp=202633000000016500001A",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-13",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "title": "1447 공지사항 개인정보의 목적 외 이용 또는 제3자 제공 공고",
@@ -1079,7 +1226,7 @@
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   }
  ]
 }
