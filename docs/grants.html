@@ -241,10 +241,20 @@ function refreshHiddenCores() {
 function autoMatch(p) { const m = marks[keyOf(p)]; if (m && m.state) return null; const c = coreOf(p.title); return c.length >= 6 ? (hiddenCores.get(c) || null) : null; }
 function autoHiddenBy(p) { const a = autoMatch(p); return a && a.state === 'hidden' ? a.title : ''; }
 // 이미 지원예정·보류·완료로 표시한 공고와 같은 공고는 '같은 공고(dup)'로 보고 목록에 다시 띄우지 않음
-function stateOf(p) { const s = marks[keyOf(p)]?.state || ''; if (s === 'shown') return ''; if (s) return s; const a = autoMatch(p); return a ? (a.state === 'hidden' ? 'hidden' : 'dup') : ''; }
+// 직행에서 가져온 공고가 다른 사이트 공고와 같으면(제목 핵심이 같음) 직행 쪽은 자동으로 숨김
+let otherCores = null;
+function zighangDup(p) {
+  if (!/직행/.test(p.via || '')) return false;
+  if (!otherCores) { otherCores = new Set(); all.forEach(q => { if (!/직행/.test(q.via || '') && !q.ghost) { const c = coreOf(q.title); if (c.length >= 6) otherCores.add(c); } }); }
+  const c = coreOf(p.title); if (c.length < 6) return false;
+  if (otherCores.has(c)) return true;
+  for (const o of otherCores) if (o.length >= 10 && (o.includes(c) || c.includes(o))) return true;
+  return false;
+}
+function stateOf(p) { const s = marks[keyOf(p)]?.state || ''; if (s === 'shown') return ''; if (zighangDup(p)) return 'hidden'; if (s) return s; const a = autoMatch(p); return a ? (a.state === 'hidden' ? 'hidden' : 'dup') : ''; }
 
 function render() {
-  refreshHiddenCores();
+  refreshHiddenCores(); otherCores = null;
   const q = $('#q').value.trim();
   const counts = {open: 0, plan: 0, applied: 0, hold: 0, hidden: 0};
   all.forEach(p => { const s = stateOf(p);
@@ -278,12 +288,12 @@ function render() {
       <div class="body">
         <span class="tag ${p.mine ? 'mine' : ''}">${esc(p.category)}</span>
         ${s === 'applied' && marks[keyOf(p)]?.result ? `<span class="rtag ${marks[keyOf(p)].result}">${esc(resultLabel(marks[keyOf(p)].result))}</span>` : ''}<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
-        <div class="meta">${esc(p.org)}${p.kind ? ' · ' + esc(p.kind) : ''} · 마감 ${esc(p.deadline || '미기재')} <span class="dd">${dday(p.deadline)}</span> · 처음 본 날 ${esc(p.first_seen)} · ${esc(p.via)}${s && marks[keyOf(p)]?.at ? (s === 'applied' ? ' · 지원한 날 ' : s === 'hold' ? ' · 보류한 날 ' : ' · 표시한 날 ') + esc(marks[keyOf(p)].at) : ''}${fileInfo(marks[keyOf(p)])}${autoHiddenBy(p) ? ` · <b>자동 숨김</b> (숨긴 「${esc(autoHiddenBy(p))}」와 같은 공고)` : ''}</div>
+        <div class="meta">${esc(p.org)}${p.kind ? ' · ' + esc(p.kind) : ''} · 마감 ${esc(p.deadline || '미기재')} <span class="dd">${dday(p.deadline)}</span> · 처음 본 날 ${esc(p.first_seen)} · ${esc(p.via)}${s && marks[keyOf(p)]?.at ? (s === 'applied' ? ' · 지원한 날 ' : s === 'hold' ? ' · 보류한 날 ' : ' · 표시한 날 ') + esc(marks[keyOf(p)].at) : ''}${fileInfo(marks[keyOf(p)])}${autoHiddenBy(p) ? ` · <b>자동 숨김</b> (숨긴 「${esc(autoHiddenBy(p))}」와 같은 공고)` : ''}${zighangDup(p) && marks[keyOf(p)]?.state !== 'shown' ? ' · <b>자동 숨김</b> (다른 사이트에 같은 공고가 있어 직행 쪽을 숨김)' : ''}</div>
         ${memoHtml(p, s)}
       </div>
       <div class="acts">
         ${s === 'hidden'
-          ? `<button class="act" data-a="${autoHiddenBy(p) ? 'shown' : ''}">다시 보기</button>`
+          ? `<button class="act" data-a="${autoHiddenBy(p) || zighangDup(p) ? 'shown' : ''}">다시 보기</button>`
           : s === 'applied'
           ? `<select class="res ${marks[keyOf(p)]?.result || 'none'}" title="지원 결과">${RESULTS.map(([v, l]) => `<option value="${v}"${(marks[keyOf(p)]?.result || '') === v ? ' selected' : ''}>${l}</option>`).join('')}</select>
              <button class="act doneOn" data-a="plan" title="누르면 지원예정으로 되돌려요">✅ 지원완료</button>
