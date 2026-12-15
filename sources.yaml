@@ -261,11 +261,12 @@
   type: links
   url: https://hnrl.michu.incheon.kr/mchglib/hp/open/notice/noticeList.do
 
-- id: bebee
-  name: beBee 채용 (인천)
-  org: beBee
-  type: bebee
-  url: https://bebee.com/kr/jobs/location/incheon
-  location: incheon
-  keywords: [강사, 미술, 방과후, 공예, 평생교육, 늘봄]
-  region_re: "인천|Incheon|부천|김포|시흥"
+# beBee: GitHub 서버 접속을 403(봇 차단)으로 막아서 꺼 둠
+# - id: bebee
+#   name: beBee 채용 (인천)
+#   org: beBee
+#   type: bebee
+#   url: https://bebee.com/kr/jobs/location/incheon
+#   location: incheon
+#   keywords: [강사, 미술, 방과후, 공예, 평생교육, 늘봄]
+#   region_re: "인천|Incheon|부천|김포|시흥"
