@@ -59,16 +59,6 @@
   "status": "failed",
   "note": "첨부파일을 못 찾음 (페이지 1,403자, 제목 '일자리플랫폼')"
  },
- "1928ad138676": {
-  "key": "2027년초등방과후프로그램운영담당자모집",
-  "title": "2027년 초등 방과후 프로그램 운영 담당자 모집",
-  "url": "https://zighang.com/recruitment/16832218-deb7-4ec4-8e32-3f0dd80bb392",
-  "folderName": "2026-12-31 아이젠테크 - 2027년 초등 방과후 프로그램 운영 담당자 모집",
-  "tries": 6,
-  "at": "2026-12-05 11:04",
-  "status": "failed",
-  "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/16832218-deb7-4ec4-8e32-3f0dd80bb392"
- },
  "0a1e2ef5c4ca": {
   "key": "2027년도남동구치매안심센터프로그램강사모집공고",
   "title": "2027년도 남동구치매안심센터 프로그램 강사 모집 공고",
@@ -169,66 +159,24 @@
   "status": "failed",
   "note": "첨부파일을 못 찾음 (페이지 12,153자, 제목 'One moment, please...')"
  },
- "3bfffb435864": {
-  "key": "2027학년도초등방과후돌봄교실특기적성강사채용공고토탈공예레크레이션",
-  "title": "2027학년도 초등 방과후 돌봄교실 특기적성 강사 채용 공고(토탈공예,레크레이션)",
-  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392124",
-  "folderName": "2026-12-19 인천주원초등학교 - 2027학년도 초등 방과후 돌봄교실 특기적성 강사 채용 공고(토탈공예,레크레이션)",
-  "tries": 1,
-  "at": "2026-12-14 16:02",
-  "files": [
-   {
-    "stored": "1.hwpx",
-    "name": "2027학년도 초등 방과후 돌봄교실 특기적성 프로그램 강사 채용 공고문(토탈공예, 레크레이션).hwpx"
-   }
-  ],
-  "status": "ready",
-  "note": ""
- },
- "22a361596c3c": {
-  "key": "인천경연초2027학년도초등돌봄교실특기적성프로그램강사모집공고",
-  "title": "인천경연초 2027학년도 초등돌봄교실 특기적성프로그램 강사 모집 공고",
-  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392246",
-  "folderName": "2026-12-21 인천경연초등학교 - 인천경연초 2027학년도 초등돌봄교실 특기적성프로그램 강사 모집 공고",
-  "tries": 1,
-  "at": "2026-12-14 16:02",
-  "files": [
-   {
-    "stored": "1.hwpx",
-    "name": "2027학년 초등돌봄교실 특기적성프로그램 강사 모집공고.hwpx"
-   }
-  ],
-  "status": "ready",
-  "note": ""
- },
- "83500859ebc5": {
-  "key": "송도노인복지관2027년노년사회화교육사업프로그램유급강사모집공고",
-  "title": "[송도노인복지관] 2027년 노년사회화교육사업 프로그램 유급 강사 모집공고",
-  "url": "https://zighang.com/recruitment/e9e10729-c19b-4fdf-8a7c-91da63713336",
-  "folderName": "2026-12-21 송도노인복지관 - [송도노인복지관] 2027년 노년사회화교육사업 프로그램 유급 강사 모집공고",
-  "tries": 1,
-  "at": "2026-12-14 16:02",
-  "status": "failed",
-  "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/e9e10729-c19b-4fdf-8a7c-91da63713336"
- },
  "0b5d4e5574a3": {
   "key": "2027년연수청소년문화의집청소년방과후아카데미정기강사채용",
   "title": "2027년 연수청소년문화의집 청소년방과후아카데미 정기강사 채용",
   "url": "https://zighang.com/recruitment/5589aa52-a8de-499f-bf2e-f33cbaf283ab",
   "folderName": "2026-12-24 연수청소년문화의집 - 2027년 연수청소년문화의집 청소년방과후아카데미 정기강사 채용",
-  "tries": 1,
-  "at": "2026-12-14 16:02",
+  "tries": 2,
+  "at": "2026-12-15 12:30",
   "status": "failed",
   "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/5589aa52-a8de-499f-bf2e-f33cbaf283ab"
  },
- "e347fd05e29e": {
-  "key": "편집디자인초등학생방과후및늘봄교재편집디자이너모집",
-  "title": "[편집디자인] 초등학생 방과후 및 늘봄 교재 편집디자이너 모집",
-  "url": "https://zighang.com/recruitment/c8da4f3c-fa3d-4cdb-8169-df10723f73be",
-  "folderName": "2027-01-10 창의개발 - [편집디자인] 초등학생 방과후 및 늘봄 교재 편집디자이너 모집",
+ "c3c26d94a20a": {
+  "key": "2027년경로당여가문화보급사업강사모집안내",
+  "title": "2027년 경로당여가문화보급사업 강사 모집 안내",
+  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25127&page=1&code=jobinfo#sub_bbs",
+  "folderName": "2026-12-29 인천 사회복지기관 - 2027년 경로당여가문화보급사업 강사 모집 안내",
   "tries": 1,
-  "at": "2026-12-14 16:02",
+  "at": "2026-12-15 12:30",
   "status": "failed",
-  "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/c8da4f3c-fa3d-4cdb-8169-df10723f73be"
+  "note": "첨부파일을 못 찾음 (페이지 199,898자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
  }
 }
