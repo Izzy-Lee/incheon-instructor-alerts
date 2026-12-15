@@ -645,7 +645,39 @@ def parse_stibee(src):
     return out
 
 
-PARSERS = {"stibee": parse_stibee, "losims": parse_losims, "bojo": parse_bojo, "g2b": parse_g2b, "neulbom": parse_neulbom, "zighang": parse_zighang, "eminwon": parse_eminwon, "platform": parse_platform, "links": parse_links, "gojobs": parse_gojobs, "ice": parse_ice, "rss": parse_rss}
+def parse_bebee(src):
+    """beBee 채용(bebee.com/kr): 검색어별 인천 지역 결과. 카드에 날짜가 없어 처음 본 날 기준으로 관리."""
+    from urllib.parse import quote, urljoin
+    base = "https://bebee.com"
+    region = re.compile(src.get("region_re", "인천|Incheon"))
+    out, seen = [], set()
+    for kw in src["keywords"]:
+        url = f"{base}/kr/jobs?q={quote(kw)}&location={src.get('location', 'incheon')}"
+        soup = BeautifulSoup(fetch(url), "html.parser")
+        for a in soup.find_all("a", href=True):
+            h = a["href"]
+            if not re.match(r"^/kr/jobs/[^/?]{8,}$", h) or re.search(r"/(location|role|company)/", h):
+                continue
+            title = clean(a.get_text(" "))
+            if len(title) < 5 or h in seen:
+                continue
+            card = a
+            for _ in range(6):
+                if card.parent is None or len(card.get_text(" ")) >= 120:
+                    break
+                card = card.parent
+            text = clean(card.get_text(" "))
+            if not region.search(text):
+                continue
+            seen.add(h)
+            rest = text.replace(title, "", 1).strip()
+            out.append({"title": title, "org": rest[:40], "kind": "", "via": src["name"], "url": urljoin(base, h),
+                        "posted": None, "deadline": None, "extra": rest[:300]})
+        time.sleep(0.7)
+    return out
+
+
+PARSERS = {"bebee": parse_bebee, "stibee": parse_stibee, "losims": parse_losims, "bojo": parse_bojo, "g2b": parse_g2b, "neulbom": parse_neulbom, "zighang": parse_zighang, "eminwon": parse_eminwon, "platform": parse_platform, "links": parse_links, "gojobs": parse_gojobs, "ice": parse_ice, "rss": parse_rss}
 
 
 # ---------- 분류 ----------
