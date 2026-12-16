@@ -1,11 +1,10 @@
 {
- "updated": "2026-12-16 00:41",
+ "updated": "2026-12-16 12:55",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
-   "ok": true,
-   "total": 100,
-   "hits": 6
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /jobs/main/recruit/public/list.d"
   },
   {
    "name": "인천광역시교육청 채용공고",
@@ -15,62 +14,53 @@
   },
   {
    "name": "나라일터",
-   "ok": true,
-   "total": 44,
-   "hits": 7
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.gojobs.go.kr', port=443): Max retries exceeded with url: /apmList.do?menuNo=401&searchKeyw"
   },
   {
    "name": "미추홀구 채용공고",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Read timed out. (read timeout=20)"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Max retries exceeded with url: /main/board/list.do?board_code="
   },
   {
    "name": "연수구 채용공고",
-   "ok": true,
-   "total": 28,
-   "hits": 1
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.yeonsu.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/ofr"
   },
   {
    "name": "남동구 채용공고",
-   "ok": true,
-   "total": 0,
-   "hits": 0
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.namdong.go.kr', port=443): Max retries exceeded with url: /main/news/hireannounce.jsp (Cau"
   },
   {
    "name": "부평구 채용공고",
-   "ok": true,
-   "total": 0,
-   "hits": 0
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.icbp.go.kr', port=443): Max retries exceeded with url: /main/participation/news/recruit.js"
   },
   {
    "name": "서해구 채용공고",
-   "ok": true,
-   "total": 10,
-   "hits": 0
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.seohae.go.kr', port=443): Max retries exceeded with url: /open_content/main/part/job/news."
   },
   {
    "name": "검단구 채용공고",
-   "ok": true,
-   "total": 6,
-   "hits": 0
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.geomdan.go.kr', port=443): Max retries exceeded with url: /main/community/news/job.jsp (Ca"
   },
   {
    "name": "영종구 채용공고",
-   "ok": true,
-   "total": 10,
-   "hits": 0
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.yeongjong.go.kr', port=443): Max retries exceeded with url: /main/pst/list.do?pst_id=mn_rc"
   },
   {
    "name": "강화군 채용공고",
-   "ok": true,
-   "total": 0,
-   "hits": 0
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ganghwa.go.kr', port=443): Max retries exceeded with url: /open_content/main/part/job/recr"
   },
   {
    "name": "옹진군 채용공고",
-   "ok": true,
-   "total": 8,
-   "hits": 0
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ongjin.go.kr', port=443): Max retries exceeded with url: /open_content/job/sub/notice.jsp "
   },
   {
    "name": "미추홀노인복지관 공지",
@@ -98,27 +88,23 @@
   },
   {
    "name": "인천 여성의광장 공지",
-   "ok": true,
-   "total": 19,
-   "hits": 2
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /wp/WP020101 (Caused by ConnectT"
   },
   {
    "name": "인천 여성복지관 알림",
-   "ok": true,
-   "total": 19,
-   "hits": 2
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /wwc/WC030101 (Caused by Connect"
   },
   {
    "name": "인천 서부여성회관 소식",
-   "ok": true,
-   "total": 16,
-   "hits": 0
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /wiw/WIW030101 (Caused by Connec"
   },
   {
    "name": "인천시 고시공고(강사)",
-   "ok": true,
-   "total": 10,
-   "hits": 3
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /IC010307?srchTitle=%EA%B0%95%EC"
   },
   {
    "name": "양천50플러스센터 공지",
@@ -128,9 +114,8 @@
   },
   {
    "name": "인천사회복지사협회 구인정보",
-   "ok": true,
-   "total": 63,
-   "hits": 7
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.iasw.or.kr', port=443): Max retries exceeded with url: /employment/jobinfo.php?code=jobinf"
   },
   {
    "name": "미추홀구 고시공고",
@@ -140,7 +125,7 @@
   {
    "name": "미추홀구 동 주민자치센터 소식",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Read timed out. (read timeout=20)"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.michuhol.go.kr', port=443): Max retries exceeded with url: /dongoffice/board/list.do?board"
   },
   {
    "name": "미추홀구 평생학습관 공지",
@@ -149,21 +134,19 @@
   },
   {
    "name": "검단구 고시공고",
-   "ok": true,
-   "total": 50,
-   "hits": 0
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='eminwon.geomdan.go.kr', port=443): Max retries exceeded with url: /emwp/gov/mogaha/ntis/web/of"
   },
   {
    "name": "제물포구 평생학습관 소식",
-   "ok": true,
-   "total": 10,
-   "hits": 1
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.jemulpo.go.kr', port=443): Max retries exceeded with url: /lll/bbs/bbsMsgList.do?bcd=ljuri"
   },
   {
    "name": "직행 채용공고",
    "ok": true,
-   "total": 169,
-   "hits": 62
+   "total": 167,
+   "hits": 60
   },
   {
    "name": "늘봄허브 학교별 요청",
@@ -174,7 +157,7 @@
   {
    "name": "인천시설공단 채용정보 (직원·기간제)",
    "ok": true,
-   "total": 62,
+   "total": 61,
    "hits": 0
   },
   {
@@ -191,9 +174,8 @@
   },
   {
    "name": "미추홀구립도서관 공지 (강사 모집)",
-   "ok": true,
-   "total": 10,
-   "hits": 0
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='hnrl.michu.incheon.kr', port=443): Max retries exceeded with url: /mchglib/hp/open/notice/noti"
   }
  ],
  "postings": [
@@ -2289,13 +2271,13 @@
    "last_seen": "2026-12-16"
   },
   {
-   "title": "2027학년도 대중예술영재교육원 강사 채용(공고)",
-   "org": "인천광역시교육청 인천대중예술고등학교",
+   "title": "2027학년도 대중예술영재교육원 강사 채용 공고",
+   "org": "인천대중예술고등학교",
    "kind": "시간강사, 예체능강사, 방과후강사, 기타",
    "status": "모집중",
-   "via": "인사혁신처-나라일터, 인천광역시교육청 채용공고",
-   "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=146353",
-   "posted": null,
+   "via": "인천광역시교육청 채용공고",
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392084",
+   "posted": "2026-12-11",
    "deadline": "2026-12-17",
    "category": "학교·방과후",
    "mine": false,
@@ -2560,9 +2542,9 @@
   {
    "title": "2026학년도 인천온라인학교 시간강사(보건) 채용 공고",
    "org": "인천광역시교육청 인천온라인학교",
-   "via": "인사혁신처-나라일터, 직행 채용공고",
-   "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=146341",
-   "posted": null,
+   "via": "직행 채용공고",
+   "url": "https://zighang.com/recruitment/a11c1d7a-1823-46d9-bbaa-9a14ca0e12e0",
+   "posted": "2026-12-11",
    "deadline": "2026-12-18",
    "category": "학교·방과후",
    "mine": false,
@@ -3099,6 +3081,34 @@
    "last_seen": "2026-12-16"
   },
   {
+   "title": "2027학년도 인천미송유치원 방과후 과정 특성화 활동 강사 채용 공고",
+   "org": "인천미송유치원",
+   "kind": "기타",
+   "status": "모집중",
+   "via": "인천광역시교육청 채용공고",
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392636",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-22",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "2027학년도 초등돌봄교실 단체 특기적성 강사 채용",
+   "org": "인천영선초등학교",
+   "kind": "방과후강사",
+   "status": "모집중",
+   "via": "인천광역시교육청 채용공고",
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392631",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-22",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
    "title": "[늘봄 문화·예술>음악] 창의음악",
    "org": "인천영선초등학교 (인천광역시 북부)",
    "kind": "늘봄 강사 요청",
@@ -3161,6 +3171,20 @@
    "category": "미술·공예",
    "mine": true,
    "first_seen": "2026-11-26",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "title": "2027학년도 초등방과후돌봄교실 단체프로그램 창의과학 강사 모집 공고",
+   "org": "인천가현초등학교",
+   "kind": "돌봄",
+   "status": "대기중",
+   "via": "인천광역시교육청 채용공고",
+   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392650",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-23",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
   },
   {
@@ -4248,8 +4272,8 @@
    "org": "온수역자동차운전전문학원",
    "kind": "기술_전문강사",
    "via": "직행 채용공고",
-   "url": "https://zighang.com/recruitment/e86ee3ac-e3aa-465e-bff3-4ad0b3d82255",
-   "posted": "2026-12-15",
+   "url": "https://zighang.com/recruitment/b30b89e8-7b44-4e24-a46a-58981a608a77",
+   "posted": "2026-12-16",
    "deadline": null,
    "category": "기타",
    "mine": false,
