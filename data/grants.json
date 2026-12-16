@@ -394,10 +394,10 @@
  },
  "975d43f7a973": {
   "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
-  "org": "인천테크노파크",
-  "via": "인천테크노파크 지원사업, K-Startup 모집중 공고",
-  "url": "https://www.itp.or.kr/intro.asp?tmid=13",
-  "posted": "2026-12-01",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939",
+  "posted": "2026-12-02",
   "deadline": "2026-12-21",
   "category": "여성·소상공인·기업",
   "mine": false,
@@ -1052,5 +1052,17 @@
   "dl_checked": 3,
   "first_seen": "2026-12-15",
   "last_seen": "2026-12-15"
+ },
+ "e0ceab409e67": {
+  "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 670",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
+  "posted": "2026-12-29",
+  "deadline": "2026-12-29",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
  }
 }
