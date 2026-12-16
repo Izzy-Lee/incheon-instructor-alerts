@@ -1,44 +1,10 @@
 {
- "updated": "2026-12-16 18:51",
+ "updated": "2026-12-17 04:21",
  "watch": [
   "ifac-notice",
   "ito"
  ],
  "events": [
-  {
-   "key": "예술창작지원사업설명회11261241226",
-   "kind": "history",
-   "name": "예술창작지원사업 공모(설명회 11.26. / 접수 12. 4. ~ 12. 26.)",
-   "org": "인천문화재단",
-   "date": "2026-11-21",
-   "category": "예술·창작·교육",
-   "mine": true,
-   "basis": [
-    {
-     "type": "작년 공고",
-     "title": "2026 예술창작지원사업 공모(설명회 11.26. / 접수 12. 4. ~ 12. 26.)",
-     "date": "2025-11-21",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
-     "via": "인천문화재단 재단소식",
-     "source_id": "ifac-notice"
-    },
-    {
-     "type": "작년 공고",
-     "title": "2026 예술창작지원사업 공모(설명회 11.26. / 접수 12. 4. ~ 12. 26.)",
-     "date": "2025-11-21",
-     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
-     "via": "인천문화재단 지원사업 공고",
-     "source_id": "ifac-support"
-    }
-   ],
-   "status": "공고 떴음",
-   "actual": {
-    "title": "2027 예술창작지원사업 공모 공고 (설명회 11.27. / 접수 12.1.~23.)",
-    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
-    "deadline": "2026-12-09",
-    "found": "2026-11-26"
-   }
-  },
   {
    "key": "공상주단체육성지원사업",
    "kind": "history",
@@ -2895,6 +2861,34 @@
      "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=1",
      "via": "인천문화재단 타 기관 지원사업",
      "source_id": "ifac-other"
+    }
+   ],
+   "status": "예고"
+  },
+  {
+   "key": "예술창작지원사업설명회11261241226",
+   "kind": "history",
+   "name": "예술창작지원사업 공모(설명회 11.26. / 접수 12. 4. ~ 12. 26.)",
+   "org": "인천문화재단",
+   "date": "2027-11-21",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "basis": [
+    {
+     "type": "작년 공고",
+     "title": "2026 예술창작지원사업 공모(설명회 11.26. / 접수 12. 4. ~ 12. 26.)",
+     "date": "2025-11-21",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
+     "via": "인천문화재단 재단소식",
+     "source_id": "ifac-notice"
+    },
+    {
+     "type": "작년 공고",
+     "title": "2026 예술창작지원사업 공모(설명회 11.26. / 접수 12. 4. ~ 12. 26.)",
+     "date": "2025-11-21",
+     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
+     "via": "인천문화재단 지원사업 공고",
+     "source_id": "ifac-support"
     }
    ],
    "status": "예고"
