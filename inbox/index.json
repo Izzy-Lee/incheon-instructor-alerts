@@ -164,8 +164,8 @@
   "title": "2027년 연수청소년문화의집 청소년방과후아카데미 정기강사 채용",
   "url": "https://zighang.com/recruitment/5589aa52-a8de-499f-bf2e-f33cbaf283ab",
   "folderName": "2026-12-24 연수청소년문화의집 - 2027년 연수청소년문화의집 청소년방과후아카데미 정기강사 채용",
-  "tries": 4,
-  "at": "2026-12-16 20:42",
+  "tries": 5,
+  "at": "2026-12-17 05:59",
   "status": "failed",
   "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/5589aa52-a8de-499f-bf2e-f33cbaf283ab"
  },
@@ -174,25 +174,9 @@
   "title": "2027년 경로당여가문화보급사업 강사 모집 안내",
   "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25127&page=1&code=jobinfo#sub_bbs",
   "folderName": "2026-12-29 인천 사회복지기관 - 2027년 경로당여가문화보급사업 강사 모집 안내",
-  "tries": 3,
-  "at": "2026-12-16 20:42",
+  "tries": 4,
+  "at": "2026-12-17 05:59",
   "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 199,898자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
- },
- "810f8d64d8cc": {
-  "key": "2027학년도초등돌봄교실단체특기적성강사채용",
-  "title": "2027학년도 초등돌봄교실 단체 특기적성 강사 채용",
-  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392631",
-  "folderName": "2026-12-22 인천영선초등학교 - 2027학년도 초등돌봄교실 단체 특기적성 강사 채용",
-  "tries": 1,
-  "at": "2026-12-16 20:42",
-  "files": [
-   {
-    "stored": "1.hwpx",
-    "name": "(공고)2027학년도 초등돌봄교실(오후돌봄교실) 단체 특기.적성 활동 프로그램 강사 채용 공고.hwpx"
-   }
-  ],
-  "status": "ready",
-  "note": ""
+  "note": "첨부파일을 못 찾음 (페이지 199,897자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
  }
 }
