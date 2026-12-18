@@ -80,7 +80,8 @@ function doGet(e) {
 /** POST (text/plain JSON): {action:'mark', key, state, ...} 또는 {action:'marks', items:[...]} */
 function doPost(e) {
   let body;
-  try { body = JSON.parse((e.parameter && e.parameter.payload) || e.postData.contents); } // payload: 폼 전송(페이지 보안정책으로 fetch가 막힌 사이트용) catch (err) { return out_({ ok: false, error: 'bad json' }); }
+  // payload: 폼 전송(페이지 보안정책으로 fetch가 막힌 사이트용)
+  try { body = JSON.parse((e.parameter && e.parameter.payload) || e.postData.contents); } catch (err) { return out_({ ok: false, error: 'bad json' }); }
   const lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {
