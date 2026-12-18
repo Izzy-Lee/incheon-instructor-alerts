@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-18 14:24",
+ "updated": "2026-12-18 21:46",
  "status": [
   {
    "name": "인천관광공사 공지사항",
    "ok": true,
-   "total": 10,
-   "hits": 1
+   "total": 9,
+   "hits": 0
   },
   {
    "name": "인천문화재단 재단소식",
    "ok": true,
-   "total": 21,
+   "total": 19,
    "hits": 6
   }
  ],
