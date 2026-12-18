@@ -1,34 +1,4 @@
 {
- "e443829569cf": {
-  "key": "2027년미추홀노인복지관노년사회화교육강사공개채용공고",
-  "title": "2027년 미추홀노인복지관 노년사회화교육 강사 공개채용 공고",
-  "url": "https://zighang.com/recruitment/1cad2f6c-23a0-4b70-969e-5ef285319f2c",
-  "folderName": "2026-12-04 미추홀노인복지관 - 2027년 미추홀노인복지관 노년사회화교육 강사 공개채용 공고",
-  "tries": 6,
-  "at": "2026-11-28 00:33",
-  "status": "failed",
-  "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/1cad2f6c-23a0-4b70-969e-5ef285319f2c"
- },
- "a9bd605a9304": {
-  "key": "늘봄문화예술미술창의미술",
-  "title": "[늘봄 문화·예술>미술] 창의미술",
-  "url": "https://neulbomhub.kosac.re.kr/hmpg/prpb/papr/paprDetail.do?prgrm_pbanc_mng_no=C446371DDCD411F1BFA8F220EF1D716C",
-  "folderName": "2026-12-23 인천영선초등학교 (인천광역시 북부) - [늘봄 문화·예술>미술] 창의미술",
-  "tries": 6,
-  "at": "2026-11-28 00:33",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 36,514자, 제목 '학교별 요청 공고 - 프로그램 요청하기  - 늘봄허브')"
- },
- "17e345807e06": {
-  "key": "2027년노년사회화교육평생교육및취미여가강사채용",
-  "title": "2027년 노년사회화교육(평생교육 및 취미여가) 강사채용",
-  "url": "https://zighang.com/recruitment/7fd3a20b-ecd1-4c2a-a373-38fa0bc30c93",
-  "folderName": "2026-12-12 김포시노인종합복지관 - 2027년 노년사회화교육(평생교육 및 취미여가) 강사채용",
-  "tries": 6,
-  "at": "2026-11-29 01:49",
-  "status": "failed",
-  "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/7fd3a20b-ecd1-4c2a-a373-38fa0bc30c93"
- },
  "33c2183fdcde": {
   "key": "2027년가좌근로자복합문화센터평생교육프로그램위탁강사모집공고",
   "title": "2027년 가좌근로자복합문화센터 평생교육 프로그램 위탁강사 모집 공고",
@@ -38,16 +8,6 @@
   "at": "2026-11-30 06:28",
   "status": "failed",
   "note": "첨부파일을 못 찾음 (페이지 104,274자, 제목 '채용정보 - 공공 채용정보 - 2027년 가좌근로자복합문화센터 평생교육 ')"
- },
- "3a43f7eee390": {
-  "key": "2027년주안노인문화센터노년사회화교육및예술봉사단강사채용공고",
-  "title": "2027년 주안노인문화센터 노년사회화교육 및 예술봉사단 강사 채용 공고",
-  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=24955&page=1&code=jobinfo#sub_bbs",
-  "folderName": "인천 사회복지기관 - 2027년 주안노인문화센터 노년사회화교육 및 예술봉사단 강사 채용 공고",
-  "tries": 6,
-  "at": "2026-11-30 06:29",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 110,650자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
  },
  "51275e009f24": {
   "key": "2027년제2회검단근로자복합문화센터평생교육프로그램위탁강사모집공고",
@@ -89,36 +49,6 @@
   "status": "failed",
   "note": "첨부파일을 못 찾음 (페이지 36,589자, 제목 '학교별 요청 공고 - 프로그램 요청하기  - 늘봄허브')"
  },
- "fc2e41face7f": {
-  "key": "1221282027년정규프로그램강사공개모집",
-  "title": "[12.2.~12.8.]2027년 정규 프로그램 강사 공개 모집",
-  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390100",
-  "folderName": "2026-12-08 인천광역시교육청평생학습관 - [12.2.~12.8.]2027년 정규 프로그램 강사 공개 모집",
-  "tries": 6,
-  "at": "2026-12-05 19:38",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 77자, 제목 '-')"
- },
- "4182e447424f": {
-  "key": "2027년관교노인복지관평생교육프로그램강사채용",
-  "title": "2027년 관교노인복지관 평생교육 프로그램 강사 채용",
-  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25027&page=1&code=jobinfo#sub_bbs",
-  "folderName": "2026-12-21 인천 사회복지기관 - 2027년 관교노인복지관 평생교육 프로그램 강사 채용",
-  "tries": 6,
-  "at": "2026-12-06 17:47",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 28,357자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
- },
- "6f5da908a3f7": {
-  "key": "2027년관교노인복지관평생교육프로그램강사채용모집",
-  "title": "2027년 관교노인복지관 평생교육 프로그램 강사 채용 모집",
-  "url": "https://zighang.com/recruitment/a6ad5c8b-ec38-4071-b471-fb8ba2a24ac0",
-  "folderName": "2026-12-21 관교노인복지관 - 2027년 관교노인복지관 평생교육 프로그램 강사 채용 모집",
-  "tries": 6,
-  "at": "2026-12-06 17:48",
-  "status": "failed",
-  "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/a6ad5c8b-ec38-4071-b471-fb8ba2a24ac0"
- },
  "f98c29be6ba9": {
   "key": "늘봄문화예술미술2027돌봄교실특기적성미술강사모집",
   "title": "[늘봄 문화·예술>미술] 2027 돌봄교실 특기적성(미술) 강사 모집",
@@ -128,36 +58,6 @@
   "at": "2026-12-11 11:52",
   "status": "failed",
   "note": "첨부파일을 못 찾음 (페이지 36,442자, 제목 '학교별 요청 공고 - 프로그램 요청하기  - 늘봄허브')"
- },
- "ac3111356b02": {
-  "key": "2026년평생교육강사모집공고",
-  "title": "2026년 평생교육 강사모집 공고",
-  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25049&page=1&code=jobinfo#sub_bbs",
-  "folderName": "2026-12-22 인천 사회복지기관 - 2026년 평생교육 강사모집 공고",
-  "tries": 6,
-  "at": "2026-12-11 11:53",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 14,014자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
- },
- "afdfe97abc49": {
-  "key": "연수구노인복지관2027년노년사회화교육프로그램유급강사모집공고",
-  "title": "[연수구노인복지관]2027년 노년사회화교육 프로그램 유급강사 모집공고",
-  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25073&page=1&code=jobinfo#sub_bbs",
-  "folderName": "2026-12-22 인천 사회복지기관 - [연수구노인복지관]2027년 노년사회화교육 프로그램 유급강사 모집공고",
-  "tries": 6,
-  "at": "2026-12-13 11:16",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 23,779자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
- },
- "b8b1e2c02e19": {
-  "key": "영종노인복지관2027년노년사회화교육건강생활지원프로그램강사모집공고",
-  "title": "[영종노인복지관] 2027년 노년사회화교육 · 건강생활지원 프로그램 강사 모집 공고",
-  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25089&page=1&code=jobinfo#sub_bbs",
-  "folderName": "인천 사회복지기관 - [영종노인복지관] 2027년 노년사회화교육 · 건강생활지원 프로그램 강사 모집 공고",
-  "tries": 6,
-  "at": "2026-12-14 16:01",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 12,153자, 제목 'One moment, please...')"
  },
  "0b5d4e5574a3": {
   "key": "2027년연수청소년문화의집청소년방과후아카데미정기강사채용",
@@ -169,33 +69,13 @@
   "status": "failed",
   "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/5589aa52-a8de-499f-bf2e-f33cbaf283ab"
  },
- "c3c26d94a20a": {
-  "key": "2027년경로당여가문화보급사업강사모집안내",
-  "title": "2027년 경로당여가문화보급사업 강사 모집 안내",
-  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25127&page=1&code=jobinfo#sub_bbs",
-  "folderName": "2026-12-29 인천 사회복지기관 - 2027년 경로당여가문화보급사업 강사 모집 안내",
-  "tries": 6,
-  "at": "2026-12-17 17:20",
-  "status": "failed",
-  "note": "HTTPSConnectionPool(host='www.iasw.or.kr', port=443): Max retries exceeded with url: /employment/jobinfo.php?ptype=view&idx=25127&page=1&code=jobinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.iasw.or.kr', port=443) at 0x7c8cdd479370>, 'Connection to www.iasw.or.kr timed out. (connect"
- },
- "18a6116605c9": {
-  "key": "접수마감d4동인천역2027년송현노인복지관프로그램강사공개모집합창체조댄스서예캘리등",
-  "title": "[접수마감 D-4/동인천역] 2027년 송현노인복지관 프로그램 강사 공개모집(합창·체조·댄스·서예 · 캘리 등)",
-  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25157&page=1&code=jobinfo#sub_bbs",
-  "folderName": "2026-12-20 인천 사회복지기관 - [접수마감 D-4/동인천역] 2027년 송현노인복지관 프로그램 강사 공개모집(합창·체조·댄스·서예 · 캘리 등)",
-  "tries": 2,
-  "at": "2026-12-18 18:26",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 16,418자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
- },
  "8ae49e391aaa": {
   "key": "2027년한국다문화교육연구원강사모집공고",
   "title": "2027년 한국다문화교육연구원 강사 모집공고",
   "url": "https://zighang.com/recruitment/f5eb335d-fcb4-4487-8d19-274e2a489178",
   "folderName": "2026-12-28 경인교육대학교 산학협력단 - 2027년 한국다문화교육연구원 강사 모집공고",
-  "tries": 2,
-  "at": "2026-12-18 18:27",
+  "tries": 3,
+  "at": "2026-12-19 00:56",
   "status": "failed",
   "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/f5eb335d-fcb4-4487-8d19-274e2a489178"
  }
