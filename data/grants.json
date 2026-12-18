@@ -975,7 +975,7 @@
   "category": "예술·창작·교육",
   "mine": true,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  "a301b12edd79": {
   "title": "공지사항 2027년 지역국립박물관 문화향연 「나의 박물관(MYSEUM) : 퓨전국악」 예술단체 후보군 모집 공고",
@@ -1115,7 +1115,7 @@
  "c6601b64ba1b": {
   "title": "2027 인천문화재단 문화예술교육 지원사업 공모 일정 및 주요 변경사항 안내",
   "org": "인천문화재단",
-  "via": "인천문화재단 재단소식",
+  "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
   "posted": "2026-12-18",
   "deadline": null,
@@ -1180,6 +1180,30 @@
   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180011",
   "posted": "2026-12-18",
   "deadline": "2027-01-12",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ "d7a35d8be9a8": {
+  "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고 모두의 창업 프로젝트 창업진흥원 조회 9,542",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180006",
+  "posted": "2027-01-14",
+  "deadline": "2027-01-14",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ "35e7bf27f156": {
+  "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 10,293",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
+  "posted": "2026-12-29",
+  "deadline": "2026-12-29",
   "category": "여성·소상공인·기업",
   "mine": false,
   "first_seen": "2026-12-19",
