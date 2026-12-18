@@ -86,6 +86,7 @@ function doPost(e) {
   try {
     if (body.action === 'mark') return out_(mark_(body));
     if (body.action === 'marks') { (body.items || []).slice(0, 500).forEach(mark_); return out_({ ok: true }); }
+    if (body.action === 'file') return out_(file_(body));
     return out_({ ok: false, error: 'unknown action' });
   } finally {
     lock.releaseLock();
@@ -124,6 +125,35 @@ function mark_(b) {
   if (rc) sh.getRange(r._row, rc).setValue(b.result);
   if (mc) sh.getRange(r._row, mc).setValue(clip_(b.memo, 3000));
   return { ok: true };
+}
+
+/**
+ * 브라우저에서 직접 받은 첨부 저장: {action:'file', key, name, b64}
+ * 봇이 못 받는 사이트(로그인·차단·자바스크립트 다운로드)용. ⭐/지원완료/보류 표시된 공고에만 받는다.
+ */
+const FILE_EXT = /\.(hwp|hwpx|pdf|docx?|xlsx?|pptx?|zip|jpe?g|png)$/i;
+function file_(b) {
+  const name = String(b.name || '').replace(/[\\/:*?"<>|]/g, ' ').trim().slice(0, 150);
+  if (!b.key || !name || !FILE_EXT.test(name)) return { ok: false, error: 'name' };
+  const bytes = Utilities.base64Decode(String(b.b64 || ''));
+  if (!bytes.length || bytes.length > 30 * 1024 * 1024) return { ok: false, error: 'size' };
+  const sh = sheet_();
+  const r = rows_().find(x => x.key === b.key);
+  if (!r || ['plan', 'applied', 'hold'].indexOf(r.state) < 0) return { ok: false, error: 'not marked' };
+  const root = DriveApp.getFolderById(P.getProperty('FOLDER_ID'));
+  const folder = findOrCreate_(root, String(r.title || r.key).replace(/[\\/:*?"<>|]/g, ' ').slice(0, 120));
+  const old = folder.getFilesByName(name);
+  while (old.hasNext()) old.next().setTrashed(true);
+  folder.createFile(Utilities.newBlob(bytes, null, name));
+  if (r.url) folder.setDescription('원문 공고: ' + r.url);
+  const names = [];
+  const it = folder.getFiles();
+  while (it.hasNext()) names.push(it.next().getName());
+  sh.getRange(r._row, 8, 1, 4).setValues([[
+    Utilities.formatDate(new Date(), 'Asia/Seoul', 'yyyy-MM-dd HH:mm'),
+    folder.getUrl(), names.length + '개 저장: ' + names.join(', '), Number(r.tries) || 0,
+  ]]);
+  return { ok: true, folder: folder.getUrl(), files: names.length };
 }
 
 /** 10분마다: 저장소 inbox/index.json 을 보고 새로 받은 첨부를 드라이브에 저장 */
