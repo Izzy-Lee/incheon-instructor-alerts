@@ -178,5 +178,57 @@
   "at": "2026-12-17 17:20",
   "status": "failed",
   "note": "HTTPSConnectionPool(host='www.iasw.or.kr', port=443): Max retries exceeded with url: /employment/jobinfo.php?ptype=view&idx=25127&page=1&code=jobinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.iasw.or.kr', port=443) at 0x7c8cdd479370>, 'Connection to www.iasw.or.kr timed out. (connect"
+ },
+ "18a6116605c9": {
+  "key": "접수마감d4동인천역2027년송현노인복지관프로그램강사공개모집합창체조댄스서예캘리등",
+  "title": "[접수마감 D-4/동인천역] 2027년 송현노인복지관 프로그램 강사 공개모집(합창·체조·댄스·서예 · 캘리 등)",
+  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25157&page=1&code=jobinfo#sub_bbs",
+  "folderName": "2026-12-20 인천 사회복지기관 - [접수마감 D-4/동인천역] 2027년 송현노인복지관 프로그램 강사 공개모집(합창·체조·댄스·서예 · 캘리 등)",
+  "tries": 1,
+  "at": "2026-12-18 11:42",
+  "status": "failed",
+  "note": "첨부파일을 못 찾음 (페이지 16,418자, 제목 '인천광역시사회복지사협회 취업 및 실습정보')"
+ },
+ "ffc57d344956": {
+  "key": "2027학년도인천명현초등학교초등돌봄교실프로그램강사모집공고",
+  "title": "2027학년도 인천명현초등학교 초등돌봄교실 프로그램 강사 모집 공고",
+  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392735",
+  "folderName": "2026-12-22 인천명현초등학교 - 2027학년도 인천명현초등학교 초등돌봄교실 프로그램 강사 모집 공고",
+  "tries": 1,
+  "at": "2026-12-18 11:43",
+  "files": [
+   {
+    "stored": "1.hwpx",
+    "name": "2027학년도 초등돌봄교실 특기적성 프로그램 개인 위탁 강사 모집 공고문 및 첨부양식.hwpx"
+   }
+  ],
+  "status": "ready",
+  "note": ""
+ },
+ "8ae49e391aaa": {
+  "key": "2027년한국다문화교육연구원강사모집공고",
+  "title": "2027년 한국다문화교육연구원 강사 모집공고",
+  "url": "https://zighang.com/recruitment/f5eb335d-fcb4-4487-8d19-274e2a489178",
+  "folderName": "2026-12-28 경인교육대학교 산학협력단 - 2027년 한국다문화교육연구원 강사 모집공고",
+  "tries": 1,
+  "at": "2026-12-18 11:43",
+  "status": "failed",
+  "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/f5eb335d-fcb4-4487-8d19-274e2a489178"
+ },
+ "5517117223e9": {
+  "key": "2027년인천광역시교육청결대로진로센터프로그램운영강사모집공고",
+  "title": "2027년 인천광역시교육청 결대로진로센터 프로그램 운영 강사 모집 공고",
+  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392531",
+  "folderName": "2026-12-31 인천광역시교육청 학교교육국 진로진학직업교육과 - 2027년 인천광역시교육청 결대로진로센터 프로그램 운영 강사 모집 공고",
+  "tries": 1,
+  "at": "2026-12-18 11:43",
+  "files": [
+   {
+    "stored": "1.hwpx",
+    "name": "2027년 인천광역시교육청 결대로진로센터 프로그램 운영 강사 모집 공고문.hwpx"
+   }
+  ],
+  "status": "ready",
+  "note": ""
  }
 }
