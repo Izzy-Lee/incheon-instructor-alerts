@@ -100,6 +100,7 @@
   name: 미추홀구 공지사항
   org: 미추홀구
   type: links
+  time_limit: 240   # 미추홀구 사이트가 느림
   url: https://www.michuhol.go.kr/main/board/list.do?board_code=board_1
 
 - id: yeonsu-notice
@@ -108,17 +109,19 @@
   type: links
   url: https://www.yeonsu.go.kr/main/community/notify/notice.asp
 
-- id: namdong-notice
-  name: 남동구 새소식
-  org: 남동구
-  type: links
-  url: https://www.namdong.go.kr/main/news/notice.jsp
+# 봇 접속 확인(pageViewChk) 페이지가 떠서 자동 수집 불가 — 꺼 둠
+# - id: namdong-notice
+#   name: 남동구 새소식
+#   org: 남동구
+#   type: links
+#   url: https://www.namdong.go.kr/main/news/notice.jsp
 
-- id: bupyeong-notice
-  name: 부평구 부평소식
-  org: 부평구
-  type: links
-  url: https://www.icbp.go.kr/main/participation/news/notice.jsp
+# 봇 접속 확인(pageViewChk) 페이지가 떠서 자동 수집 불가 — 꺼 둠
+# - id: bupyeong-notice
+#   name: 부평구 부평소식
+#   org: 부평구
+#   type: links
+#   url: https://www.icbp.go.kr/main/participation/news/notice.jsp
 
 - id: jemulpo-notice
   name: 제물포구 공지사항
@@ -132,11 +135,12 @@
   type: links
   url: https://www.yeongjong.go.kr/main/pst/list.do?pst_id=mn_ntc
 
-- id: ganghwa-notice
-  name: 강화군 공지사항
-  org: 강화군
-  type: links
-  url: https://www.ganghwa.go.kr/main/ganghwa/news/notice.jsp
+# 봇 접속 확인(pageViewChk) 페이지가 떠서 자동 수집 불가 — 꺼 둠
+# - id: ganghwa-notice
+#   name: 강화군 공지사항
+#   org: 강화군
+#   type: links
+#   url: https://www.ganghwa.go.kr/main/ganghwa/news/notice.jsp
 
 - id: ongjin-notice
   name: 옹진군 공지사항
