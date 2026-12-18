@@ -1,0 +1,38 @@
+name: 게시판 수집 시험 (저장 안 함)
+
+# 새로 넣은 게시판이 잘 읽히는지만 확인한다. 결과는 로그로만 보고 저장하지 않는다.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "시험할 소스 id (쉼표로 구분)"
+        required: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: 수집 시험
+        env:
+          ONLY_SOURCES: ${{ inputs.ids }}
+        run: |
+          python scripts/collect.py || true
+          echo "----- 수집 상태 -----"
+          ls reports | tail -1 | xargs -I{} grep -A40 "수집 상태" reports/{} || true
+          python3 - <<'PY'
+          import json,os,yaml
+          ids=os.environ["ONLY_SOURCES"].split(",")
+          names={s["name"] for s in yaml.safe_load(open("sources.yaml")) if s["id"] in ids}
+          d=json.load(open("data/postings.json"))
+          for p in d.values():
+              via=p.get("via") or []
+              via=[via] if isinstance(via,str) else via
+              if names & set(via):
+                  print(p.get("deadline"), "|", p.get("org"), "|", p["title"][:60])
+          PY

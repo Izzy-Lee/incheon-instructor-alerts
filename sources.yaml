@@ -83,6 +83,73 @@
   url: https://www.ongjin.go.kr/open_content/job/sub/notice.jsp
 
 # ---- 복지관·여성회관 (구글시트 '강사공고 URL' 목록에서 추가) ----
+# ---- 구·군청 공지사항(새소식) — 평생학습관·주민센터 강사 모집이 채용게시판 대신 여기 올라오는 경우가 있음 ----
+- id: seohae-notice
+  name: 서해구 새소식
+  org: 서해구
+  type: links
+  url: https://www.seohae.go.kr/open_content/main/bbs/bbsMsgList.do?bcd=notice
+
+- id: geomdan-notice
+  name: 검단구 공지사항
+  org: 검단구
+  type: links
+  url: https://www.geomdan.go.kr/main/community/news/notice.jsp
+
+- id: michuhol-notice
+  name: 미추홀구 공지사항
+  org: 미추홀구
+  type: links
+  url: https://www.michuhol.go.kr/main/board/list.do?board_code=board_1
+
+- id: yeonsu-notice
+  name: 연수구 공지사항
+  org: 연수구
+  type: links
+  url: https://www.yeonsu.go.kr/main/community/notify/notice.asp
+
+- id: namdong-notice
+  name: 남동구 새소식
+  org: 남동구
+  type: links
+  url: https://www.namdong.go.kr/main/news/notice.jsp
+
+- id: bupyeong-notice
+  name: 부평구 부평소식
+  org: 부평구
+  type: links
+  url: https://www.icbp.go.kr/main/participation/news/notice.jsp
+
+- id: jemulpo-notice
+  name: 제물포구 공지사항
+  org: 제물포구
+  type: links
+  url: https://www.jemulpo.go.kr/main/information/news/notice.jsp
+
+- id: yeongjong-notice
+  name: 영종구 공지사항
+  org: 영종구
+  type: links
+  url: https://www.yeongjong.go.kr/main/pst/list.do?pst_id=mn_ntc
+
+- id: ganghwa-notice
+  name: 강화군 공지사항
+  org: 강화군
+  type: links
+  url: https://www.ganghwa.go.kr/main/ganghwa/news/notice.jsp
+
+- id: ongjin-notice
+  name: 옹진군 공지사항
+  org: 옹진군
+  type: links
+  url: https://www.ongjin.go.kr/open_content/main/community/board/notice.jsp
+
+# 계양구는 해외 서버(GitHub)에서 접속이 막혀 있어 꺼 둠.
+# - id: gyeyang-notice
+#   name: 계양구 공지사항
+#   type: links
+#   url: https://www.gyeyang.go.kr/open_content/main/open_info/admin/notice.jsp
+
 - id: michuholnoin
   name: 미추홀노인복지관 공지
   org: 미추홀노인복지관
