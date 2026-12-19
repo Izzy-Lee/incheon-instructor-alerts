@@ -693,9 +693,9 @@ def parse_afterschool(src):
         b = pw.chromium.launch()
         pg = b.new_page(user_agent=UA, locale="ko-KR", timezone_id="Asia/Seoul", viewport={"width": 1400, "height": 1000})
         pg.goto(base + "/academy/recruit", timeout=40000)
-        pg.wait_for_function(r"""() => { const t = (document.querySelector('main') || {}).innerText || '';
-            const m = t.match(/총\s*(\d+)\s*건/); if (!m) return false;
-            return m[1] === '0' || [...document.querySelectorAll('main p.font-bold')].some(p => /text-\[20px\]/.test(p.className)); }""", timeout=30000)
+        # 분류·지역 필터와 글 목록이 함께 불러와지므로, 분류 버튼이 보이면 목록도 다 그려진 것
+        pg.wait_for_function("() => ((document.querySelector('main') || {}).innerText || '').includes('문화·예술')", timeout=30000)
+        pg.wait_for_timeout(1500)
         rec = pg.evaluate(js_recruit)
         if not rec:
             print("  경인교대 강사모집 화면:", clean(pg.inner_text("main"))[:300], flush=True)
