@@ -20,6 +20,10 @@ for u in os.environ["URLS"].split():
     s = BeautifulSoup(t, "html.parser")
     print("  status", r.status_code, "final", r.url, "len", len(t), "bot", "pageViewChk" in t)
     print("  title", (s.title.string or "").strip()[:80] if s.title else "")
+    sel = os.environ.get("SEL")
+    if sel:
+        for el in s.select(sel)[:3]:
+            print("  SEL>", str(el)[:1500])
     seen = 0
     for a in s.find_all("a"):
         tx = " ".join(a.get_text(" ").split())[:60]

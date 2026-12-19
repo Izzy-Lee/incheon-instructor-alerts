@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       urls: {description: "space-separated URLs", required: true}
+      sel: {description: "CSS selector to dump", required: false, default: ""}
       kw: {description: "link keyword regex", required: false, default: "채용|공지|모집|강사|공고"}
 jobs:
   probe:
@@ -17,3 +18,4 @@ jobs:
         env:
           URLS: ${{ inputs.urls }}
           KW: ${{ inputs.kw }}
+          SEL: ${{ inputs.sel }}
