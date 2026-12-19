@@ -84,6 +84,36 @@
 
 # ---- 복지관·여성회관 (구글시트 '강사공고 URL' 목록에서 추가) ----
 # ---- 구·군청 공지사항(새소식) — 평생학습관·주민센터 강사 모집이 채용게시판 대신 여기 올라오는 경우가 있음 ----
+- id: imfm-hire
+  name: 미추홀구시설관리공단 채용공고
+  org: 미추홀구시설관리공단
+  type: links
+  url: https://www.imfm.or.kr/main/board/hire.jsp
+
+- id: bpss-hire
+  name: 부평구시설관리공단 채용공고
+  org: 부평구시설관리공단
+  type: links
+  url: https://www.bpss.or.kr:444/open_content/main/bbs/bbsMsgList.do?bcd=engagement
+
+- id: ysfsmc-hire
+  name: 연수구시설안전관리공단 채용공고
+  org: 연수구시설안전관리공단
+  type: links
+  url: https://www.ysfsmc.or.kr/notice/hire.jsp
+
+- id: issi-hire
+  name: 서해구시설공단 채용공고
+  org: 인천서해구시설공단
+  type: links
+  url: https://www.issi.or.kr/sub/common_board.asp?mNo=MA030010000
+
+# 아래 공단은 GitHub 서버에서 접속이 막혀 있어 수집하지 않음 (우회하지 않음)
+# - 계양구시설관리공단: https://www.gysiseol.or.kr/main/main.php?categoryid=07&menuid=09&groupid=00 (해외 접속 차단)
+# - 남동구도시관리공단: https://www.namdongcmc.co.kr/main.asp (403)
+# - 제물포구시설관리공단(구 중구): https://www.jmpss.or.kr/jobNotice/jobNoticeList.do (403)
+# - 강화군시설관리공단: https://www.ghss.or.kr/user/board/hireInfo/hireInfo.do (자동접속 확인 페이지)
+
 - id: seohae-notice
   name: 서해구 새소식
   org: 서해구
