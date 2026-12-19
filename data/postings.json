@@ -421,7 +421,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "281451650d73": {
   "title": "[늘봄 학교적응·정서>정서] 레고블럭",
@@ -434,7 +434,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "e8521c7c4004": {
   "title": "[늘봄 창의·과학>기술] 보드게임",
@@ -447,7 +447,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "4d37ff41d04f": {
   "title": "[늘봄 문화·예술>문화] 책놀이",
@@ -460,7 +460,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "a9bd605a9304": {
   "title": "[늘봄 문화·예술>미술] 창의미술",
@@ -473,7 +473,7 @@
   "category": "미술·공예",
   "mine": true,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "17e345807e06": {
   "title": "2027년 노년사회화교육(평생교육 및 취미여가) 강사채용",
@@ -574,7 +574,7 @@
   "category": "주민자치·평생교육",
   "mine": false,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "dl_checked": 3
  },
  "7e1edfed510e": {
@@ -592,14 +592,14 @@
  "a04608d8f1e1": {
   "title": "연수구립도서관 2027년 교육프로그램 강사 공개모집",
   "org": "연수구",
-  "via": "연수구 채용공고, 연수구 공지사항",
-  "url": "https://eminwon.yeonsu.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?not_ancmt_mgt_no=51707&pageIndex=1&jndinm=OfrNotAncmtEJB&context=NTIS&homepage_pbs_yn=Y&subCheck=Y&ofr_pageSize=15&not_ancmt_se_code=05&initValue=Y&countYn=Y&not_ancmt_sj=&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst",
-  "posted": "2026-12-01",
+  "via": "연수구 공지사항",
+  "url": "https://www.yeonsu.go.kr/main/community/notify/notice.asp?page=v&gotopage=1&seq=120543&keyfield=&keyword=&s_date=&e_date=&eminwon=&dept_idx=&head_idx=&se_dept_idx=&category=&head_idx_cateYN=&listCnt=",
+  "posted": "2026-11-30",
   "deadline": "2026-12-22",
   "category": "주민자치·평생교육",
   "mine": false,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "dl_checked": 3
  },
  "cd057e2f1c09": {
@@ -1121,7 +1121,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "b8d876b25819": {
   "title": "2027학년도 초등 방과후,돌봄(늘봄학교) 개인위탁 강사 선발 공고(방과후 프로그램)",
@@ -1234,20 +1234,6 @@
   "mine": false,
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-06"
- },
- "7219d6e8f51b": {
-  "title": "2026학년도 인천비즈니스고 상업 계약제교원(시간강사) 채용공고",
-  "org": "인천비즈니스고등학교",
-  "kind": "",
-  "status": "모집중",
-  "via": "인천광역시교육청 채용공고",
-  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390456",
-  "posted": "2026-12-03",
-  "deadline": "2026-12-05",
-  "category": "학교·방과후",
-  "mine": false,
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-05"
  },
  "40efb47b313d": {
   "title": "원당중학교 시간강사 채용공고(국어)",
@@ -1481,7 +1467,7 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "4182e447424f": {
   "title": "2027년 관교노인복지관 평생교육 프로그램 강사 채용",
@@ -1559,7 +1545,7 @@
   "category": "기타",
   "mine": false,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "0e3892f498a3": {
   "title": "2026학년도 인천디자인고등학교 동계방학 방과후학교 개인위탁 외부강사 채용 공고(설계/CAD, 도자기)",
@@ -2260,7 +2246,7 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "9df387c1b4d7": {
   "title": "실내건축 시간강사 모집",
@@ -2352,7 +2338,7 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "02b30c25a227": {
   "title": "NCS 인사 점수 55점이상 전산 회계 세무 강사님을 구인 합니다.",
@@ -2469,7 +2455,7 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "0823a80c7aa1": {
   "title": "서울지역) 문화센터 놀이 미술퍼포먼스 강사 모집",
@@ -2730,7 +2716,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "faa26b303f5e": {
   "title": "[늘봄 창의·과학>과학] 2027학년도 초등 방과후 돌봄 맞춤형 프로그램 강사 모집(창의과학)",
@@ -2743,7 +2729,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "7cb47ea12af7": {
   "title": "[늘봄 문화·예술>문화] 2027학년도 초등 방과후 돌봄 맞춤형 프로그램 강사 모집(문화예술-책놀이)",
@@ -2756,7 +2742,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "9bb80b1f14c4": {
   "title": "[늘봄 문화·예술>음악] 2027학년도 초등 방과후 돌봄 맞춤형 프로그램 강사 모집(문화예술-음악)",
@@ -2769,7 +2755,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "fa80459b5e0b": {
   "title": "[늘봄 문화·예술>미술] 2027학년도 초등 방과후 돌봄 맞춤형 프로그램 강사 모집(문화예술-미술)",
@@ -2782,7 +2768,7 @@
   "category": "미술·공예",
   "mine": true,
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "b5a1260dd64e": {
   "title": "2026학년도 인천검단가온중학교 시간강사 채용 공고(과학)",
@@ -2928,7 +2914,7 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "1e81505c2cf0": {
   "title": "[(재)인천여성가족재단] 2027년도 평생교육강사 추가 공개모집",
@@ -2980,7 +2966,7 @@
   "category": "기타",
   "mine": false,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "cd0fc640e25d": {
   "title": "[늘봄 기타>기타] 용현 거점형 늘봄센터 겨울방학 강사모집(원예)",
@@ -2993,7 +2979,7 @@
   "category": "기타",
   "mine": false,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "d6710abc8cd8": {
   "title": "[늘봄 기타>기타] 용현 거점형 늘봄센터 겨울방학 강사모집(미니어쳐)",
@@ -3006,7 +2992,7 @@
   "category": "기타",
   "mine": false,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "ef8ab7219249": {
   "title": "[늘봄 기타>기타] 용현 거점형 늘봄센터 겨울방학 강사모집(레고)",
@@ -3019,7 +3005,7 @@
   "category": "기타",
   "mine": false,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "2137452a5c6a": {
   "title": "[늘봄 교과교육>교과교육] 용현 거점형 늘봄센터 겨울방학 강사모집(놀이영어)",
@@ -3032,7 +3018,7 @@
   "category": "기타",
   "mine": false,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "3bfffb435864": {
   "title": "2027학년도 초등 방과후 돌봄교실 특기적성 강사 채용 공고(토탈공예,레크레이션)",
@@ -3413,7 +3399,7 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "d0049bb45262": {
   "title": "2027학년도 검단호수초등학교 초등돌봄교실 특기적성 프로그램 외부강사 채용 공고",
@@ -3427,7 +3413,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "6100a8a45fd6": {
   "title": "2027학년도 인천청선학교 방과후·돌봄 프로그램 강사 채용 공고",
@@ -3441,7 +3427,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "8d7814abf9bc": {
   "title": "2026학년도 재능고등학교 교과교실제운영 산학겸임강사 초빙 공고",
@@ -3455,7 +3441,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "defbbaeb9ae8": {
   "title": "2027학년도 인천부현동초등학교 초등 방과후·돌봄 「맞춤형 프로그램」강사 채용 공고",
@@ -3469,7 +3455,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "61a55c99d15b": {
   "title": "동산고등학교 운동부 지도자 (감독, 수석코치, 투수코치) 재채용 공고",
@@ -3578,7 +3564,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "df1eedc57aaa": {
   "title": "2027학년도 인천예송유치원 특성화 프로그램 강사 채용 공고",
@@ -3592,7 +3578,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "6b593f9a0a43": {
   "title": "인천박문초등학교 선택형 교육프로그램 개인위탁 외부강사 모집 공고",
@@ -3606,7 +3592,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "5517117223e9": {
   "title": "2027년 인천광역시교육청 결대로진로센터 프로그램 운영 강사 모집 공고",
@@ -3620,7 +3606,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "4f4b056fd76e": {
   "title": "2027학년도 인천서화초등학교 맞춤형 프로그램 개인 위탁 외부강사 채용 공고",
@@ -3634,7 +3620,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "b7ad104dcc38": {
   "title": "2027학년도 중등예술영재교육원 영재강사 모집 공고(무용)",
@@ -3648,7 +3634,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "9d35db2122cf": {
   "title": "2027년 주안노인문화센터 노년사회화교육 웃음교실, 민요 강사 채용 공고(재공고)",
@@ -3661,7 +3647,7 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "8ae49e391aaa": {
   "title": "2027년 한국다문화교육연구원 강사 모집공고",
@@ -3702,7 +3688,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "5a888739abb2": {
   "title": "2027학년도 초등방과후돌봄교실 단체프로그램 창의과학 강사 모집 공고",
@@ -3716,7 +3702,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "810f8d64d8cc": {
   "title": "2027학년도 초등돌봄교실 단체 특기적성 강사 채용",
@@ -3730,7 +3716,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "ffc57d344956": {
   "title": "2027학년도 인천명현초등학교 초등돌봄교실 프로그램 강사 모집 공고",
@@ -3762,17 +3748,17 @@
  },
  "2b593a1aed95": {
   "title": "2027학년도 인천대중예술고등학교 전공실기강사 및 산학겸임교사 채용 공고",
-  "org": "인천광역시교육청 인천대중예술고등학교",
+  "org": "인천대중예술고등학교",
   "kind": "시간강사, 예체능강사, 기타",
   "status": "모집중",
-  "via": "인사혁신처-나라일터, 인천광역시교육청 채용공고",
-  "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=148888",
-  "posted": null,
+  "via": "인천광역시교육청 채용공고",
+  "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392679",
+  "posted": "2026-12-16",
   "deadline": "2026-12-29",
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "d7423dbf8ffa": {
   "title": "인성초등학교 1학년 오르프 수업 시간 강사 모집",
@@ -3786,7 +3772,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "66245623268d": {
   "title": "2027학년도 인천경원초 맞춤형 프로그램 개인 위탁강사 채용 공고",
@@ -3800,7 +3786,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "18a6116605c9": {
   "title": "[접수마감 D-4/동인천역] 2027년 송현노인복지관 프로그램 강사 공개모집(합창·체조·댄스·서예 · 캘리 등)",
@@ -3827,7 +3813,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "050fbacb5b5c": {
   "title": "2027학년도 1학기 인천뷰티예술고등학교 기간제교원(영어, 음악, 미술) 채용 공고",
@@ -3841,7 +3827,7 @@
   "category": "미술·공예",
   "mine": true,
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "4aca50c7f5c6": {
   "title": "2027학년도 인천새봄초등학교 초등돌봄교실 특기적성 강사 채용 공고",
@@ -3855,7 +3841,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "9c244bdea00f": {
   "title": "2027학년도 인천구산초등학교 문·예·체 교육 강사 모집 공고",
@@ -3869,7 +3855,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "0746cfe93fb9": {
   "title": "2027학년도 북포초등학교 초등 방과후 돌봄 개인 위탁 외부 강사 공고",
@@ -3883,7 +3869,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "2708d01d549b": {
   "title": "2027학년도 초등 방과후·돌봄 개인위탁 외부강사 모집 공고(맞춤형)",
@@ -3897,7 +3883,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "5bf64d1c11a9": {
   "title": "인천논현초등학교 교육감 소속 근로자(학교운동부지도자) 채용공고",
@@ -3911,7 +3897,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "2a0e09e3e70d": {
   "title": "2027학년도 송천 오케스트라 지도 강사 모집 및 채용 공고",
@@ -3925,7 +3911,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "b2921289a742": {
   "title": "인천갈월초등학교 2027학년도 초등돌봄교실 특기적성 프로그램 외부강사 모집 공고",
@@ -3939,7 +3925,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "042a4bb0933a": {
   "title": "2027학년도 산곡북초등학교 오후돌봄교실 특기적성 프로그램 외부강사 모집 공고",
@@ -3953,7 +3939,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "dda28ed569f3": {
   "title": "2027학년도 인천윤슬초등학교병설유치원 특성화 프로그램 강사 채용 공고",
@@ -3967,7 +3953,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "4c758c1d46af": {
   "title": "2027학년도 『연송 오케스트라 파트별 강사 모집 공고』",
@@ -3981,7 +3967,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "b935d8663c73": {
   "title": "2027학년도 인천명현초등학교 초등돌봄교실 특기적성 프로그램 개인 위탁 강사 채용 공고",
@@ -3995,7 +3981,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "9632880a42ba": {
   "title": "인천신정초등학교 오후돌봄교실 특기적성 프로그램 강사 채용 공고",
@@ -4009,7 +3995,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "fc206eeccc48": {
   "title": "2027학년도 인천건지초병설유치원 방과후 과정 특성화 프로그램 강사 채용",
@@ -4023,7 +4009,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "e13ca062f959": {
   "title": "인천하정초등학교 오후돌봄교실 특기적성 프로그램 강사 채용 공고",
@@ -4037,7 +4023,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "b6dd3d3b7010": {
   "title": "인천당하중학교 과학과 시간강사 채용공고",
@@ -4051,7 +4037,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "21852c18719e": {
   "title": "2027학년도 한국어학급 한국어강사 및 다문화언어강사 채용 공고",
@@ -4065,7 +4051,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "e333dc6a17e6": {
   "title": "2026학년도 인천봉화초등학교 협력강사 채용공고",
@@ -4079,21 +4065,21 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "0a76cd6b6d37": {
   "title": "2027학년도 돌봄교실 특기적성 프로그램(창의과학, 책놀이, 보드게임, 미술&공예) 강사 채용 공고",
   "org": "인천동수초등학교",
   "kind": "방과후강사",
   "status": "모집중",
-  "via": "인천광역시교육청 채용공고",
+  "via": "인천광역시교육청 채용공고, 인천교육청 늘봄지원센터 개인위탁공고(외부강사)",
   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3393016",
   "posted": "2026-12-18",
   "deadline": "2026-12-23",
   "category": "미술·공예",
   "mine": true,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "8f89d5e538e6": {
   "title": "2027학년도 인천봉화초등학교 두드림학교(배움튼튼교실) 강사 채용공고",
@@ -4107,7 +4093,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "ca0b94624b07": {
   "title": "2027학년도 인천영종초 초등돌봄교실 특기적성 강사 모집 재공고(호기심과학부)",
@@ -4121,7 +4107,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "7fa49c514a4d": {
   "title": "2027학년도 돌봄 및 학교방과후교육활동 강사 모집 공고",
@@ -4135,7 +4121,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "ee81a9e2b409": {
   "title": "2027학년도 인천마전초병설유치원 특성화 프로그램 외부강사 모집 공고",
@@ -4149,21 +4135,21 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "1fb948501bf7": {
   "title": "2027학년도 초등 방과후돌봄(오후돌봄교실) 특기적성프로그램(종합미술) 강사 모집 공고",
   "org": "인천약산초등학교",
   "kind": "방과후강사, 돌봄",
   "status": "모집중",
-  "via": "인천광역시교육청 채용공고",
+  "via": "인천광역시교육청 채용공고, 인천교육청 늘봄지원센터 개인위탁공고(외부강사)",
   "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392964",
   "posted": "2026-12-18",
   "deadline": "2026-12-24",
   "category": "미술·공예",
   "mine": true,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "796762210c1e": {
   "title": "2027.1.5자 인천당하중 과학과 시간강사 채용 공고",
@@ -4240,7 +4226,7 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "24f040c661d5": {
   "title": "연수구 전통음식문화체험관 12월 프로그램 운영 안내",
@@ -4253,7 +4239,7 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "792facd5eed5": {
   "title": "[영종노인복지관] 2027년 노년사회화교육 · 건강생활지원 프로그램 강사 모집 공고(끌어올림)",
@@ -4266,7 +4252,7 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "4df94144dcc6": {
   "title": "[접수마감 D-2/동인천역] 2027년 송현노인복지관 프로그램 강사 공개모집(합창·체조·댄스·서예 · 캘리 등)",
@@ -4279,7 +4265,7 @@
   "mine": true,
   "dl_checked": 3,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "aeb094af4753": {
   "title": "2026학년도 연수여자고등학교 2학기 디지털 튜터 단기 추가 채용 안내",
@@ -4293,7 +4279,7 @@
   "category": "학교·방과후",
   "mine": false,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "fc120e402fee": {
   "title": "2027년 하늘배움터 정규 프로그램 강사 모집 안내",
@@ -4306,7 +4292,7 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "95e4a5a09a05": {
   "title": "2027년 영종구 평생학습관 정규 프로그램 강사 공개 모집",
@@ -4319,6 +4305,180 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
+ },
+ "3d3d8771aa43": {
+  "title": "[교육부] 2026학년도 겨울방학 초등학교 방과후 프로그램 강사 연수 운영 안내",
+  "org": "인천광역시교육청 늘봄지원센터",
+  "via": "인천교육청 늘봄지원센터 공지사항",
+  "url": "https://www.ice.go.kr/afterschool/na/ntt/selectNttInfo.do?mi=10570&bbsId=1533&nttSn=3391066",
+  "posted": "2026-12-08",
+  "deadline": null,
+  "category": "학교·방과후",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ "d0627bcd585e": {
+  "title": "[중요] 방과후·돌봄 위탁업체 정량평가 확인서 발급 계획 알림",
+  "org": "인천광역시교육청 늘봄지원센터",
+  "via": "인천교육청 늘봄지원센터 공지사항",
+  "url": "https://www.ice.go.kr/afterschool/na/ntt/selectNttInfo.do?mi=10570&bbsId=1533&nttSn=3389643",
+  "posted": "2026-11-26",
+  "deadline": null,
+  "category": "학교·방과후",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ "5c3fa5e59411": {
+  "title": "2027학년도 강화초등학교 초등방과후 외부강사 모집 공고",
+  "org": "인천광역시교육청 늘봄지원센터",
+  "via": "인천교육청 늘봄지원센터 개인위탁공고(외부강사)",
+  "url": "https://www.ice.go.kr/afterschool/na/ntt/selectNttInfo.do?mi=10571&bbsId=1534&nttSn=3393036",
+  "posted": "2026-12-24",
+  "deadline": "2026-12-30",
+  "category": "학교·방과후",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ "67ac5ffa0763": {
+  "title": "2027학년도 돌봄교실 (우쿨렐레,레고)특기적성 강사 모집",
+  "org": "인천광역시교육청 늘봄지원센터",
+  "via": "인천교육청 늘봄지원센터 개인위탁공고(외부강사)",
+  "url": "https://www.ice.go.kr/afterschool/na/ntt/selectNttInfo.do?mi=10571&bbsId=1534&nttSn=3392911",
+  "posted": "2026-12-24",
+  "deadline": "2026-12-28",
+  "category": "학교·방과후",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ "510b413a93c8": {
+  "title": "2027학년도 초등 방과후 돌봄 개인 위탁 외부 강사 공고",
+  "org": "인천광역시교육청 늘봄지원센터",
+  "via": "인천교육청 늘봄지원센터 개인위탁공고(외부강사)",
+  "url": "https://www.ice.go.kr/afterschool/na/ntt/selectNttInfo.do?mi=10571&bbsId=1534&nttSn=3392776",
+  "posted": "2026-12-24",
+  "deadline": "2026-12-24",
+  "category": "학교·방과후",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ "aca4e9028e06": {
+  "title": "2027학년도 선원초등학교 초등 방과후 프로그램 강사 채용 모집 공고",
+  "org": "인천광역시교육청 늘봄지원센터",
+  "via": "인천교육청 늘봄지원센터 개인위탁공고(외부강사)",
+  "url": "https://www.ice.go.kr/afterschool/na/ntt/selectNttInfo.do?mi=10571&bbsId=1534&nttSn=3392729",
+  "posted": "2026-12-22",
+  "deadline": "2026-12-23",
+  "category": "학교·방과후",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ "21ac27452228": {
+  "title": "2027학년도 인천청선학교 중등방과후 프로그램 강사 채용 공고",
+  "org": "인천광역시교육청 늘봄지원센터",
+  "via": "인천교육청 늘봄지원센터 개인위탁공고(외부강사)",
+  "url": "https://www.ice.go.kr/afterschool/na/ntt/selectNttInfo.do?mi=10571&bbsId=1534&nttSn=3392678",
+  "posted": "2026-12-23",
+  "deadline": "2026-12-28",
+  "category": "학교·방과후",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ "b633ac1bb765": {
+  "title": "[경인교대 늘봄] 2027 1학기 초등 방과후 프로그램 공급 사업(소외지역 지원형) 주강사 모집",
+  "org": "경인교대 늘봄교육지원센터",
+  "kind": "늘봄 강사 요청",
+  "via": "경인교대 늘봄강사교육 (강사 모집·공지)",
+  "url": "https://www.afterschool.or.kr/academy/recruit",
+  "posted": null,
+  "deadline": "2026-12-20",
+  "category": "학교·방과후",
+  "mine": false,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ "2ee0f4c5d2ce": {
+  "title": "[경인교대 늘봄 공지] 2026 초등 방과후 프로그램 겨울학기 연수 계획_261216 수정",
+  "org": "경인교대 늘봄강사교육",
+  "kind": "늘봄 연수·공지",
+  "via": "경인교대 늘봄강사교육 (강사 모집·공지)",
+  "url": "https://www.afterschool.or.kr/academy/community/notice/32",
+  "posted": "2026-11-11",
+  "deadline": null,
+  "category": "학교·방과후",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ "7f5fa52aeb21": {
+  "title": "[경인교대 늘봄 공지] 2026 인천 앵커 늘봄학교 심화과정 4차 연수 신청자 대상 안내(12월 19~20일)",
+  "org": "경인교대 늘봄강사교육",
+  "kind": "늘봄 연수·공지",
+  "via": "경인교대 늘봄강사교육 (강사 모집·공지)",
+  "url": "https://www.afterschool.or.kr/academy/community/notice/36",
+  "posted": "2026-12-16",
+  "deadline": null,
+  "category": "학교·방과후",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ "3f5722596991": {
+  "title": "[경인교대 늘봄 공지] 초등 방과후 프로그램 강사 연수 가을학기 전문역량 과정 11차(인천캠) 신청자 대상 안내",
+  "org": "경인교대 늘봄강사교육",
+  "kind": "늘봄 연수·공지",
+  "via": "경인교대 늘봄강사교육 (강사 모집·공지)",
+  "url": "https://www.afterschool.or.kr/academy/community/notice/35",
+  "posted": "2026-12-10",
+  "deadline": null,
+  "category": "학교·방과후",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ "d86da2823eb6": {
+  "title": "[경인교대 늘봄 공지] 「2026 인천 앵커 늘봄 교육 페스티벌」 안내",
+  "org": "경인교대 늘봄강사교육",
+  "kind": "늘봄 연수·공지",
+  "via": "경인교대 늘봄강사교육 (강사 모집·공지)",
+  "url": "https://www.afterschool.or.kr/academy/community/notice/34",
+  "posted": "2026-11-23",
+  "deadline": null,
+  "category": "기타",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ "92e78bbd2138": {
+  "title": "[경인교대 늘봄 공지] 2026 인천 앵커 늘봄학교 심화과정 3차 연수 신청자 대상 안내(11월 21일 토요일)",
+  "org": "경인교대 늘봄강사교육",
+  "kind": "늘봄 연수·공지",
+  "via": "경인교대 늘봄강사교육 (강사 모집·공지)",
+  "url": "https://www.afterschool.or.kr/academy/community/notice/33",
+  "posted": "2026-11-17",
+  "deadline": null,
+  "category": "학교·방과후",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
  }
 }
