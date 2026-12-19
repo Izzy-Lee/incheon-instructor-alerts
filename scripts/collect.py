@@ -691,12 +691,15 @@ def parse_afterschool(src):
     js_notice = r"""() => [...document.querySelectorAll('main a[href*="/community/notice/"]')].map(a => ({href: a.getAttribute('href'), text: a.innerText}))"""
     with sync_playwright() as pw:
         b = pw.chromium.launch()
-        pg = b.new_page(user_agent=UA, locale="ko-KR")
+        pg = b.new_page(user_agent=UA, locale="ko-KR", timezone_id="Asia/Seoul", viewport={"width": 1400, "height": 1000})
         pg.goto(base + "/academy/recruit", timeout=40000)
         pg.wait_for_function(r"""() => { const t = (document.querySelector('main') || {}).innerText || '';
             const m = t.match(/총\s*(\d+)\s*건/); if (!m) return false;
             return m[1] === '0' || [...document.querySelectorAll('main p.font-bold')].some(p => /text-\[20px\]/.test(p.className)); }""", timeout=30000)
-        for r in pg.evaluate(js_recruit):
+        rec = pg.evaluate(js_recruit)
+        if not rec:
+            print("  경인교대 강사모집 화면:", clean(pg.inner_text("main"))[:300], flush=True)
+        for r in rec:
             dl = to_date(r["deadline"])
             out.append({
                 "title": "[경인교대 늘봄] " + clean(r["title"]),
