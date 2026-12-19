@@ -203,7 +203,10 @@ function pull() {
  *  tidyPreview : 폴더 목록·마감일·파일 수를 '_정리미리보기.json' 으로 저장 (아무것도 옮기지 않음)
  *  tidyApply   : 마감 지난 폴더 → '_마감' 폴더로 이동, TIDY_MERGE 의 중복 폴더 → 파일을 한쪽으로 모으고 빈 폴더는 휴지통
  */
-const TIDY_MERGE = []; // [[남길 폴더 id, 합칠 폴더 id], ...] — tidyPreview 결과를 보고 채움
+// [[남길 폴더 id, 합칠 폴더 id], ...] — tidyPreview 결과를 보고 채움 (2026-12-19: 관교·명현초·영선초·연수구립도서관)
+const TIDY_MERGE = [["1laBWJ9BgZVbUjJ7NfkQEnRV3ral-9t0f", "14a6WbiAQzxrlA2Md2T52pi1qgdsDxpkb"], ["1reVkNH91D1z_MJVtjTYAYzwmRdCZ9i1q", "1JMlLb3R5pZcz2DUwUTkeWn__oawdQ0OJ"], ["1T06YSSyLC1pb0H_gOB5BsITYJ_XT4OrW", "11MmrOI1LKb-C1N3V8CPyrRAW4GhBqgdI"], ["1sdvafp2TkNBQQP4nvjgGoMmcihqp6tt-", "1KdWkaggAd3eZUfwNReEfe5No5dQ8pPKT"]];
+// 폴더 이름·시트에 마감일이 없지만 이미 끝난 공고 (유아 매개자 연수, 관광기업지원센터 입주)
+const TIDY_EXPIRED = ["1jTekoIsMxY-hH0OzeSlreZEisU4wugTS", "1pjRWkzX1ZPv7mnjyKzR0mCZorZRb_ads"];
 
 function tidyList_() {
   const root = DriveApp.getFolderById(P.getProperty('FOLDER_ID'));
@@ -251,7 +254,7 @@ function tidyApply() {
     log.push('합침: ' + dup.getName() + ' → ' + keep.getName());
   });
   const merged = TIDY_MERGE.map(x => x[1]);
-  out.filter(x => x.expired && merged.indexOf(x.id) < 0).forEach(x => {
+  out.filter(x => (x.expired || TIDY_EXPIRED.indexOf(x.id) >= 0) && merged.indexOf(x.id) < 0).forEach(x => {
     DriveApp.getFolderById(x.id).moveTo(arch);
     log.push('마감: ' + x.name);
   });
