@@ -693,7 +693,9 @@ def parse_afterschool(src):
         b = pw.chromium.launch()
         pg = b.new_page(user_agent=UA, locale="ko-KR")
         pg.goto(base + "/academy/recruit", timeout=40000)
-        pg.wait_for_selector("main p.font-bold, main :text('총 0건')", timeout=20000)
+        pg.wait_for_function(r"""() => { const t = (document.querySelector('main') || {}).innerText || '';
+            const m = t.match(/총\s*(\d+)\s*건/); if (!m) return false;
+            return m[1] === '0' || [...document.querySelectorAll('main p.font-bold')].some(p => /text-\[20px\]/.test(p.className)); }""", timeout=30000)
         for r in pg.evaluate(js_recruit):
             dl = to_date(r["deadline"])
             out.append({
