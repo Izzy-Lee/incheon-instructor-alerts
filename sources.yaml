@@ -84,6 +84,20 @@
 
 # ---- 복지관·여성회관 (구글시트 '강사공고 URL' 목록에서 추가) ----
 # ---- 구·군청 공지사항(새소식) — 평생학습관·주민센터 강사 모집이 채용게시판 대신 여기 올라오는 경우가 있음 ----
+- id: ice-neulbom-notice
+  name: 인천교육청 늘봄지원센터 공지사항
+  org: 인천광역시교육청 늘봄지원센터
+  type: links
+  url: https://www.ice.go.kr/afterschool/na/ntt/selectNttList.do?mi=10570&bbsId=1533
+  detail: https://www.ice.go.kr/afterschool/na/ntt/selectNttInfo.do?mi=10570&bbsId=1533&nttSn={id}
+
+- id: ice-neulbom-instructor
+  name: 인천교육청 늘봄지원센터 개인위탁공고(외부강사)
+  org: 인천광역시교육청 늘봄지원센터
+  type: links
+  url: https://www.ice.go.kr/afterschool/na/ntt/selectNttList.do?mi=10571&bbsId=1534
+  detail: https://www.ice.go.kr/afterschool/na/ntt/selectNttInfo.do?mi=10571&bbsId=1534&nttSn={id}
+
 - id: imfm-hire
   name: 미추홀구시설관리공단 채용공고
   org: 미추홀구시설관리공단

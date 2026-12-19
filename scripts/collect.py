@@ -217,7 +217,7 @@ def _parse_links_page(src, seen):
         href = a.get("href", "") or ""
         link = src["url"] if (not href or href.startswith(("javascript", "#"))) else urljoin(src["url"], href)
         if src.get("detail") and link == src["url"]:
-            mm = re.search(r"(\d{3,})", href + " " + (a.get("onclick") or ""))
+            mm = re.search(r"(\d{3,})", href + " " + (a.get("onclick") or "") + " " + (a.get("data-id") or ""))
             if mm:
                 link = src["detail"].format(id=mm[1])
         key = norm_title(text)
