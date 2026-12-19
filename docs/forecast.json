@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-19 10:07",
+ "updated": "2026-12-19 18:17",
  "watch": [
-  "ifac-notice",
-  "ito"
+  "ifac-notice"
  ],
  "events": [
   {
@@ -93,7 +92,13 @@
      "source_id": "ito"
     }
    ],
-   "status": "예고"
+   "status": "공고 떴음",
+   "actual": {
+    "title": "2027년 송도컨벤시아 전시회 개최지원사업 공고",
+    "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1159&bcd=notice",
+    "deadline": null,
+    "found": "2026-12-19"
+   }
   },
   {
    "key": "콘텐츠투자연계창업도약",

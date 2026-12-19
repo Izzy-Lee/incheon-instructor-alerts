@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19 10:03",
+ "updated": "2026-12-19 18:14",
  "status": [
   {
    "name": "인천관광공사 공지사항",
    "ok": true,
-   "total": 9,
-   "hits": 0
+   "total": 10,
+   "hits": 1
   },
   {
    "name": "인천콘텐츠코리아랩 공지",
@@ -57,15 +57,13 @@
   },
   {
    "name": "미추홀구립도서관 공지",
-   "ok": true,
-   "total": 10,
-   "hits": 1
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='hnrl.michu.incheon.kr', port=443): Max retries exceeded with url: /mchglib/hp/open/notice/noti"
   },
   {
    "name": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
-   "ok": true,
-   "total": 11,
-   "hits": 1
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.bojo.go.kr', port=443): Max retries exceeded with url: /da/retrieveTaskReqstList.do (Cause"
   },
   {
    "name": "인천시설공단 새소식",
@@ -81,9 +79,8 @@
   },
   {
    "name": "기업마당 지원사업 (인천)",
-   "ok": true,
-   "total": 49,
-   "hits": 10
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /sii/siia/selectSIIA200View.do?s"
   },
   {
    "name": "인천디자인지원센터 사업공고",
@@ -1127,6 +1124,18 @@
    "last_seen": "2026-12-19"
   },
   {
+   "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 11,663",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
+   "posted": "2026-12-29",
+   "deadline": "2026-12-29",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
    "title": "2026년 인천상회 상생 파트너스 모집(2.23.~ 상시모집)",
    "org": "인천관광기업지원센터",
    "via": "인천관광기업지원센터 공지",
@@ -1332,6 +1341,18 @@
    "last_seen": "2026-12-19"
   },
   {
+   "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고 모두의 창업 프로젝트 창업진흥원 조회 11,186",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180006",
+   "posted": "2027-01-14",
+   "deadline": "2027-01-14",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  {
    "title": "1447 공지사항 개인정보의 목적 외 이용 또는 제3자 제공 공고",
    "org": "국립박물관문화재단",
    "via": "국립박물관문화재단 공지 (뮷즈 공모)",
@@ -1355,6 +1376,19 @@
    "mine": true,
    "dl_checked": 3,
    "first_seen": "2026-12-18",
+   "last_seen": "2026-12-19"
+  },
+  {
+   "title": "2027년 송도컨벤시아 전시회 개최지원사업 공고",
+   "org": "인천관광공사",
+   "via": "인천관광공사 공지사항",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1159&bcd=notice",
+   "posted": "2026-12-18",
+   "deadline": null,
+   "category": "예술·창작·교육",
+   "mine": true,
+   "dl_checked": 3,
+   "first_seen": "2026-12-19",
    "last_seen": "2026-12-19"
   }
  ]
