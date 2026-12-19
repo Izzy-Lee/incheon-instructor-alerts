@@ -197,3 +197,66 @@ function pull() {
     lock.releaseLock();
   }
 }
+
+/**
+ * 공고첨부 폴더 정리 (편집기에서 직접 실행)
+ *  tidyPreview : 폴더 목록·마감일·파일 수를 '_정리미리보기.json' 으로 저장 (아무것도 옮기지 않음)
+ *  tidyApply   : 마감 지난 폴더 → '_마감' 폴더로 이동, TIDY_MERGE 의 중복 폴더 → 파일을 한쪽으로 모으고 빈 폴더는 휴지통
+ */
+const TIDY_MERGE = []; // [[남길 폴더 id, 합칠 폴더 id], ...] — tidyPreview 결과를 보고 채움
+
+function tidyList_() {
+  const root = DriveApp.getFolderById(P.getProperty('FOLDER_ID'));
+  const rows = rows_();
+  const today = Utilities.formatDate(new Date(), 'Asia/Seoul', 'yyyy-MM-dd');
+  const out = [];
+  const it = root.getFolders();
+  while (it.hasNext()) {
+    const f = it.next();
+    const name = f.getName();
+    if (name.charAt(0) === '_') continue;
+    let dl = (name.match(/^(\d{4}-\d{2}-\d{2})/) || [])[1] || '';
+    const r = rows.find(x => String(x.folder || '').indexOf(f.getId()) >= 0);
+    if (!dl && r) dl = String(r.deadline || '').slice(0, 10);
+    const files = [];
+    const fi = f.getFiles();
+    while (fi.hasNext()) files.push(fi.next().getName());
+    out.push({ id: f.getId(), name, deadline: dl, state: r ? r.state : '', key: r ? r.key : '', files, expired: !!dl && dl < today });
+  }
+  out.sort((a, b) => a.name < b.name ? -1 : 1);
+  return { root, out, today };
+}
+
+function tidyPreview() {
+  const { root, out, today } = tidyList_();
+  const old = root.getFilesByName('_정리미리보기.json');
+  while (old.hasNext()) old.next().setTrashed(true);
+  root.createFile('_정리미리보기.json', JSON.stringify({ today, folders: out }, null, 1), 'application/json');
+  Logger.log(out.length + '개 폴더');
+}
+
+function tidyApply() {
+  const { root, out } = tidyList_();
+  const arch = findOrCreate_(root, '_마감');
+  const log = [];
+  TIDY_MERGE.forEach(([keepId, dupId]) => {
+    const keep = DriveApp.getFolderById(keepId), dup = DriveApp.getFolderById(dupId);
+    const have = {};
+    const ki = keep.getFiles(); while (ki.hasNext()) have[ki.next().getName()] = 1;
+    const di = dup.getFiles();
+    while (di.hasNext()) { const f = di.next(); if (have[f.getName()]) f.setTrashed(true); else f.moveTo(keep); }
+    const desc = [keep.getDescription(), dup.getDescription()].filter(String).join('\n');
+    keep.setDescription(desc);
+    dup.setTrashed(true);
+    log.push('합침: ' + dup.getName() + ' → ' + keep.getName());
+  });
+  const merged = TIDY_MERGE.map(x => x[1]);
+  out.filter(x => x.expired && merged.indexOf(x.id) < 0).forEach(x => {
+    DriveApp.getFolderById(x.id).moveTo(arch);
+    log.push('마감: ' + x.name);
+  });
+  const old = root.getFilesByName('_정리결과.txt');
+  while (old.hasNext()) old.next().setTrashed(true);
+  root.createFile('_정리결과.txt', log.join('\n'));
+  Logger.log(log.join('\n'));
+}
