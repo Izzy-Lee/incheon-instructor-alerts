@@ -18,6 +18,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+        continue-on-error: true
       - name: 수집 시험
         env:
           ONLY_SOURCES: ${{ inputs.ids }}

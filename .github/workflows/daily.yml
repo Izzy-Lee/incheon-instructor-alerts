@@ -28,6 +28,10 @@ jobs:
       - name: 라이브러리 설치
         run: pip install -r requirements.txt
 
+      - name: 브라우저 설치 (화면에서 목록을 그리는 사이트용)
+        continue-on-error: true
+        run: python -m playwright install --with-deps chromium
+
       - name: 공고 수집
         run: python scripts/collect.py
 

@@ -98,6 +98,11 @@
   url: https://www.ice.go.kr/afterschool/na/ntt/selectNttList.do?mi=10571&bbsId=1534
   detail: https://www.ice.go.kr/afterschool/na/ntt/selectNttInfo.do?mi=10571&bbsId=1534&nttSn={id}
 
+- id: ginue-afterschool
+  name: 경인교대 늘봄강사교육 (강사 모집·공지)
+  type: afterschool
+  url: https://www.afterschool.or.kr/academy/recruit
+
 - id: imfm-hire
   name: 미추홀구시설관리공단 채용공고
   org: 미추홀구시설관리공단

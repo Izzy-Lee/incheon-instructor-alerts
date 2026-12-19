@@ -677,7 +677,59 @@ def parse_bebee(src):
     return out
 
 
-PARSERS = {"bebee": parse_bebee, "stibee": parse_stibee, "losims": parse_losims, "bojo": parse_bojo, "g2b": parse_g2b, "neulbom": parse_neulbom, "zighang": parse_zighang, "eminwon": parse_eminwon, "platform": parse_platform, "links": parse_links, "gojobs": parse_gojobs, "ice": parse_ice, "rss": parse_rss}
+def parse_afterschool(src):
+    """경인교대 늘봄강사교육(afterschool.or.kr): 목록을 브라우저 화면에서 그리는 사이트라,
+    헤드리스 브라우저로 공개 페이지를 일반 방문처럼 열어 화면에 보이는 글만 읽는다."""
+    from playwright.sync_api import sync_playwright
+    base = "https://www.afterschool.or.kr"
+    out = []
+    js_recruit = r"""() => [...document.querySelectorAll('main p.font-bold')].filter(p => /text-\[20px\]/.test(p.className)).map(p => {
+        let c = p; for (let i = 0; i < 3 && c.parentElement; i++) c = c.parentElement;
+        const d = c.innerText.match(/20\d\d\.\d\d\.\d\d/g) || [];
+        return {title: p.textContent.trim(), deadline: d.length ? d[d.length - 1] : null, text: c.innerText.slice(0, 300)};
+    })"""
+    js_notice = r"""() => [...document.querySelectorAll('main a[href*="/community/notice/"]')].map(a => ({href: a.getAttribute('href'), text: a.innerText}))"""
+    with sync_playwright() as pw:
+        b = pw.chromium.launch()
+        pg = b.new_page(user_agent=UA, locale="ko-KR")
+        pg.goto(base + "/academy/recruit", timeout=40000)
+        pg.wait_for_selector("main p.font-bold, main :text('총 0건')", timeout=20000)
+        for r in pg.evaluate(js_recruit):
+            dl = to_date(r["deadline"])
+            out.append({
+                "title": "[경인교대 늘봄] " + clean(r["title"]),
+                "org": "경인교대 늘봄교육지원센터",
+                "kind": "늘봄 강사 요청",
+                "via": src["name"],
+                "url": base + "/academy/recruit",
+                "posted": None,
+                "deadline": dl.isoformat() if dl else None,
+                "extra": clean(r["text"]),
+            })
+        pg.goto(base + "/academy/community/notice", timeout=40000)
+        pg.wait_for_selector('main a[href*="/community/notice/"]', timeout=20000)
+        seen = set()
+        for r in pg.evaluate(js_notice):
+            if r["href"] in seen:
+                continue
+            seen.add(r["href"])
+            t = clean(r["text"])
+            dm = re.search(r"(20\d\d)\.\s*(\d{1,2})\.\s*(\d{1,2})\.", t)
+            title = re.sub(r"^(\d+\s+)?(일반|중요)\s+", "", t)
+            title = re.sub(r"\s*관리자\s+20\d\d\..*$", "", title)
+            out.append({
+                "title": "[경인교대 늘봄 공지] " + title,
+                "org": "경인교대 늘봄강사교육",
+                "via": src["name"],
+                "url": base + r["href"],
+                "posted": f"{dm[1]}-{int(dm[2]):02d}-{int(dm[3]):02d}" if dm else None,
+                "deadline": None,
+            })
+        b.close()
+    return out
+
+
+PARSERS = {"afterschool": parse_afterschool, "bebee": parse_bebee, "stibee": parse_stibee, "losims": parse_losims, "bojo": parse_bojo, "g2b": parse_g2b, "neulbom": parse_neulbom, "zighang": parse_zighang, "eminwon": parse_eminwon, "platform": parse_platform, "links": parse_links, "gojobs": parse_gojobs, "ice": parse_ice, "rss": parse_rss}
 
 
 # ---------- 분류 ----------
