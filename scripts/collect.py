@@ -722,9 +722,12 @@ def parse_afterschool(src):
             dm = re.search(r"(20\d\d)\.\s*(\d{1,2})\.\s*(\d{1,2})\.", t)
             title = re.sub(r"^(\d+\s+)?(일반|중요)\s+", "", t)
             title = re.sub(r"\s*관리자\s+20\d\d\..*$", "", title)
+            if "분실물" in title:
+                continue
             out.append({
                 "title": "[경인교대 늘봄 공지] " + title,
                 "org": "경인교대 늘봄강사교육",
+                "kind": "늘봄 연수·공지",
                 "via": src["name"],
                 "url": base + r["href"],
                 "posted": f"{dm[1]}-{int(dm[2]):02d}-{int(dm[3]):02d}" if dm else None,
