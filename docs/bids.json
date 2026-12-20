@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20 09:12",
+ "updated": "2026-12-21 00:17",
  "status": [
   {
    "name": "나라장터 입찰공고",
    "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.g2b.go.kr', port=443): Read timed out."
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.g2b.go.kr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HT"
   }
  ],
  "postings": [
