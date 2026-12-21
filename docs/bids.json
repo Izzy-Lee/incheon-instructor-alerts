@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:55",
+ "updated": "2026-12-22 03:23",
  "status": [
   {
    "name": "나라장터 입찰공고",
@@ -8,71 +8,6 @@
   }
  ],
  "postings": [
-  {
-   "title": "2027학년도 가현초 방과후 프로그램 운영 용역",
-   "org": "경기도교육청 경기도김포교육지원청 가현초등학교",
-   "kind": "일반용역 · 27,070만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831641&bidPbancOrd=000",
-   "posted": "2026-11-16",
-   "deadline": "2026-12-07",
-   "category": "방과후·늘봄 위탁운영",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "2027학년도 인천고잔초등학교 방과후 프로그램 운영 용역 2단계(규격·가격 동시) 입찰 공고",
-   "org": "인천광역시교육청 인천광역시동부교육청 인천고잔초등학교",
-   "kind": "일반용역 · 26,838만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829903&bidPbancOrd=000",
-   "posted": "2026-11-13",
-   "deadline": "2026-12-07",
-   "category": "방과후·늘봄 위탁운영",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01"
-  },
-  {
-   "title": "서울시립 미술아카이브 전시실 항온항습기 구매설치",
-   "org": "서울특별시 시립미술관",
-   "kind": "물품 · 5,264만원 · 전국",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863795&bidPbancOrd=000",
-   "posted": "2026-11-29",
-   "deadline": "2026-12-07",
-   "category": "전국 (지역제한 확인)",
-   "mine": false,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07"
-  },
-  {
-   "title": "2027~2028년도 인천국민안전체험관 시설관리 및 기타용역(긴급)",
-   "org": "인천광역시 소방본부",
-   "kind": "일반용역 · 171,827만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869025&bidPbancOrd=000",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "category": "교육·체험·문화예술",
-   "mine": true,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07"
-  },
-  {
-   "title": "2026년도 인천광역시의회 의정아카데미 우수소감문 책자 제작",
-   "org": "인천광역시 의회사무처",
-   "kind": "물품 · 345만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879560&bidPbancOrd=000",
-   "posted": "2026-12-04",
-   "deadline": "2026-12-07",
-   "category": "디자인·브랜드·홍보물",
-   "mine": true,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07"
-  },
   {
    "title": "2027년 국립현대미술관 국문뉴스레터 《뮤클리》제작(재공고)",
    "org": "문화체육관광부 국립현대미술관",
