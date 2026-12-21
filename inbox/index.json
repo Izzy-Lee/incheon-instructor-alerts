@@ -84,9 +84,15 @@
   "title": "2027학년도 선원초등학교 초등 방과후 프로그램 강사 채용 모집 공고",
   "url": "https://www.ice.go.kr/afterschool/na/ntt/selectNttInfo.do?mi=10571&bbsId=1534&nttSn=3392729",
   "folderName": "2026-12-23 인천광역시교육청 늘봄지원센터 - 2027학년도 선원초등학교 초등 방과후 프로그램 강사 채용 모집 공고",
-  "tries": 1,
-  "at": "2026-12-21 16:50",
-  "status": "failed",
-  "note": "첨부파일을 못 찾음 (페이지 77자, 제목 '-')"
+  "tries": 2,
+  "at": "2026-12-22 02:51",
+  "files": [
+   {
+    "stored": "1.hwp",
+    "name": "2027학년도 초등 방과후.맞춤형 프로그램 외부강사 모집 공고문.hwp"
+   }
+  ],
+  "status": "ready",
+  "note": ""
  }
 }
