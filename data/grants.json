@@ -695,7 +695,7 @@
  "c6601b64ba1b": {
   "title": "2027 인천문화재단 문화예술교육 지원사업 공모 일정 및 주요 변경사항 안내",
   "org": "인천문화재단",
-  "via": "인천문화재단 재단소식",
+  "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
   "posted": "2026-12-18",
   "deadline": null,
@@ -1097,6 +1097,43 @@
  },
  "3ee83975f165": {
   "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 19,048",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
+  "posted": "2026-12-29",
+  "deadline": "2026-12-29",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ "3e3865fb6fa7": {
+  "title": "2027 글로벌 콘텐츠실증 신규 협력파트너 모집 공고 및 신규 실증과제 접수",
+  "org": "인천테크노파크",
+  "via": "인천테크노파크 지원사업",
+  "url": "https://www.itp.or.kr/intro.asp?tmid=13",
+  "posted": "2026-12-18",
+  "deadline": "2026-12-22",
+  "category": "디자인·상품·콘텐츠",
+  "mine": true,
+  "dl_checked": 3,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ "27e2e201110c": {
+  "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고 모두의 창업 프로젝트 창업진흥원 조회 20,752",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180006",
+  "posted": "2027-01-14",
+  "deadline": "2027-01-14",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ "a8771c425ce8": {
+  "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 19,127",
   "org": "K-Startup",
   "via": "K-Startup 모집중 공고",
   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
