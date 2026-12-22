@@ -683,7 +683,7 @@
  "c6601b64ba1b": {
   "title": "2027 인천문화재단 문화예술교육 지원사업 공모 일정 및 주요 변경사항 안내",
   "org": "인천문화재단",
-  "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
+  "via": "인천문화재단 재단소식",
   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
   "posted": "2026-12-18",
   "deadline": null,
@@ -1190,6 +1190,30 @@
   "deadline": "2027-01-21",
   "category": "예술·창작·교육",
   "mine": true,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ "819195cc317e": {
+  "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고 모두의 창업 프로젝트 창업진흥원 조회 22,651",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180006",
+  "posted": "2027-01-14",
+  "deadline": "2027-01-14",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ "83f7ce054331": {
+  "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 20,940",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
+  "posted": "2026-12-29",
+  "deadline": "2026-12-29",
+  "category": "여성·소상공인·기업",
+  "mine": false,
   "first_seen": "2026-12-23",
   "last_seen": "2026-12-23"
  }
