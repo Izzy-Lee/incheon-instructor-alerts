@@ -1,130 +1,13 @@
 {
- "updated": "2026-12-22 12:04",
+ "updated": "2026-12-23 01:20",
  "status": [
   {
    "name": "나라장터 입찰공고",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.g2b.go.kr', port=443): Read timed out. (read timeout=40)"
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.g2b.go.kr', port=443): Read timed out."
   }
  ],
  "postings": [
-  {
-   "title": "2027년 국립현대미술관 국문뉴스레터 《뮤클리》제작(재공고)",
-   "org": "문화체육관광부 국립현대미술관",
-   "kind": "일반용역 · 6,818만원 · 전국 · 재공고",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853523&bidPbancOrd=000",
-   "posted": "2026-11-24",
-   "deadline": "2026-12-08",
-   "category": "전국 (지역제한 확인)",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "title": "2027학년도 인천공항초등학교 방과후·돌봄(늘봄학교) 프로그램 운영 용역 2단계[규격·가격동시] 입찰 공고",
-   "org": "인천광역시남부교육청 인천공항초등학교",
-   "kind": "일반용역 · 14,695만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01828209&bidPbancOrd=000",
-   "posted": "2026-11-17",
-   "deadline": "2026-12-08",
-   "category": "방과후·늘봄 위탁운영",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04"
-  },
-  {
-   "title": "2027학년도 운유초등학교 방과후학교 프로그램 운영 용역 2단계(규격,가격 분리 동시) 입찰 공고",
-   "org": "경기도교육청 경기도김포교육지원청 운유초등학교",
-   "kind": "일반용역 · 47,788만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829565&bidPbancOrd=000",
-   "posted": "2026-11-17",
-   "deadline": "2026-12-08",
-   "category": "방과후·늘봄 위탁운영",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03"
-  },
-  {
-   "title": "2027년 양천구 미래교육센터 프로그램 운영 용역",
-   "org": "서울특별시 양천구",
-   "kind": "일반용역 · 82,454만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01816249&bidPbancOrd=000",
-   "posted": "2026-11-16",
-   "deadline": "2026-12-08",
-   "category": "교육·체험·문화예술",
-   "mine": true,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02"
-  },
-  {
-   "title": "2027~2028년도 대구문화예술회관 미술관 전시 안내원 용역",
-   "org": "재단법인대구문화예술진흥원",
-   "kind": "일반용역 · 29,872만원 · 전국",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867213&bidPbancOrd=000",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-08",
-   "category": "전국 (지역제한 확인)",
-   "mine": false,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "title": "2027년도 상·하수도요금 고지서 인쇄 및 위탁출력 단가계약",
-   "org": "경기도 부천시",
-   "kind": "일반용역 · 7,181만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869072&bidPbancOrd=000",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-08",
-   "category": "인쇄·출판",
-   "mine": true,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "title": "2027~2028년 서울시립 사진미술관 시설관리 용역 (장기계속)",
-   "org": "서울특별시",
-   "kind": "일반용역 · 157,395만원 · 전국",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871860&bidPbancOrd=000",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-08",
-   "category": "전국 (지역제한 확인)",
-   "mine": false,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "title": "2027년~2028년 서울시립 미술아카이브 시설관리용역(장기계속)",
-   "org": "서울특별시 시립미술관",
-   "kind": "일반용역 · 158,250만원 · 전국",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874607&bidPbancOrd=000",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-08",
-   "category": "전국 (지역제한 확인)",
-   "mine": false,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "title": "2027년 서울공예박물관 청사방역 용역",
-   "org": "서울특별시 서울공예박물관",
-   "kind": "일반용역 · 1,467만원 · 전국",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01884163&bidPbancOrd=000",
-   "posted": "2026-12-07",
-   "deadline": "2026-12-08",
-   "category": "전국 (지역제한 확인)",
-   "mine": false,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
   {
    "title": "2027학년도 유현초 수익자 방과후프로그램 운영용역 2단계(규격,가격분리동시)입찰공고",
    "org": "경기도김포교육청 유현초등학교",

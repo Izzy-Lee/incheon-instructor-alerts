@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-22 19:14",
+ "updated": "2026-12-23 01:19",
  "status": [
+  {
+   "name": "인천관광공사 공지사항",
+   "ok": true,
+   "total": 9,
+   "hits": 1
+  },
+  {
+   "name": "인천콘텐츠코리아랩 공지",
+   "ok": true,
+   "total": 12,
+   "hits": 0
+  },
+  {
+   "name": "인천테크노파크 지원사업",
+   "ok": false,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+   "name": "드림파크문화재단 알림마당",
+   "ok": true,
+   "total": 14,
+   "hits": 0
+  },
+  {
+   "name": "인천관광기업지원센터 공지",
+   "ok": true,
+   "total": 14,
+   "hits": 1
+  },
   {
    "name": "K-Startup 모집중 공고",
    "ok": true,
@@ -12,21 +41,87 @@
    "ok": true,
    "total": 18,
    "hits": 5
+  },
+  {
+   "name": "인천문화재단 지원사업 공고",
+   "ok": true,
+   "total": 13,
+   "hits": 6
+  },
+  {
+   "name": "인천문화재단 타 기관 지원사업",
+   "ok": true,
+   "total": 10,
+   "hits": 2
+  },
+  {
+   "name": "미추홀구립도서관 공지",
+   "ok": true,
+   "total": 9,
+   "hits": 1
+  },
+  {
+   "name": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
+   "ok": true,
+   "total": 12,
+   "hits": 2
+  },
+  {
+   "name": "인천시설공단 새소식",
+   "ok": true,
+   "total": 55,
+   "hits": 1
+  },
+  {
+   "name": "인천 비즈오케이 기업지원사업",
+   "ok": true,
+   "total": 36,
+   "hits": 0
+  },
+  {
+   "name": "기업마당 지원사업 (인천)",
+   "ok": true,
+   "total": 43,
+   "hits": 9
+  },
+  {
+   "name": "인천디자인지원센터 사업공고",
+   "ok": true,
+   "total": 22,
+   "hits": 1
+  },
+  {
+   "name": "한국공예디자인문화진흥원 사업공모",
+   "ok": true,
+   "total": 10,
+   "hits": 0
+  },
+  {
+   "name": "인천소상공인종합지원센터 공지",
+   "ok": true,
+   "total": 23,
+   "hits": 1
+  },
+  {
+   "name": "국립박물관문화재단 공지 (뮷즈 공모)",
+   "ok": true,
+   "total": 14,
+   "hits": 4
+  },
+  {
+   "name": "국가유산진흥원 공지 (K-Heritage 상품공모)",
+   "ok": true,
+   "total": 10,
+   "hits": 0
+  },
+  {
+   "name": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "ok": true,
+   "total": 58,
+   "hits": 7
   }
  ],
  "postings": [
-  {
-   "title": "2026년 하반기 양주시 스타트업 성장 지원센터 입주기업 모집",
-   "org": "K-Startup",
-   "via": "K-Startup 모집중 공고",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179906",
-   "posted": "2026-11-27",
-   "deadline": "2026-12-08",
-   "category": "여성·소상공인·기업",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03"
-  },
   {
    "title": "2027 예술창작지원사업 공모 공고 (설명회 11.27. / 접수 12.1.~23.)",
    "org": "인천문화재단",
@@ -464,7 +559,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "[인천] 2027년 마을기업 모집 공고",
@@ -476,7 +571,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2026 실험실 창업기업 투자유치 역량 고도화 데모데이 투자자 모집",
@@ -488,7 +583,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2027년 바르셀로나 MWC - 글로벌 액셀러레이팅",
@@ -501,7 +596,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "글로벌 액셀러레이팅(GMEP)- 운영비 지원",
@@ -514,7 +609,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "중앙대학교 지역연계 창업역량 강화 프로그램 참가팀 모집",
@@ -526,7 +621,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2027년 WHX Dubai - 부스참여 모집",
@@ -539,7 +634,7 @@
    "category": "기타",
    "mine": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 670",
@@ -708,7 +803,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 17,957",
@@ -771,6 +866,18 @@
    "last_seen": "2026-12-22"
   },
   {
+   "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 20,735",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
+   "posted": "2026-12-29",
+   "deadline": "2026-12-29",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
    "title": "2026년 인천상회 상생 파트너스 모집(2.23.~ 상시모집)",
    "org": "인천관광기업지원센터",
    "via": "인천관광기업지원센터 공지",
@@ -780,7 +887,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2026년 중앙부처 및 지자체 창업지원사업 통합공고",
@@ -792,7 +899,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2026년 한라대학교 창업보육센터 12월 신규입주기업 모집 공고",
@@ -804,7 +911,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2026년 하반기 인천 단체관광객 유치 인센티브제 운영 공고",
@@ -816,7 +923,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "[인천] 2026년 시제품제작 장비 (3D 프린팅) 공동활용 지원 공고",
@@ -828,7 +935,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2026년 유니버설디자인리빙랩 제품 사용성조사 장비 공동활용 지원안내 공고",
@@ -840,7 +947,7 @@
    "category": "디자인·상품·콘텐츠",
    "mine": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "[인천] 2026년 가상융합산업 콘텐츠 제작 장비 임차지원 공고(인천 가상융합산업 혁신센터)",
@@ -852,7 +959,7 @@
    "category": "디자인·상품·콘텐츠",
    "mine": true,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "[인천] 중국 선양시 온ㆍ오프라인 입점 지원사업 연계 지원 참가업체 모집 공고",
@@ -864,7 +971,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "[인천] 2026년 피지컬 AI 모사ㆍ가상환경 실증 지원사업 참여기업 모집 공고",
@@ -876,7 +983,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2027년 도쿄 반려동물용품 전시회 - 한국관 참가",
@@ -889,7 +996,7 @@
    "category": "예술·창작·교육",
    "mine": true,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2027년 서귀포시 스타트업타운(STARTUPTOWN) 입주기업 3기 모집 ( ~ 01/03 까지)",
@@ -901,7 +1008,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
@@ -913,7 +1020,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2027년 ICT 학점연계 프로젝트 인턴십 참여 기업 모집",
@@ -925,7 +1032,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2027년 문예회관 특성화 지원 사업",
@@ -938,7 +1045,7 @@
    "category": "예술·창작·교육",
    "mine": true,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고 모두의 창업 프로젝트 창업진흥원 조회 2,744",
@@ -1071,7 +1178,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고 모두의 창업 프로젝트 창업진흥원 조회 19,362",
@@ -1134,6 +1241,18 @@
    "last_seen": "2026-12-22"
   },
   {
+   "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고 모두의 창업 프로젝트 창업진흥원 조회 22,432",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180006",
+   "posted": "2027-01-14",
+   "deadline": "2027-01-14",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
    "title": "2027년 상반기 광진경제허브센터 신규 입주기업 모집 공고",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -1143,7 +1262,20 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
+  },
+  {
+   "title": "2027 꿈의 전통예술단 예비거점기관 공모",
+   "org": "한국문화예술교육진흥원",
+   "kind": "공공기관 및 단체 · 30,000만원",
+   "via": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
+   "url": "https://www.bojo.go.kr/bojo.do#pssrp=202633000000012000018A",
+   "posted": "2026-12-22",
+   "deadline": "2027-01-21",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   },
   {
    "title": "1447 공지사항 개인정보의 목적 외 이용 또는 제3자 제공 공고",
@@ -1156,12 +1288,12 @@
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2027 인천문화재단 문화예술교육 지원사업 공모 일정 및 주요 변경사항 안내",
    "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
+   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
    "posted": "2026-12-18",
    "deadline": null,
@@ -1169,7 +1301,7 @@
    "mine": true,
    "dl_checked": 3,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "title": "2027년 송도컨벤시아 전시회 개최지원사업 공고",
@@ -1182,7 +1314,7 @@
    "mine": true,
    "dl_checked": 3,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   }
  ]
 }
