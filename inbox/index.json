@@ -78,5 +78,21 @@
   "at": "2026-12-19 13:58",
   "status": "failed",
   "note": "403 Client Error: Forbidden for url: https://zighang.com/recruitment/f5eb335d-fcb4-4487-8d19-274e2a489178"
+ },
+ "264eedf0b7ff": {
+  "key": "2027학년도초12학년맞춤형프로그램개인위탁강사채용공고",
+  "title": "2027학년도 초1~2학년 맞춤형프로그램 개인위탁강사 채용공고",
+  "url": "https://www.ice.go.kr/afterschool/na/ntt/selectNttInfo.do?mi=10571&bbsId=1534&nttSn=3393217",
+  "folderName": "2026-12-29 인천광역시교육청 늘봄지원센터 - 2027학년도 초1~2학년 맞춤형프로그램 개인위탁강사 채용공고",
+  "tries": 1,
+  "at": "2026-12-23 16:48",
+  "files": [
+   {
+    "stored": "1.hwpx",
+    "name": "2027학년도 초1~2학년 맞춤형 프로그램 개인위탁강사 채용 공고.hwpx"
+   }
+  ],
+  "status": "ready",
+  "note": ""
  }
 }
