@@ -1,39 +1,13 @@
 {
- "updated": "2026-12-23 11:13",
+ "updated": "2026-12-24 01:09",
  "status": [
   {
    "name": "나라장터 입찰공고",
    "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.g2b.go.kr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HT"
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.g2b.go.kr', port=443): Read timed out. (read timeout=40)"
   }
  ],
  "postings": [
-  {
-   "title": "2027학년도 유현초 수익자 방과후프로그램 운영용역 2단계(규격,가격분리동시)입찰공고",
-   "org": "경기도김포교육청 유현초등학교",
-   "kind": "일반용역 · 43,362만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01832631&bidPbancOrd=000",
-   "posted": "2026-11-18",
-   "deadline": "2026-12-09",
-   "category": "방과후·늘봄 위탁운영",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-07"
-  },
-  {
-   "title": "[예술체육대학 디자인학부] 교육용 기자재(레이저커팅기) 구입",
-   "org": "인천대학교",
-   "kind": "물품 · 4,454만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877848&bidPbancOrd=000",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-09",
-   "category": "디자인·브랜드·홍보물",
-   "mine": true,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09"
-  },
   {
    "title": "2027학년도 인천논곡초등학교 초등 방과후.돌봄 프로그램 운영 용역 2단계(규격.가격동시) 입찰 공고",
    "org": "인천광역시동부교육청 인천논곡초등학교",
