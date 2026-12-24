@@ -540,7 +540,7 @@
  "c6601b64ba1b": {
   "title": "2027 인천문화재단 문화예술교육 지원사업 공모 일정 및 주요 변경사항 안내",
   "org": "인천문화재단",
-  "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
+  "via": "인천문화재단 재단소식",
   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
   "posted": "2026-12-18",
   "deadline": null,
@@ -1291,6 +1291,42 @@
   "category": "여성·소상공인·기업",
   "mine": false,
   "dl_checked": 3,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ "bed552fa9ed7": {
+  "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 25,325",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
+  "posted": "2026-12-29",
+  "deadline": "2026-12-29",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ "99d074354c4c": {
+  "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030",
+  "posted": "2026-12-24",
+  "deadline": "2027-01-14",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ "621d223f8497": {
+  "title": "「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027",
+  "posted": "2026-12-24",
+  "deadline": "2026-12-30",
+  "category": "기타",
+  "mine": false,
   "first_seen": "2026-12-24",
   "last_seen": "2026-12-24"
  }
