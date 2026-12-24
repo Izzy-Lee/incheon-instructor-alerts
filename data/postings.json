@@ -4774,9 +4774,9 @@
  "5d1913f36fdd": {
   "title": "2027학년도 인천대건고등학교 기간제 교원 및 시간강사 채용 공고문",
   "org": "인천광역시교육청 인천대건고등학교",
-  "via": "나라일터",
-  "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&searchJobsecode=020&empmnsn=402774",
-  "posted": "2026-12-23",
+  "via": "인사혁신처-나라일터",
+  "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=152464",
+  "posted": null,
   "deadline": "2026-12-30",
   "category": "학교·방과후",
   "mine": false,
@@ -4832,6 +4832,31 @@
   "deadline": "2026-12-30",
   "category": "학교·방과후",
   "mine": false,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ "0ef62b665177": {
+  "title": "2027학년도 세일고등학교 시간강사(미술) 채용 계획",
+  "org": "인천광역시교육청 세일고등학교",
+  "via": "나라일터",
+  "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&searchJobsecode=020&empmnsn=402919",
+  "posted": "2026-12-24",
+  "deadline": "2027-01-04",
+  "category": "미술·공예",
+  "mine": true,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ "dcce7c87419a": {
+  "title": "부평구노인복지관 2027년 노년사회화교육 강사 및 기관 공개 모집 공고",
+  "org": "인천 사회복지기관",
+  "via": "인천사회복지사협회 구인정보",
+  "url": "https://www.iasw.or.kr/employment/jobinfo.php?ptype=view&idx=25233&page=1&code=jobinfo#sub_bbs",
+  "posted": "2026-12-24",
+  "deadline": null,
+  "category": "주민자치·평생교육",
+  "mine": false,
+  "dl_checked": 3,
   "first_seen": "2026-12-24",
   "last_seen": "2026-12-24"
  }
