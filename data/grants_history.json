@@ -1,6 +1,24 @@
 {
- "crawled": "2026-12-18",
+ "crawled": "2026-12-25",
  "items": [
+  {
+   "title": "「2027년 인천관광기업지원센터 신규 입주기업 모집」 최종 선정 결과 발표",
+   "org": "인천관광공사",
+   "via": "인천관광공사 공지사항",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1160&bcd=notice&pgno=1",
+   "posted": "2026-12-22",
+   "deadline": null,
+   "source_id": "ito"
+  },
+  {
+   "title": "2027년 송도컨벤시아 전시회 개최지원사업 공고",
+   "org": "인천관광공사",
+   "via": "인천관광공사 공지사항",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1159&bcd=notice&pgno=1",
+   "posted": "2026-12-18",
+   "deadline": null,
+   "source_id": "ito"
+  },
   {
    "title": "2026년 적극행정 시민투표 결과 안내",
    "org": "인천관광공사",
@@ -77,7 +95,7 @@
    "title": "2026년 마이스 유치 포상금 지원",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1150&bcd=notice&pgno=1",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1150&bcd=notice&pgno=2",
    "posted": "2026-11-11",
    "deadline": null,
    "source_id": "ito"
@@ -86,7 +104,7 @@
    "title": "2027년 인천관광기업지원센터 입주기업 모집 공고",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1149&bcd=notice&pgno=1",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1149&bcd=notice&pgno=2",
    "posted": "2026-11-05",
    "deadline": null,
    "source_id": "ito"
@@ -167,7 +185,7 @@
    "title": "선재도 사진 응모 이벤트",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1139&bcd=notice&pgno=2",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1139&bcd=notice&pgno=3",
    "posted": "2026-09-17",
    "deadline": null,
    "source_id": "ito"
@@ -176,7 +194,7 @@
    "title": "제 1회 선재도 바지락 페스티벌",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1138&bcd=notice&pgno=2",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1138&bcd=notice&pgno=3",
    "posted": "2026-09-14",
    "deadline": null,
    "source_id": "ito"
@@ -257,7 +275,7 @@
    "title": "역사문화 거점(마을안내소) 시범운영 공모사업 모집공고",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1125&bcd=notice&pgno=3",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1125&bcd=notice&pgno=4",
    "posted": "2026-08-07",
    "deadline": null,
    "source_id": "ito"
@@ -266,7 +284,7 @@
    "title": "2026년 8월 민방위 훈련",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1124&bcd=notice&pgno=3",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1124&bcd=notice&pgno=4",
    "posted": "2026-08-07",
    "deadline": null,
    "source_id": "ito"
@@ -347,7 +365,7 @@
    "title": "2026 인천 Young MICE 리더 썸머캠프 모집",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1115&bcd=notice&pgno=4",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1115&bcd=notice&pgno=5",
    "posted": "2026-07-07",
    "deadline": null,
    "source_id": "ito"
@@ -356,7 +374,7 @@
    "title": "「2026 인천 의료관광 코디네이터 양성 교육」 교육생 모집 공고",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1114&bcd=notice&pgno=4",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1114&bcd=notice&pgno=5",
    "posted": "2026-07-02",
    "deadline": null,
    "source_id": "ito"
@@ -437,7 +455,7 @@
    "title": "2026년 제물포 웨이브 파트너스 모집 공고",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1105&bcd=notice&pgno=5",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1105&bcd=notice&pgno=6",
    "posted": "2026-06-08",
    "deadline": null,
    "source_id": "ito"
@@ -446,7 +464,7 @@
    "title": "제안서 평가위원 후보자 모집 공고 (2026년 인천관광 테마홍보물 제작 용역)",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1104&bcd=notice&pgno=5",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1104&bcd=notice&pgno=6",
    "posted": "2026-06-01",
    "deadline": null,
    "source_id": "ito"
@@ -527,7 +545,7 @@
    "title": "2026 인천 원도심 관광 콘텐츠 공모 최종 선정결과 발표",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1095&bcd=notice&pgno=6",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1095&bcd=notice&pgno=7",
    "posted": "2026-05-06",
    "deadline": null,
    "source_id": "ito"
@@ -536,7 +554,7 @@
    "title": "2026 인천 반려동물 동반 관광 콘텐츠 공모 최종 선정결과 발표",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1094&bcd=notice&pgno=6",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1094&bcd=notice&pgno=7",
    "posted": "2026-04-30",
    "deadline": null,
    "source_id": "ito"
@@ -617,7 +635,7 @@
    "title": "2026 제1회 인천 쌀 문화축제 개최 안내",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1084&bcd=notice&pgno=7",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1084&bcd=notice&pgno=8",
    "posted": "2026-04-20",
    "deadline": null,
    "source_id": "ito"
@@ -626,7 +644,7 @@
    "title": "2026년 인천 국내관광 공모사업 심사위원 후보자 등록 공고",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1083&bcd=notice&pgno=7",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1083&bcd=notice&pgno=8",
    "posted": "2026-04-10",
    "deadline": null,
    "source_id": "ito"
@@ -707,7 +725,7 @@
    "title": "2026 중국·대만 해외거점사무소 모집 공고",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1074&bcd=notice&pgno=8",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1074&bcd=notice&pgno=9",
    "posted": "2026-03-31",
    "deadline": null,
    "source_id": "ito"
@@ -716,7 +734,7 @@
    "title": "2026 인천 원도심 관광 콘텐츠 공모",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1073&bcd=notice&pgno=8",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1073&bcd=notice&pgno=9",
    "posted": "2026-03-31",
    "deadline": null,
    "source_id": "ito"
@@ -797,7 +815,7 @@
    "title": "2026년 인천 관광상품 디자인 개발 지원 공고",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1062&bcd=notice&pgno=9",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1062&bcd=notice&pgno=10",
    "posted": "2026-03-19",
    "deadline": null,
    "source_id": "ito"
@@ -806,7 +824,7 @@
    "title": "「2026년 원스톱메디컬지원서비스」 컨시어지 운영 업체 선정 결과 공고",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1061&bcd=notice&pgno=9",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1061&bcd=notice&pgno=10",
    "posted": "2026-03-18",
    "deadline": null,
    "source_id": "ito"
@@ -887,7 +905,7 @@
    "title": "2026년 인천 관광스타트업 공모",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1052&bcd=notice&pgno=10",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1052&bcd=notice&pgno=11",
    "posted": "2026-03-04",
    "deadline": null,
    "source_id": "ito"
@@ -896,7 +914,7 @@
    "title": "2026년 인천웰니스관광지 선정 모집 공고",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1051&bcd=notice&pgno=10",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1051&bcd=notice&pgno=11",
    "posted": "2026-03-03",
    "deadline": null,
    "source_id": "ito"
@@ -977,7 +995,7 @@
    "title": "「2026 인천 기업회의 및 포상관광 지원」 공고",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1042&bcd=notice&pgno=11",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1042&bcd=notice&pgno=12",
    "posted": "2026-02-23",
    "deadline": null,
    "source_id": "ito"
@@ -986,7 +1004,7 @@
    "title": "제안서 평가위원 후보자 모집 공고 (인천관광공사 NCS기반 블라인드 직원채용 대행용역 선정)",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1041&bcd=notice&pgno=11",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1041&bcd=notice&pgno=12",
    "posted": "2026-02-23",
    "deadline": null,
    "source_id": "ito"
@@ -1067,7 +1085,7 @@
    "title": "[재공고] 상상플랫폼 1,2층 2관 임대사업자 모집 공고",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1028&bcd=notice&pgno=12",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1028&bcd=notice&pgno=13",
    "posted": "2026-01-30",
    "deadline": null,
    "source_id": "ito"
@@ -1076,7 +1094,7 @@
    "title": "[재공고] 상상플랫폼 1층 1관 임대사업자 모집 공고",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1027&bcd=notice&pgno=12",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1027&bcd=notice&pgno=13",
    "posted": "2026-01-30",
    "deadline": null,
    "source_id": "ito"
@@ -1157,7 +1175,7 @@
    "title": "선택적 복지제도 시스템 및 복지카드 운영 사업자 선정(재공고)",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1018&bcd=notice&pgno=13",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1018&bcd=notice&pgno=14",
    "posted": "2025-12-01",
    "deadline": null,
    "source_id": "ito"
@@ -1166,26 +1184,8 @@
    "title": "2025년 인천관광공사 적극행정 우수사례 시민투표",
    "org": "인천관광공사",
    "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1017&bcd=notice&pgno=13",
+   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1017&bcd=notice&pgno=14",
    "posted": "2025-11-21",
-   "deadline": null,
-   "source_id": "ito"
-  },
-  {
-   "title": "2025년도 인천관광공사 청렴도 조사 관련 개인정보 제3자 제공 알림",
-   "org": "인천관광공사",
-   "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1016&bcd=notice&pgno=14",
-   "posted": "2025-11-19",
-   "deadline": null,
-   "source_id": "ito"
-  },
-  {
-   "title": "제안서 평가위원 후보자 모집 공고 (인천관광공사 퇴직연금 사업자 선정)",
-   "org": "인천관광공사",
-   "via": "인천관광공사 공지사항",
-   "url": "https://www.ito.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1015&bcd=notice&pgno=14",
-   "posted": "2025-11-17",
    "deadline": null,
    "source_id": "ito"
   },
@@ -1406,6 +1406,42 @@
    "source_id": "inckl"
   },
   {
+   "title": "「인천혁신모펀드 제6호」 4차 출자사업(일반출자) 공고",
+   "org": "인천테크노파크",
+   "via": "인천테크노파크 지원사업",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
+   "posted": "2026-12-24",
+   "deadline": null,
+   "source_id": "itp"
+  },
+  {
+   "title": "[인천디자인교육센터] AI 기반 디자인 전략 기획 실무 (전액무료/ 재직자)",
+   "org": "인천테크노파크",
+   "via": "인천테크노파크 지원사업",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
+   "posted": "2026-12-22",
+   "deadline": null,
+   "source_id": "itp"
+  },
+  {
+   "title": "[인천디자인교육센터] 재직자 대상 디자인 교육 1월 수강생 모집",
+   "org": "인천테크노파크",
+   "via": "인천테크노파크 지원사업",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
+   "posted": "2026-12-22",
+   "deadline": null,
+   "source_id": "itp"
+  },
+  {
+   "title": "2027 글로벌 콘텐츠실증 신규 협력파트너 모집 공고 및 신규 실증과제 접수",
+   "org": "인천테크노파크",
+   "via": "인천테크노파크 지원사업",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
+   "posted": "2026-12-18",
+   "deadline": null,
+   "source_id": "itp"
+  },
+  {
    "title": "2026년 인천 피지컬 AI 모사·가상환경 실증 지원사업 참여기업 모집 공고",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
@@ -1415,29 +1451,11 @@
    "source_id": "itp"
   },
   {
-   "title": "2027년 스마트 해양빌리지 수행기업 모집공고",
-   "org": "인천테크노파크",
-   "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
-   "posted": "2026-12-11",
-   "deadline": null,
-   "source_id": "itp"
-  },
-  {
    "title": "인천스타트업파크 2027년 1차 신규 입주기업 모집공고",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
    "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
    "posted": "2026-12-07",
-   "deadline": null,
-   "source_id": "itp"
-  },
-  {
-   "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
-   "org": "인천테크노파크",
-   "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
-   "posted": "2026-12-01",
    "deadline": null,
    "source_id": "itp"
   },
@@ -1481,7 +1499,7 @@
    "title": "2026년 인천콘텐츠기업지원센터 제3차 입주기업 모집공고 최종 선정결과",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=2",
    "posted": "2026-09-21",
    "deadline": null,
    "source_id": "itp"
@@ -1490,7 +1508,7 @@
    "title": "글로벌 인·아웃바운드 법률상담 무상지원 '오피스아워(Office Hour)' 추진 공고",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=2",
    "posted": "2026-09-21",
    "deadline": null,
    "source_id": "itp"
@@ -1571,7 +1589,7 @@
    "title": "2026년 인천지역 중소기업 정보보호 특화지원사업 수요기업 모집공고",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=2",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=3",
    "posted": "2026-07-07",
    "deadline": null,
    "source_id": "itp"
@@ -1580,7 +1598,7 @@
    "title": "2026년 중소기업 정보보호 지원사업 수요기업 모집공고",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=2",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=3",
    "posted": "2026-06-30",
    "deadline": null,
    "source_id": "itp"
@@ -1661,7 +1679,7 @@
    "title": "2026년 우수 콘텐츠 사업화 지원사업 기업 선정결과 공지",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=3",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=4",
    "posted": "2026-05-27",
    "deadline": null,
    "source_id": "itp"
@@ -1670,7 +1688,7 @@
    "title": "2026 글로벌 실증 파트너십 지원(재공고) 사업 과제 선정 통지",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=3",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=4",
    "posted": "2026-05-21",
    "deadline": null,
    "source_id": "itp"
@@ -1751,7 +1769,7 @@
    "title": "2026년 글로벌 법률자문 바우처 프로그램 지원기업 모집 공고",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=4",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=5",
    "posted": "2026-03-23",
    "deadline": null,
    "source_id": "itp"
@@ -1760,7 +1778,7 @@
    "title": "2026년 인천콘텐츠기업지원센터 입주기업 모집공고 최종 선정결과 안내",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=4",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=5",
    "posted": "2026-03-20",
    "deadline": null,
    "source_id": "itp"
@@ -1841,7 +1859,7 @@
    "title": "2026 채용연계형 뿌리기업 근로환경 혁신 지원사업(환경개선) 모집 공고",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=5",
+   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=6",
    "posted": "2026-03-06",
    "deadline": null,
    "source_id": "itp"
@@ -1850,17 +1868,8 @@
    "title": "2026 정년퇴직자 고용연장 중소기업 지원사업 참여기업 모집 공고",
    "org": "인천테크노파크",
    "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=5",
-   "posted": "2026-02-05",
-   "deadline": null,
-   "source_id": "itp"
-  },
-  {
-   "title": "금융기관(NH농협은행) 협업 특별 경영안정자금 추가 지원 공고",
-   "org": "인천테크노파크",
-   "via": "인천테크노파크 지원사업",
    "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=6",
-   "posted": "2026-01-16",
+   "posted": "2026-02-05",
    "deadline": null,
    "source_id": "itp"
   },
@@ -1973,12 +1982,12 @@
    "source_id": "dreampark"
   },
   {
-   "title": "2027년 인천관광기업지원센터 입주기업 모집",
+   "title": "「2027년 인천관광기업지원센터 신규 입주기업 모집」 최종 선정 결과 발표",
    "org": "인천관광기업지원센터",
    "via": "인천관광기업지원센터 공지",
    "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=7",
-   "posted": "2026-11-05",
-   "deadline": "2026-11-25",
+   "posted": "2026-12-22",
+   "deadline": null,
    "source_id": "tourbiz"
   },
   {
@@ -1997,6 +2006,15 @@
    "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=7",
    "posted": "2026-02-23",
    "deadline": "2026-12-31",
+   "source_id": "tourbiz"
+  },
+  {
+   "title": "2027년 인천관광기업지원센터 입주기업 모집",
+   "org": "인천관광기업지원센터",
+   "via": "인천관광기업지원센터 공지",
+   "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=1",
+   "posted": "2026-11-05",
+   "deadline": "2026-11-25",
    "source_id": "tourbiz"
   },
   {
@@ -2093,7 +2111,7 @@
    "title": "「2026 인천 관광스타트업 IR 데이」 참가 기업 모집(~9.8 까지)",
    "org": "인천관광기업지원센터",
    "via": "인천관광기업지원센터 공지",
-   "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=1",
+   "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=2",
    "posted": "2026-08-20",
    "deadline": "2026-09-08",
    "source_id": "tourbiz"
@@ -2201,7 +2219,7 @@
    "title": "인천관광기업 팝업스토어 <연결되는 시장 : 인천상회편> 개최 안내(7.11.~7.12.)",
    "org": "인천관광기업지원센터",
    "via": "인천관광기업지원센터 공지",
-   "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=2",
+   "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=3",
    "posted": "2026-07-03",
    "deadline": null,
    "source_id": "tourbiz"
@@ -2309,7 +2327,7 @@
    "title": "AI·SNS 역량강화를 위한 인천관광 맞춤형 교육 참가자 모집",
    "org": "인천관광기업지원센터",
    "via": "인천관광기업지원센터 공지",
-   "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=3",
+   "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=4",
    "posted": "2026-05-13",
    "deadline": "2026-07-09",
    "source_id": "tourbiz"
@@ -2417,7 +2435,7 @@
    "title": "인천창조경제혁신센터 「모두의 창업 프로젝트」 참여자 모집 홍보",
    "org": "인천관광기업지원센터",
    "via": "인천관광기업지원센터 공지",
-   "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=4",
+   "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=5",
    "posted": "2026-03-26",
    "deadline": "2026-05-15",
    "source_id": "tourbiz"
@@ -2516,7 +2534,7 @@
    "title": "「2026 인천 관광기업 AX·DX 지원사업」모집 공고",
    "org": "인천관광기업지원센터",
    "via": "인천관광기업지원센터 공지",
-   "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=5",
+   "url": "https://tourbiz.ito.or.kr/info/notice?pageIndex=6",
    "posted": "2026-02-26",
    "deadline": "2026-03-25",
    "source_id": "tourbiz"
@@ -2603,20 +2621,11 @@
    "source_id": "tourbiz"
   },
   {
-   "title": "공장 안에서, 공장 밖으로 - 인천 자동차산업사 구술채록 성과 전시",
+   "title": "2027 인천문화재단 문화예술교육 지원사업 공모 일정 및 주요 변경사항 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
-   "posted": "2026-12-17",
-   "deadline": null,
-   "source_id": "ifac-notice"
-  },
-  {
-   "title": "2027 예술창작지원사업 집중지원 2차년도(다년) 지원 심의결과",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
-   "posted": "2026-12-16",
+   "posted": "2026-12-18",
    "deadline": null,
    "source_id": "ifac-notice"
   },
@@ -2626,24 +2635,6 @@
    "via": "인천문화재단 재단소식",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
    "posted": "2026-12-15",
-   "deadline": null,
-   "source_id": "ifac-notice"
-  },
-  {
-   "title": "2027년 인천문화재단 청년예술활동지원 공모 서류심의 결과",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
-   "posted": "2026-12-10",
-   "deadline": null,
-   "source_id": "ifac-notice"
-  },
-  {
-   "title": "문화유산시설 2027년 상반기 정기 대관 공고",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
-   "posted": "2026-12-09",
    "deadline": null,
    "source_id": "ifac-notice"
   },
@@ -2666,38 +2657,47 @@
    "source_id": "ifac-notice"
   },
   {
-   "title": "2026 인천미술은행 신소장품전 <오픈 스토리지(Open Storage)> 개최 안내",
+   "title": "인천예술인 심리상담 지원 협력기관 선정결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
-   "posted": "2026-11-26",
+   "posted": "2026-12-23",
    "deadline": null,
    "source_id": "ifac-notice"
   },
   {
-   "title": "2027 예술창작지원사업 공모 공고 (설명회 11.27. / 접수 12.1.~23.)",
+   "title": "인천 문화예술 위클리 2026년 12월 4주차",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
-   "posted": "2026-11-23",
+   "posted": "2026-12-22",
    "deadline": null,
    "source_id": "ifac-notice"
   },
   {
-   "title": "2027 공연장상주단체 육성지원사업 공모 공고",
+   "title": "2027 예술창작지원사업 집중지원 2차년도(다년) 지원 심의결과",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
-   "posted": "2026-11-23",
+   "posted": "2026-12-16",
    "deadline": null,
    "source_id": "ifac-notice"
   },
   {
-   "title": "인천 문화예술 위클리 2026년 12월 3주차",
+   "title": "2027년 인천문화재단 청년예술활동지원 공모 서류심의 결과",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
-   "posted": "2026-12-15",
+   "posted": "2026-12-10",
+   "deadline": null,
+   "source_id": "ifac-notice"
+  },
+  {
+   "title": "문화유산시설 2027년 상반기 정기 대관 공고",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
+   "posted": "2026-12-09",
    "deadline": null,
    "source_id": "ifac-notice"
   },
@@ -2750,7 +2750,7 @@
    "title": "인천예술인 심리상담 지원 협력기관 공모(연장, 12/2~12/9)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
    "posted": "2026-12-02",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2759,7 +2759,7 @@
    "title": "2026 우현상 수상자 선정 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
    "posted": "2026-12-02",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2768,8 +2768,35 @@
    "title": "2026 유아 문화예술교육 지원사업 매개자 연수 <쉽고 빠른 세상에 불편한 만들기를 권하며> 신청 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
    "posted": "2026-12-01",
+   "deadline": null,
+   "source_id": "ifac-notice"
+  },
+  {
+   "title": "2026 인천미술은행 신소장품전 <오픈 스토리지(Open Storage)> 개최 안내",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
+   "posted": "2026-11-26",
+   "deadline": null,
+   "source_id": "ifac-notice"
+  },
+  {
+   "title": "2027 예술창작지원사업 공모 공고 (설명회 11.27. / 접수 12.1.~23.)",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
+   "posted": "2026-11-23",
+   "deadline": null,
+   "source_id": "ifac-notice"
+  },
+  {
+   "title": "2027 공연장상주단체 육성지원사업 공모 공고",
+   "org": "인천문화재단",
+   "via": "인천문화재단 재단소식",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
+   "posted": "2026-11-23",
    "deadline": null,
    "source_id": "ifac-notice"
   },
@@ -2777,7 +2804,7 @@
    "title": "2026 인천미술은행 소장품 구입 공모 심의 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=1",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
    "posted": "2026-11-20",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2813,7 +2840,7 @@
    "title": "2027 인천문화재단 예술창작지원사업 주요 개편사항 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
    "posted": "2026-11-12",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2822,7 +2849,7 @@
    "title": "2027년 상반기 인천공연예술연습공간 대관접수 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
    "posted": "2026-11-11",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2831,7 +2858,7 @@
    "title": "한국근대문학관 2026 기획전시 연계강좌 [풍경, 기호가 되다] 강좌 수강생 모집",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
    "posted": "2026-11-04",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2840,7 +2867,7 @@
    "title": "2026년 11월 예술인 역량강화 교육 참여자 모집 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
    "posted": "2026-11-03",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2849,7 +2876,7 @@
    "title": "2027 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
    "posted": "2026-11-03",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2858,7 +2885,7 @@
    "title": "인천아트플랫폼 공간관리 및 안내원 운영 용역(26.11.03~26.11.09)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
    "posted": "2026-11-03",
    "deadline": "2026-11-09",
    "source_id": "ifac-notice"
@@ -2867,7 +2894,7 @@
    "title": "2026년 제4회 인천문화정책포럼 \"5극3특 국가균형성장 추진 전략에 대응하는 인천 문화정책의 방향\" 개최 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=2",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
    "posted": "2026-11-03",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2903,7 +2930,7 @@
    "title": "2026 인천 대표공연 콘텐츠 유통활성화 지원 최종 선정 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
    "posted": "2026-10-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2912,7 +2939,7 @@
    "title": "2027년 상반기 트라이보울 정기대관 신청접수 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
    "posted": "2026-10-28",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2921,7 +2948,7 @@
    "title": "2026 문화예술교육 매개자 역량강화 <예술교육가를 위한 AI 영상 콘텐츠 제작 워크숍> 참여 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
    "posted": "2026-10-26",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2930,7 +2957,7 @@
    "title": "2026 인천 대표공연 콘텐츠 유통활성화 인터뷰심의 대상 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
    "posted": "2026-10-21",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2939,7 +2966,7 @@
    "title": "2026 인천예술인 종합건강검진 추가모집(10/19~10/23)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
    "posted": "2026-10-19",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2948,7 +2975,7 @@
    "title": "2026 인천 문화예술교육 토론회 개최 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
    "posted": "2026-10-16",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2957,7 +2984,7 @@
    "title": "한국근대문학관 <제4회 신바람 동네책방 축제> 행사 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=3",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
    "posted": "2026-10-16",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -2993,7 +3020,7 @@
    "title": "2026 서울무역센터(코엑스) 연계 미디어아트 작품 선정 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
    "posted": "2026-10-06",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3002,7 +3029,7 @@
    "title": "2026 찾아가는 문화공연 「요기조기 음악회」 10월 공연 일정 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
    "posted": "2026-10-01",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3011,7 +3038,7 @@
    "title": "2026 문화예술교육 매개자 역량강화 '오랜만입니다. 별빛살롱' 참여 신청 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
    "posted": "2026-10-01",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3020,7 +3047,7 @@
    "title": "2026 인천예술인 심리상담 및 심리검사 추가 접수 안내(10/1~10/15)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
    "posted": "2026-09-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3029,7 +3056,7 @@
    "title": "2026 인천예술인 종합건강검진 지원 신청 안내(마감 임박)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
    "posted": "2026-09-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3038,7 +3065,7 @@
    "title": "2026 한국근대문학관 <인천 어반스케치 : 걷고, 보고, 그리다> 참가자 모집 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
    "posted": "2026-09-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3047,7 +3074,7 @@
    "title": "인천 문화예술 위클리 2026년 10월 1주차",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=4",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
    "posted": "2026-09-29",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3083,7 +3110,7 @@
    "title": "홈페이지 접속 장애 발생 및 복구 완료 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
    "posted": "2026-09-28",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3092,7 +3119,7 @@
    "title": "2027 인천문화재단 청년예술활동지원 공모 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
    "posted": "2026-09-22",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3101,7 +3128,7 @@
    "title": "재단법인 인천문화재단 감사(비상임) 모집 공고(9.21.~10.6.)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
    "posted": "2026-09-21",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3110,7 +3137,7 @@
    "title": "재단법인 인천문화재단 근로자 이사(비상임) 모집 공고(9.21.~10.6.)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
    "posted": "2026-09-21",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3119,7 +3146,7 @@
    "title": "재단법인 인천문화재단 이사(비상임) 모집 공고(9.21.~10.6.)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
    "posted": "2026-09-21",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3128,7 +3155,7 @@
    "title": "2026 문화예술특화거리 점점점 공동프로젝트 <예술 체크인-천!> 행사 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
    "posted": "2026-09-21",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3137,7 +3164,7 @@
    "title": "2026 제물포 인문로드 참가자 모집 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=5",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
    "posted": "2026-09-16",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3173,7 +3200,7 @@
    "title": "2026 한국근대문학관 자료 기증 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
    "posted": "2026-09-15",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3182,7 +3209,7 @@
    "title": "한국근대문학관 2026 인천시민애집 시민강좌 <글맛과 묵향, 서예에 빠지다> 수강생 모집",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
    "posted": "2026-09-04",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3191,7 +3218,7 @@
    "title": "인천 대표공연 콘텐츠 유통활성화 지원 공모",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
    "posted": "2026-09-02",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3200,7 +3227,7 @@
    "title": "2026 찾아가는 문화공연 「요기조기 음악회」 9월 공연 일정 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
    "posted": "2026-09-02",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3209,7 +3236,7 @@
    "title": "2026 인천문화재단-인천광역시교육청 협력사업 <학교 유휴공간 레지던시> 입주 예술가 공모 최종 선정 결과",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
    "posted": "2026-09-01",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3218,7 +3245,7 @@
    "title": "2026 해외교류협력 프로그램 운영 지원 용역 제안서 평가 결과 공개",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
    "posted": "2026-08-28",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3227,7 +3254,7 @@
    "title": "2026 인천문화재단 예술인간담회 신청 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=6",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
    "posted": "2026-08-27",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3263,7 +3290,7 @@
    "title": "2026 찾아가는 문화공연 <요기조기 데이 : WITH 요기조기> 행사 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
    "posted": "2026-08-25",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3272,7 +3299,7 @@
    "title": "2026 인천문화재단-인천광역시교육청 협력사업 <학교 유휴공간 레지던시> 입주예술가 서류심의 결과",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
    "posted": "2026-08-24",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3281,7 +3308,7 @@
    "title": "[당첨자 발표] 회원정보 업데이트 이벤트 당첨자 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
    "posted": "2026-08-19",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3290,7 +3317,7 @@
    "title": "2026 인천아트플랫폼 문화예술교육 <IAP 도슨트 양성 프로그램> 참여자 선정 결과 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
    "posted": "2026-08-18",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3299,7 +3326,7 @@
    "title": "2026년 제3회(총7차) 인천문화정책포럼 AI 융복합 예술 창작 지원 정책의 방향성 개최 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
    "posted": "2026-08-18",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3308,7 +3335,7 @@
    "title": "2026 송도 트라이보울 재즈 페스티벌 무대 시스템 설치 및 운영 용역 입찰 공고[협상에의한계약](8/18~9/8)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
    "posted": "2026-08-18",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3317,7 +3344,7 @@
    "title": "한국근대문학관 자원봉사 활동가 <제물포 정원사> 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
    "posted": "2026-08-14",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3353,7 +3380,7 @@
    "title": "인천문화재단 시설직 위탁 용역 소액수의 견적제출 안내 공고(8/5~8/11)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
    "posted": "2026-08-05",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3362,7 +3389,7 @@
    "title": "2026 서울 무역센터(코엑스) 연계 미디어아트 작품 공모 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
    "posted": "2026-08-05",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3371,7 +3398,7 @@
    "title": "트라이보울 보안 및 미화 용역 소액수의 견적제출 안내 공고(8/4~8/10)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
    "posted": "2026-08-04",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3380,7 +3407,7 @@
    "title": "인천 문화예술 위클리 2026년 8월 1주차",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
    "posted": "2026-08-04",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3389,7 +3416,7 @@
    "title": "[이벤트] 소중한 내 정보 지키고 커피 쿠폰 받자",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
    "posted": "2026-08-03",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3398,7 +3425,7 @@
    "title": "2026년 8월 예술인 역량강화 교육 참여자 모집 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
    "posted": "2026-08-03",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3407,7 +3434,7 @@
    "title": "2026 찾아가는 문화공연 「요기조기 음악회」 8월 공연 일정 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
    "posted": "2026-07-31",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3443,7 +3470,7 @@
    "title": "트라이보울 보안 및 미화 용역 소액수의 견적제출 안내 공고(7/23~7/29)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
    "posted": "2026-07-23",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3452,7 +3479,7 @@
    "title": "문화누리카드 사용 불편 계층을 위한 <인천문화누리 전화결제 가맹점> 모집 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
    "posted": "2026-07-16",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3461,7 +3488,7 @@
    "title": "인천예술인이음카드 추가 캐시백 유지 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
    "posted": "2026-07-15",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3470,7 +3497,7 @@
    "title": "2026 신규 문화예술교육 매개자 역량강화 워크숍 참여자 모집 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
    "posted": "2026-07-15",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3479,7 +3506,7 @@
    "title": "2026 인천아트플랫폼 <창작스튜디오 프로젝트> 시민참여 워크숍 참여자 모집",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
    "posted": "2026-07-14",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3488,7 +3515,7 @@
    "title": "2026년 하반기 트라이보울 대관 마감 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
    "posted": "2026-07-08",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3497,7 +3524,7 @@
    "title": "2026 인천 문화예술교육 지원사업 정산보고서 관련 회계검증기관 공모 심의 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
    "posted": "2026-07-07",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3533,7 +3560,7 @@
    "title": "<남겨진 문장들: 한하운 육필 원고전> 개최 및 특별강좌 참가자 모집(7.1.~7.21.)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
    "posted": "2026-07-01",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3542,7 +3569,7 @@
    "title": "2026 찾아가는 문화공연 「요기조기 음악회」 7월 공연 일정 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
    "posted": "2026-06-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3551,7 +3578,7 @@
    "title": "국립인천해양박물관-인천문화재단 협력 문화예술교육 프로젝트, 2026년 해양 문화예술교육 프로그램 신청 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
    "posted": "2026-06-26",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3560,7 +3587,7 @@
    "title": "2026 인천문화재단 고문 노무사 공개모집 공고(6.25. ~ 7. 13.)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
    "posted": "2026-06-25",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3569,7 +3596,7 @@
    "title": "2026 지역 문화예술교육 성장 지원 최종 선정 결과 및 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
    "posted": "2026-06-25",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3578,7 +3605,7 @@
    "title": "인천 문화예술 위클리 2026년 6월 4주차",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
    "posted": "2026-06-23",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3587,7 +3614,7 @@
    "title": "2026 지역 문화예술교육 성장 지원 ‘인천문화예술교육 스위치 온(Switch on)’ 서류심의 결과",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
    "posted": "2026-06-22",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3623,7 +3650,7 @@
    "title": "2026 인천 문화예술교육 지원사업 정산보고서 회계검증기관 공모 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
    "posted": "2026-06-10",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3632,7 +3659,7 @@
    "title": "2026년 하반기 트라이보울 수시대관 일정 업데이트 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
    "posted": "2026-06-09",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3641,7 +3668,7 @@
    "title": "2026년 제2회(총6차) 인천문화정책포럼 \"인천광역시 행정구역 개편과 생활권 기반 문화정책 설계의 방향\" 개최 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
    "posted": "2026-06-09",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3650,7 +3677,7 @@
    "title": "인천문화재단 한국근대문학관-인천대학교 인문학연구소 협력 강좌 <인천 인문학 산책> 수강생 모집",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
    "posted": "2026-06-05",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3659,7 +3686,7 @@
    "title": "2026 인천예술인 창작공간 임차료 지원 선정 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
    "posted": "2026-06-05",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3668,7 +3695,7 @@
    "title": "2026 예술창작생애지원(생애처음, 원로) 최종 선정결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
    "posted": "2026-06-05",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3677,13 +3704,13 @@
    "title": "2026년 6월 예술인 역량강화 교육 참여자 모집 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=11",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
    "posted": "2026-06-04",
    "deadline": null,
    "source_id": "ifac-notice"
   },
   {
-   "title": "테스트 2026-06-02 270 테스트 페이지",
+   "title": "테스트 2026-06-02 273 테스트 페이지",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
@@ -3713,7 +3740,7 @@
    "title": "2026 찾아가는 문화공연 「요기조기 음악회」 6월 공연 일정 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
    "posted": "2026-05-29",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3722,7 +3749,7 @@
    "title": "2026 인천예술인 상해보험 지원 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
    "posted": "2026-05-29",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3731,7 +3758,7 @@
    "title": "2026년 상반기 트라이보울 대관 마감 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
    "posted": "2026-05-29",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3740,7 +3767,7 @@
    "title": "2026년 인천아트플랫폼 <IAP 아트랩 프로젝트> 기획 대관 공모",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
    "posted": "2026-05-29",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3749,7 +3776,7 @@
    "title": "2026 문화예술지원사업 현장평가 및 만족도 조사 용역 제안서 평가위원(후보자) 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
    "posted": "2026-05-29",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3758,7 +3785,7 @@
    "title": "2026년 하반기 트라이보울 수시대관 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
    "posted": "2026-05-29",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3767,7 +3794,7 @@
    "title": "2026 문화예술지원사업 현장평가 및 만족도 조사 용역 입찰[협상에 의한 계약](5/28~6/9)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
    "posted": "2026-05-28",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3803,7 +3830,7 @@
    "title": "2026 인천문화재단 「K-Art 청년 창작자 지원」 추가 선정 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
    "posted": "2026-05-21",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3812,7 +3839,7 @@
    "title": "움직이는 갤러리 「아트·T 인천」 전시 기획·운영 용역 제안서 평가위원회 결과 공개",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
    "posted": "2026-05-21",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3821,7 +3848,7 @@
    "title": "2026 지역 문화예술교육 네트워킹 행사 “우리, 줄기 좀 뻗어볼까요” 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
    "posted": "2026-05-21",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3830,7 +3857,7 @@
    "title": "한국근대문학관 2026년 기획전시 구축 용역 소액수의 견적제출 안내 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
    "posted": "2026-05-19",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3839,7 +3866,7 @@
    "title": "[취소공고] 2026년 인천아트플랫폼 보안 인력 운영 용역 소액 수의 견적 제출 안내 취소 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
    "posted": "2026-05-19",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3848,7 +3875,7 @@
    "title": "2026 「아트·T 인천」 공공기관 기획전시 참여기관 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
    "posted": "2026-05-19",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3857,7 +3884,7 @@
    "title": "2026 「아트·T 인천」 일상공간 기획전시 참여 지역상점 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
    "posted": "2026-05-19",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3893,7 +3920,7 @@
    "title": "2026 인천문화재단 「K-Art 청년 창작자 지원」 선정 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
    "posted": "2026-05-15",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3902,7 +3929,7 @@
    "title": "2026 인천문화재단 시민크리에이터 선정 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
    "posted": "2026-05-15",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3911,7 +3938,7 @@
    "title": "2026 찾아가는 문화공연 <요기조기 데이> 행사 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
    "posted": "2026-05-15",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3920,7 +3947,7 @@
    "title": "2026년 상반기 트라이보울 수시대관 일정 업데이트(3차)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
    "posted": "2026-05-13",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3929,7 +3956,7 @@
    "title": "인천문화재단 인천아트플랫폼 ‘2026 인천미술 올해의 작가(청년)’ 추천 공모",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
    "posted": "2026-05-13",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3938,7 +3965,7 @@
    "title": "2026년 인천아트플랫폼 보안 인력 운영 용역 소액 수의 견적 제출 안내 공고(5/13~5/20)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
    "posted": "2026-05-13",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3947,7 +3974,7 @@
    "title": "2026 인천 꿈다락 문화예술학교 프로그램 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=14",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
    "posted": "2026-05-08",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3983,7 +4010,7 @@
    "title": "2026 「아트·T 인천」 전시 기획 및 운영 대행 용역 입찰[협상에 의한 계약](4/30~5/13)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
    "posted": "2026-04-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -3992,7 +4019,7 @@
    "title": "2026년 인천문화재단 1차 직원 채용(가-1, 나-1 분야) 실무면접 합격자 발표 및 최종면접 일정 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
    "posted": "2026-04-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4001,7 +4028,7 @@
    "title": "인천미술은행 기획전시 <공존의 정원, 흩어진 점들이 우리가 될 때> 연계프로그램 참여자 모집",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
    "posted": "2026-04-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4010,7 +4037,7 @@
    "title": "한국근대문학관 신흥동구시장관사 문학교양강좌 <목요공방>(4.30~5.5.), <방석인문학>(4.30.~5.7) 참가자 모집",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
    "posted": "2026-04-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4019,7 +4046,7 @@
    "title": "2026년 쇼케이스 기획지원사업 서류심의 결과",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
    "posted": "2026-04-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4028,7 +4055,7 @@
    "title": "인천미술은행 기획전시 <공존의 정원, 흩어진 점들이 우리가 될 때> 개최 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
    "posted": "2026-04-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4037,7 +4064,7 @@
    "title": "2026 유아 문화예술교육 지원사업「아이와락-인천」 누리과정 연계 문화예술교육 프로그램 1차 신청 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=15",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
    "posted": "2026-04-29",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4073,7 +4100,7 @@
    "title": "2026년 인천문화재단 제1차 직원 채용 재공고 서류전형 합격자 발표 및 실무면접 일정 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
    "posted": "2026-04-27",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4082,7 +4109,7 @@
    "title": "2026 문화예술특화거리 점점점 계속지원 선정 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
    "posted": "2026-04-24",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4091,7 +4118,7 @@
    "title": "2026년 하반기 트라이보울 정기대관 심의 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
    "posted": "2026-04-24",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4100,7 +4127,7 @@
    "title": "인천 자동차 산업사 구술채록(2차년도) 용역 제안서 평가위원회 결과 공개",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
    "posted": "2026-04-24",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4109,7 +4136,7 @@
    "title": "2026 찾아가는 문화공연 「요기조기 음악회」운영 대행 제안서 평가위원회 결과 공개",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
    "posted": "2026-04-23",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4118,7 +4145,7 @@
    "title": "2026년 1차 채용 필기전형 합격자 발표 및 면접일정 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
    "posted": "2026-04-22",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4127,7 +4154,7 @@
    "title": "2026 장애인 문화예술활동 지원사업 서류심의 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=16",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
    "posted": "2026-04-16",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4163,7 +4190,7 @@
    "title": "2026년 인천문화재단 제1차 직원 채용 서류전형 합격자 발표",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
    "posted": "2026-04-10",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4172,7 +4199,7 @@
    "title": "2026 생활문화동아리 지원 최종 선정 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
    "posted": "2026-04-10",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4181,7 +4208,7 @@
    "title": "2026 인천예술인 창작공간 임차료 지원 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
    "posted": "2026-04-09",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4190,7 +4217,7 @@
    "title": "2026 예술창작생애지원(생애처음/원로) 공모 (접수: 4/13 10:00 ~ 4/29 17:59)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
    "posted": "2026-04-09",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4199,7 +4226,7 @@
    "title": "2026년도 인천아트플랫폼 하반기 정기대관 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
    "posted": "2026-04-08",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4208,7 +4235,7 @@
    "title": "2026 인천아트플랫폼 <예술가 강사 양성 프로그램> 참여 예술가 공모 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
    "posted": "2026-04-08",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4217,7 +4244,7 @@
    "title": "2026년도 인천문화재단 통합 홈페이지 유지관리 용역 제안서 평가 결과",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=17",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
    "posted": "2026-04-07",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4253,7 +4280,7 @@
    "title": "2026년 인천문화재단 1차 공개채용 재공고 (시설관리직 및 기간제) (접수: 4.3.~4.23.)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
    "posted": "2026-04-03",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4262,7 +4289,7 @@
    "title": "2026 찾아가는 문화공연「요기조기 음악회」 뮤직 앰배서더 및 청년 서포터즈 ‘요기조기 크루’ 선정 수정 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
    "posted": "2026-04-02",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4271,7 +4298,7 @@
    "title": "인천 자동차 산업사 구술채록(2차년도) 입찰[협상에 의한 계약](4/2~4/17)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
    "posted": "2026-04-02",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4280,7 +4307,7 @@
    "title": "인천문화예술아카이브 시스템 구축사업(2단계) 입찰[협상에 의한 계약](3/31~4/21)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
    "posted": "2026-03-31",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4289,7 +4316,7 @@
    "title": "2026년 찾아가는 누리장터 참여가맹점 모집 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
    "posted": "2026-03-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4298,7 +4325,7 @@
    "title": "2026 찾아가는 문화공연 「요기조기 음악회」운영 대행[협상에의한계약](3/30~4/20)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
    "posted": "2026-03-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4307,7 +4334,7 @@
    "title": "2026 인천 문화예술교육 지원사업 통합공모 선정 결과",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=18",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
    "posted": "2026-03-27",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4343,7 +4370,7 @@
    "title": "2026 인천아트플랫폼 「유스테이지」 공연팀 풀(POOL) 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
    "posted": "2026-03-20",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4352,7 +4379,7 @@
    "title": "2026 예술창작지원사업 일반지원 최종 선정 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
    "posted": "2026-03-20",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4361,7 +4388,7 @@
    "title": "2026 인천기록담길 세미나 《근현대 자료의 보존과 활용》 신청 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
    "posted": "2026-03-20",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4370,7 +4397,7 @@
    "title": "2026년도 인천문화재단 통합 홈페이지 유지관리 용역[협상에의한계약](3/19~3/30)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
    "posted": "2026-03-19",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4379,7 +4406,7 @@
    "title": "2026년 중반기 인천공연예술연습공간 정기대관 접수 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
    "posted": "2026-03-17",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4388,7 +4415,7 @@
    "title": "2026 인천 문화예술교육 지원사업 통합공모 서류심의 결과(인천 꿈다락 문화예술학교, 인천형 문화예술교육 거점 지원)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
    "posted": "2026-03-16",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4397,7 +4424,7 @@
    "title": "2026년도 하반기 트라이보울 정기대관 신청접수 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
    "posted": "2026-03-13",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4433,7 +4460,7 @@
    "title": "2026년 인천문화재단 1차 공개채용 공고 (접수: 3.23.~3.31.)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
    "posted": "2026-03-11",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4442,7 +4469,7 @@
    "title": "2026 인천아트플랫폼 <창작스튜디오 프로젝트> 공모 인터뷰 심의 대상자 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
    "posted": "2026-03-10",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4451,7 +4478,7 @@
    "title": "2026 장애인 문화예술활동 지원사업 공모 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
    "posted": "2026-03-10",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4460,7 +4487,7 @@
    "title": "2026 시민문화활동 <시민X> 기획운영 단체 선정 서류심의 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
    "posted": "2026-03-10",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4469,7 +4496,7 @@
    "title": "2026 생활문화동아리 지원 공모",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
    "posted": "2026-03-09",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4478,7 +4505,7 @@
    "title": "2026 예술창작지원사업 집중지원 최종 선정공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
    "posted": "2026-03-06",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4487,7 +4514,7 @@
    "title": "2026 인천아트플랫폼 <예술가 강사 양성 프로그램> 참여 예술가 공모",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
    "posted": "2026-03-09",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4523,7 +4550,7 @@
    "title": "2026 인천아트플랫폼 <플랫폼 초이스> 참여 작품 공모 선정 결과",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
    "posted": "2026-02-27",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4532,7 +4559,7 @@
    "title": "2026 인천예술인 심리상담 지원 안내 (매월 1~15일 접수)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
    "posted": "2026-02-27",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4541,7 +4568,7 @@
    "title": "2026 찾아가는 문화공연 「요기조기 음악회」 청년 서포터즈 ‘요기조기 크루’ 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
    "posted": "2026-02-26",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4550,7 +4577,7 @@
    "title": "2026 찾아가는 문화공연 「요기조기 음악회」 뮤직 앰배서더 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
    "posted": "2026-02-26",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4559,7 +4586,7 @@
    "title": "(보완) 2026 인천문화재단 「K-Art 청년 창작자 지원」 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
    "posted": "2026-02-25",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4568,7 +4595,7 @@
    "title": "2026년 제1회 인천문화정책포럼 \"인천 고유 문화자산의 발굴과 정책화 전략\" 개최 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
    "posted": "2026-02-25",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4577,7 +4604,7 @@
    "title": "트라이보울 SNS 홍보단 [트라이보울로!] 선정 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=21",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
    "posted": "2026-02-24",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4613,7 +4640,7 @@
    "title": "2026 인천문화재단 예술창작지원사업 집중지원 서류심의 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
    "posted": "2026-02-09",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4622,7 +4649,7 @@
    "title": "트라이보울 전시장 안내원 운영 용역 소액수의 견적제출 공고(2/5~11)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
    "posted": "2026-02-05",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4631,7 +4658,7 @@
    "title": "2026 인천문화재단 예술창작지원사업 공모 심의일정 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
    "posted": "2026-02-03",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4640,7 +4667,7 @@
    "title": "문화유산시설 운영보조 관리 용역 입찰 공고(2/3~10)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
    "posted": "2026-02-03",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4649,7 +4676,7 @@
    "title": "2026년 설 명절 청탁금지법 안내자료 게시",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
    "posted": "2026-01-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4658,7 +4685,7 @@
    "title": "한국근대문학관 2026년 <신바람 동네책방 책담회> 참여서점 모집 공고 (2.2. ~ 2.23.)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
    "posted": "2026-01-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4667,7 +4694,7 @@
    "title": "트라이보울 SNS 홍보단 [트라이보울로!] 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
    "posted": "2026-01-27",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4703,7 +4730,7 @@
    "title": "2026 인천문화재단 뉴스 저작물 이용 및 스크랩 모니터링 소액수의 견적제출 공고(1/20~1/23)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
    "posted": "2026-01-19",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4712,7 +4739,7 @@
    "title": "2026 시민문화활동 시민X 기획운영 단체 공모(~2/6 17:59)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
    "posted": "2026-01-16",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4721,7 +4748,7 @@
    "title": "2026년 상반기 트라이보울 수시대관 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
    "posted": "2026-01-09",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4730,7 +4757,7 @@
    "title": "2026년 공연장상주단체 육성지원사업 선정 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
    "posted": "2026-01-08",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4739,7 +4766,7 @@
    "title": "2026 문화예술교육 매개자 역량강화 과정 - 오픈강의 <우리에겐 여전히 남은 숙제가 있다> 신청 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
    "posted": "2026-01-06",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4748,7 +4775,7 @@
    "title": "2026년 인천공연예술연습공간 상반기 대관운영 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
    "posted": "2025-12-30",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4757,7 +4784,7 @@
    "title": "2025 학교문화예술교육 협력사업 <초등 교급별 프로그램> 기획자 선정 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
    "posted": "2025-12-26",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4784,7 +4811,7 @@
    "title": "2025 문화예술특화거리 점점점 프로젝트 공유회 행사 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
    "posted": "2025-12-18",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4793,7 +4820,7 @@
    "title": "2026년 상반기 트라이보울 정기대관 심의 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
    "posted": "2025-12-17",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4802,7 +4829,7 @@
    "title": "2026 청년예술활동지원 최종 선정 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
    "posted": "2025-12-15",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4811,7 +4838,7 @@
    "title": "2025 공연장상주단체 육성지원사업 성과공유회 개최 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
    "posted": "2025-12-15",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4820,7 +4847,7 @@
    "title": "2026 청년문화예술인력지원사업 2차년도(계속) 지원 최종 선정 결과",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
    "posted": "2025-12-15",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4829,7 +4856,7 @@
    "title": "2026 예술창작지원사업 집중지원 2차년도(다년) 지원 심의결과",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=24",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
    "posted": "2025-12-12",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4856,8 +4883,8 @@
    "title": "한국근대문학관 <신바람 동네책방 책담회> 참여 서점 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
-   "posted": "2026-02-02",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
+   "posted": "2025-12-11",
    "deadline": null,
    "source_id": "ifac-notice"
   },
@@ -4865,7 +4892,7 @@
    "title": "한국근대문학관 청소년문학잡지 <빈칸> 3호가 발간되었습니다.",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
    "posted": "2025-12-11",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4874,7 +4901,7 @@
    "title": "2025 인천 문화예술교육 토론회 개최 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
    "posted": "2025-12-08",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4883,7 +4910,7 @@
    "title": "국립인천해양박물관-인천문화재단 협력 문화예술교육 프로젝트 [성과공유회-인천 앞바다, 예술로 일렁이다] 개최 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
    "posted": "2025-12-04",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4892,7 +4919,7 @@
    "title": "인천아트플랫폼 시민친화 공간개편 리모델링공사 (전기) 소액수의 견적 제출 안내(12/11~12/16)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
    "posted": "2025-12-03",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4901,7 +4928,7 @@
    "title": "인천아트플랫폼 시민친화 공간개편 리모델링공사 진행에 따른 폐기물 처리 용역 소액수의 견적 제출 안내(12/4~12/9)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
    "posted": "2025-12-03",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4910,7 +4937,7 @@
    "title": "2026 공연장상주단체 육성지원사업 공모",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=25",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
    "posted": "2025-11-27",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4937,7 +4964,7 @@
    "title": "제4회 인천문화정책포럼 <제3차 인천광역시 지역문화진흥 시행계획-인천형 지역문화 진흥 정책의 방향성> 개최 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
    "posted": "2025-11-26",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4946,7 +4973,7 @@
    "title": "<트라이보울 시리즈 - 다중주파: 셀라 Selah, 바라로프트> 공연 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
    "posted": "2025-11-26",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4955,7 +4982,7 @@
    "title": "인천미술은행 개방형 수장고 조성 공사(건축,기계) 소액수의 견적제출 공고(11/26~12/2)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
    "posted": "2025-11-26",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4964,7 +4991,7 @@
    "title": "2025 문화예술교육 기록 워크숍 <우리에겐 아직 남은 숙제가 있다> 신청 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
    "posted": "2025-11-25",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4973,7 +5000,7 @@
    "title": "2025 인천 문화예술교육 단체 운영 사례공유회 <지원사업 N년차, 그다음?> 신청 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
    "posted": "2025-11-25",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4982,7 +5009,7 @@
    "title": "2026 청년예술활동지원 서류심의 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
    "posted": "2025-11-25",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -4991,7 +5018,7 @@
    "title": "2026 예술창작지원사업 공모(설명회 11.26. / 접수 12. 4. ~ 12. 26.)",
    "org": "인천문화재단",
    "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
    "posted": "2025-11-21",
    "deadline": null,
    "source_id": "ifac-notice"
@@ -5006,49 +5033,22 @@
    "source_id": "ifac-notice"
   },
   {
-   "title": "2026 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
+   "title": "2027 인천문화재단 문화예술교육 지원사업 공모 일정 및 주요 변경사항 안내",
    "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
-   "posted": "2025-11-17",
+   "via": "인천문화재단 지원사업 공고",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
+   "posted": "2026-12-18",
    "deadline": null,
-   "source_id": "ifac-notice"
+   "source_id": "ifac-support"
   },
   {
-   "title": "인천 문화예술교육 지원사업 정산보고서 관련 회계검증기관 공모 선정 결과 공고",
+   "title": "인천예술인 심리상담 지원 협력기관 선정결과 공고",
    "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
-   "posted": "2025-11-17",
+   "via": "인천문화재단 지원사업 공고",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
+   "posted": "2026-12-23",
    "deadline": null,
-   "source_id": "ifac-notice"
-  },
-  {
-   "title": "2026년 상반기 트라이보울 정기대관 공고",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
-   "posted": "2025-11-14",
-   "deadline": null,
-   "source_id": "ifac-notice"
-  },
-  {
-   "title": "2025 우현상 수상자 선정 공고",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
-   "posted": "2025-11-14",
-   "deadline": null,
-   "source_id": "ifac-notice"
-  },
-  {
-   "title": "2025 미술활성화기획 인천미술은행 소장품 구입 공모 선정결과",
-   "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
-   "posted": "2025-11-14",
-   "deadline": null,
-   "source_id": "ifac-notice"
+   "source_id": "ifac-support"
   },
   {
    "title": "2027 예술창작지원사업 집중지원 2차년도(다년) 지원 심의결과",
@@ -5065,24 +5065,6 @@
    "via": "인천문화재단 지원사업 공고",
    "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
    "posted": "2026-12-10",
-   "deadline": null,
-   "source_id": "ifac-support"
-  },
-  {
-   "title": "2027 예술창작지원사업 공모 공고 (설명회 11.27. / 접수 12.1.~23.)",
-   "org": "인천문화재단",
-   "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
-   "posted": "2026-11-23",
-   "deadline": null,
-   "source_id": "ifac-support"
-  },
-  {
-   "title": "2027 공연장상주단체 육성지원사업 공모 공고",
-   "org": "인천문화재단",
-   "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
-   "posted": "2026-11-23",
    "deadline": null,
    "source_id": "ifac-support"
   },
@@ -5114,6 +5096,24 @@
    "source_id": "ifac-support"
   },
   {
+   "title": "2027 예술창작지원사업 공모 공고 (설명회 11.27. / 접수 12.1.~23.)",
+   "org": "인천문화재단",
+   "via": "인천문화재단 지원사업 공고",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
+   "posted": "2026-11-23",
+   "deadline": null,
+   "source_id": "ifac-support"
+  },
+  {
+   "title": "2027 공연장상주단체 육성지원사업 공모 공고",
+   "org": "인천문화재단",
+   "via": "인천문화재단 지원사업 공고",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
+   "posted": "2026-11-23",
+   "deadline": null,
+   "source_id": "ifac-support"
+  },
+  {
    "title": "2026 인천미술은행 소장품 구입 공모 심의 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
@@ -5135,7 +5135,7 @@
    "title": "인천예술인 심리상담 지원 협력기관 공모(11/16~12/1)",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=2",
    "posted": "2026-11-16",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5144,7 +5144,7 @@
    "title": "2027 인천문화재단 예술창작지원사업 주요 개편사항 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=2",
    "posted": "2026-11-12",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5153,7 +5153,7 @@
    "title": "2027 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=2",
    "posted": "2026-11-03",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5162,7 +5162,7 @@
    "title": "2026 인천 대표공연 콘텐츠 유통활성화 지원 최종 선정 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=2",
    "posted": "2026-10-30",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5171,7 +5171,7 @@
    "title": "2026 인천 대표공연 콘텐츠 유통활성화 인터뷰심의 대상 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=2",
    "posted": "2026-10-21",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5225,7 +5225,7 @@
    "title": "2027 인천문화재단 청년예술활동지원 공모 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=2",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=3",
    "posted": "2026-09-22",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5234,7 +5234,7 @@
    "title": "인천 대표공연 콘텐츠 유통활성화 지원 공모",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=2",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=3",
    "posted": "2026-09-02",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5243,7 +5243,7 @@
    "title": "2026 인천미술은행 소장품 구입 공모 (접수: 8/28 10:00 ~ 9/18 17:59)",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=2",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=3",
    "posted": "2026-08-27",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5252,7 +5252,7 @@
    "title": "2026 서울 무역센터(코엑스) 연계 미디어아트 작품 공모 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=2",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=3",
    "posted": "2026-08-05",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5261,7 +5261,7 @@
    "title": "2026 지역 문화예술교육 성장 지원 최종 선정 결과 및 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=2",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=3",
    "posted": "2026-06-25",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5303,7 +5303,7 @@
    "source_id": "ifac-support"
   },
   {
-   "title": "테스트 2026-06-02 270 테스트 페이지",
+   "title": "테스트 2026-06-02 273 테스트 페이지",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
    "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=3",
@@ -5315,7 +5315,7 @@
    "title": "2026 지역 문화예술교육 성장 지원 '인천문화예술교육 스위치 온(Switch on)' 공모",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=3",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=4",
    "posted": "2026-06-02",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5324,7 +5324,7 @@
    "title": "2026 인천예술인 상해보험 지원 안내",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=3",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=4",
    "posted": "2026-05-29",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5333,7 +5333,7 @@
    "title": "2026 예술창작생애지원(시각/공연) 인터뷰심의 대상 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=3",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=4",
    "posted": "2026-05-22",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5342,7 +5342,7 @@
    "title": "2026 인천문화재단 「K-Art 청년 창작자 지원」 추가 선정 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=3",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=4",
    "posted": "2026-05-21",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5351,7 +5351,7 @@
    "title": "2026 인천문화재단 「K-Art 청년 창작자 지원」 선정 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=3",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=4",
    "posted": "2026-05-15",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5405,7 +5405,7 @@
    "title": "2026 인천예술인 창작공간 임차료 지원 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=4",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=5",
    "posted": "2026-04-09",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5414,7 +5414,7 @@
    "title": "2026 예술창작생애지원(생애처음/원로) 공모 (접수: 4/13 10:00 ~ 4/29 17:59)",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=4",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=5",
    "posted": "2026-04-09",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5423,7 +5423,7 @@
    "title": "2026 인천아트플랫폼 <예술가 강사 양성 프로그램> 참여 예술가 공모 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=4",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=5",
    "posted": "2026-04-08",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5432,7 +5432,7 @@
    "title": "2026 인천아트플랫폼 <창작스튜디오 프로젝트> 공모 최종 심의 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=4",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=5",
    "posted": "2026-04-06",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5441,7 +5441,7 @@
    "title": "(재공고) 2026 인천문화재단 「K-Art 청년 창작자 지원」 추가 접수",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=4",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=5",
    "posted": "2026-04-03",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5495,7 +5495,7 @@
    "title": "2026 인천아트플랫폼 <창작스튜디오 프로젝트> 공모 인터뷰 심의 대상자 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=5",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=6",
    "posted": "2026-03-10",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5504,7 +5504,7 @@
    "title": "2026 장애인 문화예술활동 지원사업 공모 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=5",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=6",
    "posted": "2026-03-10",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5513,7 +5513,7 @@
    "title": "2026 시민문화활동 <시민X> 기획운영 단체 선정 서류심의 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=5",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=6",
    "posted": "2026-03-10",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5522,7 +5522,7 @@
    "title": "2026 생활문화동아리 지원 공모",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=5",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=6",
    "posted": "2026-03-09",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5531,7 +5531,7 @@
    "title": "2026 예술창작지원사업 집중지원 최종 선정공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=5",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=6",
    "posted": "2026-03-06",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5585,7 +5585,7 @@
    "title": "2026 인천예술인 심리상담 지원 안내 (매월 1~15일 접수)",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=6",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
    "posted": "2026-02-27",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5594,7 +5594,7 @@
    "title": "2026 찾아가는 문화공연 「요기조기 음악회」 청년 서포터즈 ‘요기조기 크루’ 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=6",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
    "posted": "2026-02-26",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5603,7 +5603,7 @@
    "title": "2026 찾아가는 문화공연 「요기조기 음악회」 뮤직 앰배서더 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=6",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
    "posted": "2026-02-26",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5612,7 +5612,7 @@
    "title": "(보완) 2026 인천문화재단 「K-Art 청년 창작자 지원」 모집 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=6",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
    "posted": "2026-02-25",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5621,7 +5621,7 @@
    "title": "2026 인천 문화예술교육 지원사업 통합 공모(온라인사업설명회 2.12. /접수 2.19.~3.5.)",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=6",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
    "posted": "2026-02-09",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5675,7 +5675,7 @@
    "title": "2026 시민문화활동 시민X 기획운영 단체 공모(~2/6 17:59)",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
    "posted": "2026-01-16",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5684,7 +5684,7 @@
    "title": "2026년 공연장상주단체 육성지원사업 선정 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
    "posted": "2026-01-08",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5693,7 +5693,7 @@
    "title": "2025 학교문화예술교육 협력사업 <초등 교급별 프로그램> 기획자 선정 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
    "posted": "2025-12-26",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5702,7 +5702,7 @@
    "title": "2026년 인천 가치와 문화가 담긴 공연콘텐츠 개발육성사업 지원 작품 선정 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
    "posted": "2025-12-18",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5747,7 +5747,7 @@
    "title": "2026 공연장상주단체 육성지원사업 공모",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=9",
    "posted": "2025-11-27",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5756,7 +5756,7 @@
    "title": "2026 청년예술활동지원 서류심의 결과 공고",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=9",
    "posted": "2025-11-25",
    "deadline": null,
    "source_id": "ifac-support"
@@ -5765,28 +5765,19 @@
    "title": "2026 예술창작지원사업 공모(설명회 11.26. / 접수 12. 4. ~ 12. 26.)",
    "org": "인천문화재단",
    "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
+   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=9",
    "posted": "2025-11-21",
    "deadline": null,
    "source_id": "ifac-support"
   },
   {
-   "title": "2026 공연장상주단체 육성지원사업 참여 공연장 모집 공고",
-   "org": "인천문화재단",
-   "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
-   "posted": "2025-11-17",
+   "title": "[인천디자인교육센터] 2027년 1월 재직자 대상 무료 디자인교육 안내 인천디자인교육센터",
+   "org": "인천 문화기관",
+   "via": "인천문화재단 타 기관 지원사업",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=1",
+   "posted": "2026-12-22",
    "deadline": null,
-   "source_id": "ifac-support"
-  },
-  {
-   "title": "2025 미술활성화기획 인천미술은행 소장품 구입 공모 선정결과",
-   "org": "인천문화재단",
-   "via": "인천문화재단 지원사업 공고",
-   "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
-   "posted": "2025-11-14",
-   "deadline": null,
-   "source_id": "ifac-support"
+   "source_id": "ifac-other"
   },
   {
    "title": "[주안영상미디어센터]2026 아카이브 전시 'ON-AIR : 퍼져나가는 주파수의 파동!' 주안영상미디어센터",
@@ -5873,7 +5864,7 @@
    "title": "[연세대학교] 11/7(토) 양자컴퓨팅 무료 특별강연 및 양자컴퓨터 견학 안내 연세대학교 양자사업단",
    "org": "인천 문화기관",
    "via": "인천문화재단 타 기관 지원사업",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=1",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=2",
    "posted": "2026-10-26",
    "deadline": null,
    "source_id": "ifac-other"
@@ -5963,7 +5954,7 @@
    "title": "[인천디자인교육센터] 2026년 9월 재직자 대상 무료 디자인교육 안내 인천디자인교육센터",
    "org": "인천 문화기관",
    "via": "인천문화재단 타 기관 지원사업",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=2",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=3",
    "posted": "2026-08-19",
    "deadline": null,
    "source_id": "ifac-other"
@@ -6053,7 +6044,7 @@
    "title": "아트센터인천 기간제근로자 채용 재공고 인천경제자유구역청 아트센터인천",
    "org": "인천 문화기관",
    "via": "인천문화재단 타 기관 지원사업",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=3",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=4",
    "posted": "2026-07-23",
    "deadline": null,
    "source_id": "ifac-other"
@@ -6134,7 +6125,7 @@
    "title": "[인천디자인교육센터] 2026년 6월 재직자 대상 무료 디자인교육 안내 인천디자인교육센터",
    "org": "인천 문화기관",
    "via": "인천문화재단 타 기관 지원사업",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=4",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=5",
    "posted": "2026-05-19",
    "deadline": null,
    "source_id": "ifac-other"
@@ -6224,7 +6215,7 @@
    "title": "[인천디자인교육센터] 2026년 4월 재직자 대상 무료 디자인교육 안내 인천디자인교육센터",
    "org": "인천 문화기관",
    "via": "인천문화재단 타 기관 지원사업",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=5",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=6",
    "posted": "2026-03-20",
    "deadline": null,
    "source_id": "ifac-other"
@@ -6314,7 +6305,7 @@
    "title": "[인천디자인교육센터] 2026년 3월 재직자 대상 무료 디자인교육 안내 인천디자인교육센터",
    "org": "인천 문화기관",
    "via": "인천문화재단 타 기관 지원사업",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=6",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=7",
    "posted": "2026-02-13",
    "deadline": null,
    "source_id": "ifac-other"
@@ -6404,7 +6395,7 @@
    "title": "[공모안내] 2026년도 인천수봉문화회관 기획공연 & 기획전시 공모 인천수봉문화회관",
    "org": "인천 문화기관",
    "via": "인천문화재단 타 기관 지원사업",
-   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=7",
+   "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=8",
    "posted": "2026-01-07",
    "deadline": null,
    "source_id": "ifac-other"
