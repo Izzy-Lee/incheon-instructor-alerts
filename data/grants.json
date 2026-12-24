@@ -1219,5 +1219,29 @@
   "mine": false,
   "first_seen": "2026-12-24",
   "last_seen": "2026-12-24"
+ },
+ "562fd9f31ae2": {
+  "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고 모두의 창업 프로젝트 창업진흥원 조회 26,603",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180006",
+  "posted": "2027-01-14",
+  "deadline": "2027-01-14",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ "6d7949300622": {
+  "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 24,140",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
+  "posted": "2026-12-29",
+  "deadline": "2026-12-29",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
  }
 }
