@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-27 22:18",
+ "updated": "2026-12-28 00:52",
  "watch": [
   "ifac-notice",
+  "ifac-other",
   "ifac-support",
   "kstartup"
  ],
