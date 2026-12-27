@@ -130,7 +130,7 @@
   "category": "관광·판로·마케팅",
   "mine": true,
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "55bcb3fddf06": {
   "title": "[인천] 2026년 시제품제작 장비 (3D 프린팅) 공동활용 지원 공고",
@@ -142,7 +142,7 @@
   "category": "여성·소상공인·기업",
   "mine": false,
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "f88ae6c04e96": {
   "title": "2026년 유니버설디자인리빙랩 제품 사용성조사 장비 공동활용 지원안내 공고",
@@ -154,7 +154,7 @@
   "category": "디자인·상품·콘텐츠",
   "mine": true,
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "c9c589550ff3": {
   "title": "[인천] 2026년 가상융합산업 콘텐츠 제작 장비 임차지원 공고(인천 가상융합산업 혁신센터)",
@@ -166,7 +166,7 @@
   "category": "디자인·상품·콘텐츠",
   "mine": true,
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "ee0d357d1285": {
   "title": "2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
@@ -202,7 +202,7 @@
   "category": "관광·판로·마케팅",
   "mine": true,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "baabdf8a10c1": {
   "title": "[숭실대학교 캠퍼스타운] 프로그래밍 머슬캠프: 인공지능과 데이터 활용과정 참여자 모집",
@@ -326,7 +326,7 @@
   "category": "예술·창작·교육",
   "mine": true,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "a301b12edd79": {
   "title": "공지사항 2027년 지역국립박물관 문화향연 「나의 박물관(MYSEUM) : 퓨전국악」 예술단체 후보군 모집 공고",
@@ -411,7 +411,7 @@
   "category": "여성·소상공인·기업",
   "mine": false,
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "412f061722b1": {
   "title": "2026년 인천 피지컬 AI 모사·가상환경 실증 지원사업 참여기업 모집 공고",
@@ -974,7 +974,7 @@
   "category": "예술·창작·교육",
   "mine": true,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "819195cc317e": {
   "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고 모두의 창업 프로젝트 창업진흥원 조회 22,651",
@@ -1205,7 +1205,7 @@
   "category": "여성·소상공인·기업",
   "mine": false,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "089ad99f8e20": {
   "title": "[인천] 2026년 연구장비 공동활용 지원사업 모집 연장 공고",
@@ -1218,7 +1218,7 @@
   "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  "bed552fa9ed7": {
   "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 25,325",
@@ -1415,6 +1415,18 @@
  },
  "da693dc0a6fd": {
   "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 29,285",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
+  "posted": "2026-12-29",
+  "deadline": "2026-12-29",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ "c2a23fa9bd10": {
+  "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 29,708",
   "org": "K-Startup",
   "via": "K-Startup 모집중 공고",
   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
