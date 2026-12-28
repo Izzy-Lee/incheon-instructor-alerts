@@ -1,0 +1,21 @@
+name: backfill-stats
+on:
+  workflow_dispatch:
+    inputs:
+      year: {description: "연도", required: false, default: "2026"}
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q -r requirements.txt
+      - run: python scripts/backfill_stats.py
+        env:
+          YEAR: ${{ inputs.year }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stats
+          path: out/stats_2026.json
