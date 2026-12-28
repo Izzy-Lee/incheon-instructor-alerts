@@ -194,6 +194,8 @@ def _parse_links_page(src, seen):
     out = []
     for a in soup.find_all("a"):
         text = (tidy_title if src.get("tidy") else clean)(a.get("title") if (a.get_text(strip=True).endswith("...") and a.get("title")) else a.get_text(" "))
+        if src.get("title_strip"):  # 제목 링크에 날짜·조회수까지 붙어 오는 게시판
+            text = re.sub(src["title_strip"], "", text).strip()
         if len(text) < 6:
             continue
         row = a.find_parent(["tr", "li"])

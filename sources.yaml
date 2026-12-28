@@ -108,6 +108,7 @@
   org: (재)연수구청소년재단
   type: links
   url: https://yeonsuy.or.kr/boards/recruitment
+  title_strip: '\s*\d*\s*\|\s*20\d\d\..*$'
 
 - id: ysycc-notice
   name: 연수청소년문화의집 공지사항
