@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-28 10:06",
+ "updated": "2026-12-28 10:52",
  "status": [
+  {
+   "name": "인천관광공사 공지사항",
+   "ok": true,
+   "total": 10,
+   "hits": 1
+  },
+  {
+   "name": "인천콘텐츠코리아랩 공지",
+   "ok": true,
+   "total": 12,
+   "hits": 0
+  },
+  {
+   "name": "인천테크노파크 지원사업",
+   "ok": true,
+   "total": 10,
+   "hits": 5
+  },
+  {
+   "name": "드림파크문화재단 알림마당",
+   "ok": true,
+   "total": 14,
+   "hits": 0
+  },
+  {
+   "name": "인천관광기업지원센터 공지",
+   "ok": true,
+   "total": 14,
+   "hits": 1
+  },
   {
    "name": "K-Startup 모집중 공고",
    "ok": true,
@@ -24,6 +54,72 @@
    "ok": true,
    "total": 10,
    "hits": 2
+  },
+  {
+   "name": "미추홀구립도서관 공지",
+   "ok": true,
+   "total": 9,
+   "hits": 1
+  },
+  {
+   "name": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
+   "ok": true,
+   "total": 12,
+   "hits": 3
+  },
+  {
+   "name": "인천시설공단 새소식",
+   "ok": true,
+   "total": 55,
+   "hits": 1
+  },
+  {
+   "name": "인천 비즈오케이 기업지원사업",
+   "ok": true,
+   "total": 36,
+   "hits": 0
+  },
+  {
+   "name": "기업마당 지원사업 (인천)",
+   "ok": true,
+   "total": 40,
+   "hits": 7
+  },
+  {
+   "name": "인천디자인지원센터 사업공고",
+   "ok": true,
+   "total": 22,
+   "hits": 1
+  },
+  {
+   "name": "한국공예디자인문화진흥원 사업공모",
+   "ok": true,
+   "total": 10,
+   "hits": 0
+  },
+  {
+   "name": "인천소상공인종합지원센터 공지",
+   "ok": true,
+   "total": 23,
+   "hits": 1
+  },
+  {
+   "name": "국립박물관문화재단 공지 (뮷즈 공모)",
+   "ok": true,
+   "total": 14,
+   "hits": 3
+  },
+  {
+   "name": "국가유산진흥원 공지 (K-Heritage 상품공모)",
+   "ok": true,
+   "total": 10,
+   "hits": 1
+  },
+  {
+   "name": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "ok": true,
+   "total": 58,
+   "hits": 16
   }
  ],
  "postings": [
@@ -447,7 +543,7 @@
   {
    "title": "동국대학교 창업보육센터 - 입주기업 모집",
    "org": "뉴본(아크디제이)",
-   "kind": "뉴스레터 305호",
+   "kind": "뉴스레터 306호",
    "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
    "url": "https://www.k-startup.go.kr/web/s/shJZCCYhmL",
    "posted": null,
@@ -866,6 +962,18 @@
    "last_seen": "2026-12-28"
   },
   {
+   "title": "「2027년 초격차 스타트업 프로젝트」민간검증 트랙 대ㆍ중견기업 추천공고 초격차 스타트업 프로젝트 창업진흥원 조회 32,109",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
+   "posted": "2026-12-29",
+   "deadline": "2026-12-29",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
    "title": "「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -988,7 +1096,7 @@
   {
    "title": "2027년 도쿄 반려동물용품 전시회 - 한국관 참가",
    "org": "뉴본(아크디제이)",
-   "kind": "뉴스레터 305호",
+   "kind": "뉴스레터 306호",
    "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128416",
    "posted": null,
@@ -1011,6 +1119,19 @@
    "last_seen": "2026-12-28"
   },
   {
+   "title": "서귀포 스타트업타운 - 입주기업 3기 모집",
+   "org": "뉴본(아크디제이)",
+   "kind": "뉴스레터 306호",
+   "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "url": "https://www.k-startup.go.kr/web/s/YYscV7YhmL",
+   "posted": null,
+   "deadline": "2027-01-03",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
    "title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -1020,6 +1141,19 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-11",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "미국암연구학회(AACR) 연례회의 - 참가 기업 모집",
+   "org": "뉴본(아크디제이)",
+   "kind": "뉴스레터 306호",
+   "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128505",
+   "posted": null,
+   "deadline": "2027-01-07",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
   },
   {
@@ -1036,6 +1170,19 @@
    "last_seen": "2026-12-28"
   },
   {
+   "title": "태국 방콕 농수산식품 무역사절단 - 참가 모집",
+   "org": "뉴본(아크디제이)",
+   "kind": "뉴스레터 306호",
+   "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128498",
+   "posted": null,
+   "deadline": "2027-01-10",
+   "category": "기타",
+   "mine": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
    "title": "2027년 ICT 학점연계 프로젝트 인턴십 참여 기업 모집",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -1045,6 +1192,19 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-19",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "ICT 학점연계 프로젝트 - 인턴십 참여기업 모집",
+   "org": "뉴본(아크디제이)",
+   "kind": "뉴스레터 306호",
+   "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "url": "https://www.k-startup.go.kr/web/s/qkNBWDYhmL",
+   "posted": null,
+   "deadline": "2027-01-12",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
   },
   {
@@ -1058,6 +1218,19 @@
    "category": "예술·창작·교육",
    "mine": true,
    "first_seen": "2026-12-15",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "네덜란드 프라이빗 라벨 전시회 - 용인 기업 모집",
+   "org": "뉴본(아크디제이)",
+   "kind": "뉴스레터 306호",
+   "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128510",
+   "posted": null,
+   "deadline": "2027-01-13",
+   "category": "예술·창작·교육",
+   "mine": true,
+   "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
   },
   {
@@ -1183,7 +1356,7 @@
   {
    "title": "모두의 창업 프로젝트 - 멘토기관 모집",
    "org": "뉴본(아크디제이)",
-   "kind": "뉴스레터 305호",
+   "kind": "뉴스레터 306호",
    "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
    "url": "https://www.k-startup.go.kr/web/s/cFmoBtYhmL",
    "posted": null,
@@ -1386,6 +1559,19 @@
    "last_seen": "2026-12-28"
   },
   {
+   "title": "광진경제허브센터 - 신규 입주기업 모집",
+   "org": "뉴본(아크디제이)",
+   "kind": "뉴스레터 306호",
+   "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "url": "https://www.k-startup.go.kr/web/s/bR4jV7YhmL",
+   "posted": null,
+   "deadline": "2027-01-17",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
    "title": "2027년 무형유산 징검다리 교실 지원 사업 공모 안내",
    "org": "국가유산진흥원",
    "via": "국가유산진흥원 공지 (K-Heritage 상품공모)",
@@ -1414,7 +1600,7 @@
   {
    "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고",
    "org": "K-Startup",
-   "via": "K-Startup 모집중 공고",
+   "via": "K-Startup 모집중 공고, 뉴본 뉴스레터 (주간 스타트업 정책 모음)",
    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009",
    "posted": "2027-12-31",
    "deadline": "2027-12-31",
@@ -1487,6 +1673,48 @@
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-24",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "2027년 미래내일 일경험(인턴형) 참여기업 모집공고",
+   "org": "뉴본(아크디제이)",
+   "kind": "뉴스레터 306호",
+   "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128496",
+   "posted": null,
+   "deadline": null,
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "dl_checked": 3,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "시니어 인턴십 참여기업 - 1인 450만원(예산소진시)",
+   "org": "뉴본(아크디제이)",
+   "kind": "뉴스레터 306호",
+   "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128521",
+   "posted": null,
+   "deadline": null,
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "dl_checked": 3,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "2027년 중소기업 기술개발 지원사업 - 통합공고",
+   "org": "뉴본(아크디제이)",
+   "kind": "뉴스레터 306호",
+   "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128517",
+   "posted": null,
+   "deadline": null,
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "dl_checked": 3,
+   "first_seen": "2026-12-28",
    "last_seen": "2026-12-28"
   }
  ]

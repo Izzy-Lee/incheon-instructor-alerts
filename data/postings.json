@@ -1303,7 +1303,7 @@
  "63a4bf93d2ce": {
   "title": "2027년 인천광역시 여성의광장 교육강사 공개모집(추가) 공고",
   "org": "인천여성의광장",
-  "via": "인천 여성의광장 공지, 인천시 고시공고(강사)",
+  "via": "인천 여성의광장 공지",
   "url": "https://www.incheon.go.kr/wp/WP020101/3094773",
   "posted": "2026-11-13",
   "deadline": "2027-01-04",
@@ -5052,5 +5052,31 @@
   "mine": false,
   "first_seen": "2026-12-26",
   "last_seen": "2026-12-27"
+ },
+ "c6fae5c7722e": {
+  "title": "인천도서관 2027년 상반기 정규강좌, 독서회, 장애인 프로그램 운영 강사 모집공고",
+  "org": "인천광역시",
+  "via": "인천시 고시공고(강사)",
+  "url": "https://www.incheon.go.kr/IC010307/view?sno=69368&gosigbn=A&curPage=1&srchTitle=%EA%B0%95%EC%82%AC",
+  "posted": "2026-12-28",
+  "deadline": "2027-01-07",
+  "category": "주민자치·평생교육",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ "07a4d4835a66": {
+  "title": "마전도서관 2027년도 상반기 정규강좌 및 독서회 운영 강사 모집공고",
+  "org": "인천광역시",
+  "via": "인천시 고시공고(강사)",
+  "url": "https://www.incheon.go.kr/IC010307/view?sno=69355&gosigbn=A&curPage=1&srchTitle=%EA%B0%95%EC%82%AC",
+  "posted": "2026-12-28",
+  "deadline": "2027-01-07",
+  "category": "주민자치·평생교육",
+  "mine": false,
+  "dl_checked": 3,
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
  }
 }
