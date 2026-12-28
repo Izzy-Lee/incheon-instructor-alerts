@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       year: {description: "연도", required: false, default: "2026"}
+permissions:
+  contents: write
 jobs:
   stats:
     runs-on: ubuntu-latest
@@ -19,3 +21,15 @@ jobs:
         with:
           name: stats
           path: out/stats_2026.json
+      - name: 결과를 stats 브랜치에 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          cp out/stats_2026.json /tmp/stats.json
+          git checkout --orphan stats
+          git rm -rq --cached . || true
+          rm -rf ./* .github 2>/dev/null || true
+          cp /tmp/stats.json stats_2026.json
+          git add stats_2026.json
+          git commit -qm "2026 공고 통계 원자료"
+          git push -f origin stats
