@@ -1,91 +1,13 @@
 {
- "updated": "2026-12-28 22:58",
+ "updated": "2026-12-29 04:37",
  "status": [
   {
    "name": "나라장터 입찰공고",
    "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.g2b.go.kr', port=443): Read timed out. (read timeout=40)"
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.g2b.go.kr', port=443): Read timed out."
   }
  ],
  "postings": [
-  {
-   "title": "장기초등학교 2027학년도 방과후학교 프로그램 운영 용역",
-   "org": "경기도교육청 경기도김포교육청 장기초등학교",
-   "kind": "일반용역 · 21,310만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849302&bidPbancOrd=000",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-14",
-   "category": "방과후·늘봄 위탁운영",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "2027학년도 사우초등학교 방과후학교 프로그램 운영 용역 2단계[규격·가격 분리 동시] 입찰 공고",
-   "org": "경기도김포교육청 사우초등학교",
-   "kind": "일반용역 · 17,881만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847840&bidPbancOrd=000",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-14",
-   "category": "방과후·늘봄 위탁운영",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "2027학년도 솔터초등학교 방과후학교 프로그램 운영 용역",
-   "org": "경기도교육청 경기도김포교육지원청 솔터초등학교",
-   "kind": "일반용역 · 39,450만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829705&bidPbancOrd=000",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-14",
-   "category": "방과후·늘봄 위탁운영",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "2027학년도 향산초등학교 방과후학교 프로그램 운영 용역",
-   "org": "경기도교육청 경기도김포교육지원청 향산초등학교",
-   "kind": "일반용역 · 48,967만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847569&bidPbancOrd=000",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-14",
-   "category": "방과후·늘봄 위탁운영",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "2027학년도 인천청천초등학교 방과후학교 및 맞춤형프로그램 운영 용역 2단계 [규격·가격 동시] 입찰 공고",
-   "org": "인천광역시북부교육청 인천청천초등학교",
-   "kind": "일반용역 · 42,763만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845690&bidPbancOrd=000",
-   "posted": "2026-11-20",
-   "deadline": "2026-12-14",
-   "category": "방과후·늘봄 위탁운영",
-   "mine": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "title": "2027 청라하늘대교(SKY184) 체험시설 운영 및 관리 용역",
-   "org": "인천관광공사",
-   "kind": "일반용역 · 56,890만원 · 인천·근교",
-   "via": "나라장터 입찰공고",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869256&bidPbancOrd=000",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-14",
-   "category": "교육·체험·문화예술",
-   "mine": true,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-09"
-  },
   {
    "title": "2027학년도 김포한가람초 방과후학교 프로그램 운영 위탁 업체 선정",
    "org": "경기도교육청 경기도김포교육지원청 김포한가람초등학교",
