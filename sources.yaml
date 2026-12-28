@@ -103,6 +103,24 @@
   type: afterschool
   url: https://www.afterschool.or.kr/academy/recruit
 
+- id: yeonsuy-recruit
+  name: 연수구청소년재단 채용안내 (연수구청소년센터 등)
+  org: (재)연수구청소년재단
+  type: links
+  url: https://yeonsuy.or.kr/boards/recruitment
+
+- id: ysycc-notice
+  name: 연수청소년문화의집 공지사항
+  org: 연수청소년문화의집
+  type: links
+  url: http://www.ysycc.kr/cgi/board.html?class=bbs01
+
+- id: yeonsu-job-public
+  name: 연수일자리센터 채용정보(공공분야)
+  org: 연수구
+  type: links
+  url: https://www.yeonsu.go.kr/job/employment/public.asp
+
 - id: imfm-hire
   name: 미추홀구시설관리공단 채용공고
   org: 미추홀구시설관리공단
