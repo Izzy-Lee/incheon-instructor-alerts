@@ -134,19 +134,19 @@
   "title": "인천도서관 2027년 상반기 정규강좌, 독서회, 장애인 프로그램 운영 강사 모집공고",
   "url": "https://www.incheon.go.kr/IC010307/view?sno=69368&gosigbn=A&curPage=1&srchTitle=%EA%B0%95%EC%82%AC",
   "folderName": "2027-01-07 인천광역시 - 인천도서관 2027년 상반기 정규강좌, 독서회, 장애인 프로그램 운영 강사 모집공고",
-  "tries": 4,
-  "at": "2026-12-29 21:21",
+  "tries": 5,
+  "at": "2026-12-30 05:26",
   "status": "failed",
-  "note": "HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /IC010307/view?sno=69368&gosigbn=A&curPage=1&srchTitle=%EA%B0%95%EC%82%AC (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x7f825a769d60>, 'Connection to www.incheon.go.kr t"
+  "note": "첨부파일을 못 찾음 (페이지 192,832자, 제목 '홈>인천소식>고시/공고/시보>고시공고(시도행정연계)>\r\n\t\t\r\n \t\t\t|')"
  },
  "07a4d4835a66": {
   "key": "마전도서관2027년도상반기정규강좌및독서회운영강사모집공고",
   "title": "마전도서관 2027년도 상반기 정규강좌 및 독서회 운영 강사 모집공고",
   "url": "https://www.incheon.go.kr/IC010307/view?sno=69355&gosigbn=A&curPage=1&srchTitle=%EA%B0%95%EC%82%AC",
   "folderName": "2027-01-07 인천광역시 - 마전도서관 2027년도 상반기 정규강좌 및 독서회 운영 강사 모집공고",
-  "tries": 4,
-  "at": "2026-12-29 21:22",
+  "tries": 5,
+  "at": "2026-12-30 05:27",
   "status": "failed",
-  "note": "HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /IC010307/view?sno=69355&gosigbn=A&curPage=1&srchTitle=%EA%B0%95%EC%82%AC (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x7f825a769c10>, 'Connection to www.incheon.go.kr t"
+  "note": "HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /IC010307/view?sno=69355&gosigbn=A&curPage=1&srchTitle=%EA%B0%95%EC%82%AC (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x7f15f992a2a0>, 'Connection to www.incheon.go.kr t"
  }
 }
