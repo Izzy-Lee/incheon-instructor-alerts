@@ -1017,7 +1017,7 @@
  "a8f27d978a26": {
   "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고",
   "org": "K-Startup",
-  "via": "K-Startup 모집중 공고, 뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+  "via": "K-Startup 모집중 공고",
   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009",
   "posted": "2027-12-31",
   "deadline": "2027-12-31",
@@ -1674,6 +1674,43 @@
   "deadline": "2027-01-14",
   "category": "여성·소상공인·기업",
   "mine": false,
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29"
+ },
+ "3b569e114c54": {
+  "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고 모두의 창업 프로젝트 창업진흥원 조회 18,077",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030",
+  "posted": "2027-01-14",
+  "deadline": "2027-01-14",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29"
+ },
+ "d705f6961f34": {
+  "title": "2027년도 『산업융합 신제품 적합성 인증(융합특례인증)』 신청 기업 모집 공고",
+  "org": "K-Startup",
+  "via": "K-Startup 모집중 공고",
+  "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180034",
+  "posted": "2026-12-29",
+  "deadline": "2027-01-22",
+  "category": "여성·소상공인·기업",
+  "mine": false,
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29"
+ },
+ "51191c814418": {
+  "title": "2027 인천아트플랫폼 창작스튜디오 입주예술가 공모",
+  "org": "인천문화재단",
+  "via": "인천문화재단 재단소식",
+  "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
+  "posted": "2027-01-15",
+  "deadline": null,
+  "category": "예술·창작·교육",
+  "mine": true,
+  "dl_checked": 3,
   "first_seen": "2026-12-29",
   "last_seen": "2026-12-29"
  }
