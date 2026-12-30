@@ -130,7 +130,7 @@
   "category": "디자인·상품·콘텐츠",
   "mine": true,
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-31"
+  "last_seen": "2026-12-30"
  },
  "017960931670": {
   "title": "[인천] 중국 선양시 온ㆍ오프라인 입점 지원사업 연계 지원 참가업체 모집 공고",
@@ -1712,8 +1712,8 @@
   "first_seen": "2026-12-30",
   "last_seen": "2026-12-30"
  },
- "268621d55c18": {
-  "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고 모두의 창업 프로젝트 창업진흥원 조회 22,263",
+ "71f6dae7342f": {
+  "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고 모두의 창업 프로젝트 창업진흥원 조회 22,274",
   "org": "K-Startup",
   "via": "K-Startup 모집중 공고",
   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030",
@@ -1733,58 +1733,6 @@
   "deadline": null,
   "category": "예술·창작·교육",
   "mine": true,
-  "dl_checked": 3,
-  "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31"
- },
- "9474dda21575": {
-  "title": "2027년 독립예술영화 개봉지원 공모(B부문)",
-  "org": "문화체육관광부",
-  "kind": "중앙부처 · 25,200만원",
-  "via": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
-  "url": "https://www.bojo.go.kr/bojo.do#pssrp=202700000576175900002A",
-  "posted": "2027-01-14",
-  "deadline": "2027-01-28",
-  "category": "예술·창작·교육",
-  "mine": true,
-  "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31"
- },
- "c0d5a25a1660": {
-  "title": "2027년 독립예술영화 개봉지원 공모(A부문)",
-  "org": "문화체육관광부",
-  "kind": "중앙부처 · 120,000만원",
-  "via": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
-  "url": "https://www.bojo.go.kr/bojo.do#pssrp=202700000576175900001A",
-  "posted": "2027-01-14",
-  "deadline": "2027-01-28",
-  "category": "예술·창작·교육",
-  "mine": true,
-  "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31"
- },
- "7d0a7331f792": {
-  "title": "공지사항 2027년 뮷즈 정기공모 공고 게시 일정 안내",
-  "org": "국립박물관문화재단",
-  "via": "국립박물관문화재단 공지 (뮷즈 공모)",
-  "url": "https://www.nmf.or.kr/user/board/20180830162104393100_view.do?article_id=20261230162115796100&page=1&article_category=&conditions=&words=",
-  "posted": "2026-12-30",
-  "deadline": null,
-  "category": "기타",
-  "mine": false,
-  "dl_checked": 3,
-  "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31"
- },
- "9857204ce9db": {
-  "title": "1448 공지사항 개인정보의 목적 외 이용 또는 제3자 제공 공고",
-  "org": "국립박물관문화재단",
-  "via": "국립박물관문화재단 공지 (뮷즈 공모)",
-  "url": "https://www.nmf.or.kr/user/board/20180830162104393100_view.do?article_id=20261214174736724100&page=1&article_category=&conditions=&words=",
-  "posted": "2026-12-14",
-  "deadline": null,
-  "category": "기타",
-  "mine": false,
   "dl_checked": 3,
   "first_seen": "2026-12-31",
   "last_seen": "2026-12-31"
