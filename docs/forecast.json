@@ -1,56 +1,11 @@
 {
- "updated": "2026-12-31 15:23",
+ "updated": "2027-01-01 01:56",
  "watch": [
   "ifac-notice",
   "ifac-other",
-  "ifac-support",
   "kstartup"
  ],
  "events": [
-  {
-   "key": "한국근대문학관신바람동네책방책담회참여서점",
-   "kind": "history",
-   "name": "한국근대문학관 2026년 <신바람 동네책방 책담회> 참여서점 모집 공고 (2.2. ~ 2.23.)",
-   "org": "인천문화재단",
-   "date": "2026-12-11",
-   "category": "기타",
-   "mine": false,
-   "basis": [
-    {
-     "type": "작년 공고",
-     "title": "한국근대문학관 2026년 <신바람 동네책방 책담회> 참여서점 모집 공고 (2.2. ~ 2.23.)",
-     "date": "2026-01-30",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
-     "via": "인천문화재단 재단소식",
-     "source_id": "ifac-notice"
-    },
-    {
-     "type": "작년 공고",
-     "title": "한국근대문학관 <신바람 동네책방 책담회> 참여 서점 모집 공고",
-     "date": "2025-12-11",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
-     "via": "인천문화재단 재단소식",
-     "source_id": "ifac-notice"
-    },
-    {
-     "type": "작년 공고",
-     "title": "한국근대문학관 2026년 <신바람 동네책방 책담회> 참여서점 모집 공고 (2.2. ~ 2.23.)",
-     "date": "2026-01-30",
-     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
-     "via": "인천문화재단 지원사업 공고",
-     "source_id": "ifac-support"
-    },
-    {
-     "type": "작년 공고",
-     "title": "한국근대문학관 <신바람 동네책방 책담회> 참여 서점 모집 공고",
-     "date": "2026-02-02",
-     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
-     "via": "인천문화재단 지원사업 공고",
-     "source_id": "ifac-support"
-    }
-   ],
-   "status": "예고"
-  },
   {
    "key": "학교문화예술교육협력사업초등교급별프로그램기획자",
    "kind": "history",
@@ -170,7 +125,7 @@
      "type": "작년 공고",
      "title": "2026 시민문화활동 시민X 기획운영 단체 공모(~2/6 17:59)",
      "date": "2026-01-16",
-     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
+     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
      "via": "인천문화재단 지원사업 공고",
      "source_id": "ifac-support"
     }
@@ -241,6 +196,50 @@
      "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=7",
      "via": "인천문화재단 타 기관 지원사업",
      "source_id": "ifac-other"
+    }
+   ],
+   "status": "예고"
+  },
+  {
+   "key": "한국근대문학관신바람동네책방책담회참여서점",
+   "kind": "history",
+   "name": "한국근대문학관 2026년 <신바람 동네책방 책담회> 참여서점 모집 공고 (2.2. ~ 2.23.)",
+   "org": "인천문화재단",
+   "date": "2027-01-30",
+   "category": "기타",
+   "mine": false,
+   "basis": [
+    {
+     "type": "작년 공고",
+     "title": "한국근대문학관 2026년 <신바람 동네책방 책담회> 참여서점 모집 공고 (2.2. ~ 2.23.)",
+     "date": "2026-01-30",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
+     "via": "인천문화재단 재단소식",
+     "source_id": "ifac-notice"
+    },
+    {
+     "type": "작년 공고",
+     "title": "한국근대문학관 <신바람 동네책방 책담회> 참여 서점 모집 공고",
+     "date": "2026-02-02",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=26",
+     "via": "인천문화재단 재단소식",
+     "source_id": "ifac-notice"
+    },
+    {
+     "type": "작년 공고",
+     "title": "한국근대문학관 2026년 <신바람 동네책방 책담회> 참여서점 모집 공고 (2.2. ~ 2.23.)",
+     "date": "2026-01-30",
+     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=7",
+     "via": "인천문화재단 지원사업 공고",
+     "source_id": "ifac-support"
+    },
+    {
+     "type": "작년 공고",
+     "title": "한국근대문학관 <신바람 동네책방 책담회> 참여 서점 모집 공고",
+     "date": "2026-02-02",
+     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
+     "via": "인천문화재단 지원사업 공고",
+     "source_id": "ifac-support"
     }
    ],
    "status": "예고"
@@ -512,7 +511,7 @@
      "type": "작년 공고",
      "title": "2026 인천 문화예술교육 지원사업 통합 공모(온라인사업설명회 2.12. /접수 2.19.~3.5.)",
      "date": "2026-02-09",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=22",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=23",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
     },
@@ -560,7 +559,7 @@
      "type": "작년 공고",
      "title": "2026 부평 특성화 문화예술교육 <예술교육랩> 공모 (재)부평구문화재단",
      "date": "2026-02-19",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=6",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808367&pageIndex=7",
      "via": "인천문화재단 타 기관 지원사업",
      "source_id": "ifac-other"
     }
@@ -1213,26 +1212,6 @@
    "status": "예고"
   },
   {
-   "key": "유니버설디자인리빙랩시설투어프로그램참여",
-   "kind": "history",
-   "name": "유니버설디자인리빙랩 시설투어 프로그램 참여모집",
-   "org": "인천테크노파크",
-   "date": "2027-03-17",
-   "category": "디자인·상품·콘텐츠",
-   "mine": true,
-   "basis": [
-    {
-     "type": "작년 공고",
-     "title": "2026년 유니버설디자인리빙랩 시설투어 프로그램 참여모집",
-     "date": "2026-03-17",
-     "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=5",
-     "via": "인천테크노파크 지원사업",
-     "source_id": "itp"
-    }
-   ],
-   "status": "예고"
-  },
-  {
    "key": "인천관광상품디자인개발지원48수18시까지",
    "kind": "history",
    "name": "인천 관광상품 디자인 개발 지원 공모(~4/8(수), 18시까지)",
@@ -1265,7 +1244,7 @@
      "type": "작년 공고",
      "title": "2026년 글로벌 법률자문 바우처 프로그램 지원기업 모집 공고",
      "date": "2026-03-23",
-     "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=5",
+     "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=4",
      "via": "인천테크노파크 지원사업",
      "source_id": "itp"
     }
@@ -1285,7 +1264,7 @@
      "type": "작년 공고",
      "title": "2026년 쇼케이스 기획지원사업 공모",
      "date": "2026-03-23",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=19",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=20",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
     },
@@ -1621,7 +1600,7 @@
      "type": "작년 공고",
      "title": "2026 유아 문화예술교육 지원사업「아이와락-인천」누리과정 연계 문화예술교육 프로그램 2차 신청 안내",
      "date": "2026-07-29",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
     },
@@ -1919,7 +1898,7 @@
      "type": "작년 공고",
      "title": "2026 지역 문화예술교육 성장 지원 '인천문화예술교육 스위치 온(Switch on)' 공모",
      "date": "2026-06-02",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=12",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=13",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
     },
@@ -1927,7 +1906,7 @@
      "type": "작년 공고",
      "title": "2026 지역 문화예술교육 성장 지원 '인천문화예술교육 스위치 온(Switch on)' 공모",
      "date": "2026-06-02",
-     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=4",
+     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=3",
      "via": "인천문화재단 지원사업 공고",
      "source_id": "ifac-support"
     }
@@ -2147,7 +2126,7 @@
      "type": "작년 공고",
      "title": "2026 인천문화재단-인천광역시교육청 협력사업 <학교 유휴공간 레지던시> 입주예술가 모집 공고",
      "date": "2026-07-29",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=10",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
     }
@@ -2267,7 +2246,7 @@
      "type": "작년 공고",
      "title": "<너의 도시, 나의 도시> EP.2 싱가포르 참가자 모집 공고(~8/27, 14:00)",
      "date": "2026-08-13",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=9",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
     }
@@ -2367,7 +2346,7 @@
      "type": "작년 공고",
      "title": "2026 인천미술은행 소장품 구입 공모 (접수: 8/28 10:00 ~ 9/18 17:59)",
      "date": "2026-08-27",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=7",
+     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=8",
      "via": "인천문화재단 재단소식",
      "source_id": "ifac-notice"
     },
@@ -2748,34 +2727,6 @@
    "status": "예고"
   },
   {
-   "key": "예술창작지원사업설명회11261241226",
-   "kind": "history",
-   "name": "예술창작지원사업 공모(설명회 11.26. / 접수 12. 4. ~ 12. 26.)",
-   "org": "인천문화재단",
-   "date": "2027-11-21",
-   "category": "예술·창작·교육",
-   "mine": true,
-   "basis": [
-    {
-     "type": "작년 공고",
-     "title": "2026 예술창작지원사업 공모(설명회 11.26. / 접수 12. 4. ~ 12. 26.)",
-     "date": "2025-11-21",
-     "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232&pageIndex=27",
-     "via": "인천문화재단 재단소식",
-     "source_id": "ifac-notice"
-    },
-    {
-     "type": "작년 공고",
-     "title": "2026 예술창작지원사업 공모(설명회 11.26. / 접수 12. 4. ~ 12. 26.)",
-     "date": "2025-11-21",
-     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=9",
-     "via": "인천문화재단 지원사업 공고",
-     "source_id": "ifac-support"
-    }
-   ],
-   "status": "예고"
-  },
-  {
    "key": "예술창작지원사업설명회112712123",
    "kind": "history",
    "name": "예술창작지원사업 공모 공고 (설명회 11.27. / 접수 12.1.~23.)",
@@ -2840,7 +2791,7 @@
      "type": "작년 공고",
      "title": "2026 공연장상주단체 육성지원사업 공모",
      "date": "2025-11-27",
-     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=9",
+     "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=8",
      "via": "인천문화재단 지원사업 공고",
      "source_id": "ifac-support"
     }
@@ -2911,46 +2862,6 @@
      "url": "https://ifac.or.kr/artsSupProjects/supProjects/list.do?key=m2501143953255&pageIndex=1",
      "via": "인천문화재단 지원사업 공고",
      "source_id": "ifac-support"
-    }
-   ],
-   "status": "예고"
-  },
-  {
-   "key": "인천스타트업파크신규입주기업",
-   "kind": "history",
-   "name": "인천스타트업파크 2027년 1차 신규 입주기업 모집공고",
-   "org": "인천테크노파크",
-   "date": "2027-12-07",
-   "category": "여성·소상공인·기업",
-   "mine": false,
-   "basis": [
-    {
-     "type": "작년 공고",
-     "title": "인천스타트업파크 2027년 1차 신규 입주기업 모집공고",
-     "date": "2026-12-07",
-     "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
-     "via": "인천테크노파크 지원사업",
-     "source_id": "itp"
-    }
-   ],
-   "status": "예고"
-  },
-  {
-   "key": "인천피지컬ai모사가상환경실증지원사업",
-   "kind": "history",
-   "name": "인천 피지컬 AI 모사·가상환경 실증 지원사업 참여기업 모집 공고",
-   "org": "인천테크노파크",
-   "date": "2027-12-16",
-   "category": "여성·소상공인·기업",
-   "mine": false,
-   "basis": [
-    {
-     "type": "작년 공고",
-     "title": "2026년 인천 피지컬 AI 모사·가상환경 실증 지원사업 참여기업 모집 공고",
-     "date": "2026-12-16",
-     "url": "https://www.itp.or.kr/intro.asp?tmid=13&PageNum=1",
-     "via": "인천테크노파크 지원사업",
-     "source_id": "itp"
     }
    ],
    "status": "예고"
