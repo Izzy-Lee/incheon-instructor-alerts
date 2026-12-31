@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31 03:47",
+ "updated": "2026-12-31 10:55",
  "status": [
   {
    "name": "인천일자리플랫폼 공공채용",
    "ok": true,
-   "total": 112,
+   "total": 113,
    "hits": 6
   },
   {
@@ -16,8 +16,8 @@
   {
    "name": "나라일터",
    "ok": true,
-   "total": 43,
-   "hits": 6
+   "total": 47,
+   "hits": 10
   },
   {
    "name": "미추홀구 채용공고",
@@ -123,7 +123,7 @@
   {
    "name": "연수구시설안전관리공단 채용공고",
    "ok": true,
-   "total": 10,
+   "total": 9,
    "hits": 0
   },
   {
@@ -134,7 +134,7 @@
   {
    "name": "서해구 새소식",
    "ok": true,
-   "total": 8,
+   "total": 7,
    "hits": 0
   },
   {
@@ -278,8 +278,9 @@
   },
   {
    "name": "인천인재평생교육진흥원 소식",
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='itle.or.kr', port=443): Max retries exceeded with url: /user/board/list.do?bbs_id=bbs_18 (Caus"
+   "ok": true,
+   "total": 20,
+   "hits": 0
   },
   {
    "name": "영종구 교육포털 공지",
@@ -3892,6 +3893,18 @@
    "last_seen": "2026-12-31"
   },
   {
+   "title": "2027학년도 인천대중예술고등학교 고교학점제 시간 강사 (일본어) 채용",
+   "org": "인천광역시교육청 인천대중예술고등학교",
+   "via": "나라일터",
+   "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&searchJobsecode=020&empmnsn=403523",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-03",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
    "title": "[저녁반] ITQ 마스터(한글/PPT/엑셀) / 컴활2급(필기/실기) 강사분 모십니.",
    "org": "탑컴퓨터전산회계학원",
    "kind": "기술_전문강사",
@@ -4753,6 +4766,18 @@
    "via": "인사혁신처-나라일터",
    "url": "https://www.incheon.go.kr/jobs/main/recruit/public/view.do?rcrut_info_sn=155646",
    "posted": null,
+   "deadline": "2027-01-08",
+   "category": "학교·방과후",
+   "mine": false,
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31"
+  },
+  {
+   "title": "2027학년도 유치원 방과후 과정 특성화 프로그램 외부강사 채용공고",
+   "org": "인천광역시교육청 인천광역시서부교육지원청 인천검단초등학교병설유치원",
+   "via": "나라일터",
+   "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&searchJobsecode=020&empmnsn=403541",
+   "posted": "2026-12-31",
    "deadline": "2027-01-08",
    "category": "학교·방과후",
    "mine": false,
