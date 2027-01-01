@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-01 15:56",
+ "updated": "2027-01-02 02:04",
  "status": [
+  {
+   "name": "인천관광공사 공지사항",
+   "ok": true,
+   "total": 10,
+   "hits": 1
+  },
+  {
+   "name": "인천콘텐츠코리아랩 공지",
+   "ok": true,
+   "total": 12,
+   "hits": 0
+  },
+  {
+   "name": "인천테크노파크 지원사업",
+   "ok": true,
+   "total": 10,
+   "hits": 3
+  },
+  {
+   "name": "드림파크문화재단 알림마당",
+   "ok": true,
+   "total": 14,
+   "hits": 0
+  },
+  {
+   "name": "인천관광기업지원센터 공지",
+   "ok": true,
+   "total": 14,
+   "hits": 0
+  },
   {
    "name": "K-Startup 모집중 공고",
    "ok": true,
@@ -14,51 +44,85 @@
    "hits": 3
   },
   {
+   "name": "인천문화재단 지원사업 공고",
+   "ok": true,
+   "total": 12,
+   "hits": 5
+  },
+  {
    "name": "인천문화재단 타 기관 지원사업",
    "ok": true,
    "total": 10,
    "hits": 1
+  },
+  {
+   "name": "미추홀구립도서관 공지",
+   "ok": true,
+   "total": 10,
+   "hits": 1
+  },
+  {
+   "name": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
+   "ok": true,
+   "total": 2,
+   "hits": 2
+  },
+  {
+   "name": "인천시설공단 새소식",
+   "ok": true,
+   "total": 55,
+   "hits": 1
+  },
+  {
+   "name": "인천 비즈오케이 기업지원사업",
+   "ok": true,
+   "total": 36,
+   "hits": 0
+  },
+  {
+   "name": "기업마당 지원사업 (인천)",
+   "ok": true,
+   "total": 1,
+   "hits": 1
+  },
+  {
+   "name": "인천디자인지원센터 사업공고",
+   "ok": true,
+   "total": 32,
+   "hits": 0
+  },
+  {
+   "name": "한국공예디자인문화진흥원 사업공모",
+   "ok": true,
+   "total": 10,
+   "hits": 0
+  },
+  {
+   "name": "인천소상공인종합지원센터 공지",
+   "ok": true,
+   "total": 23,
+   "hits": 1
+  },
+  {
+   "name": "국립박물관문화재단 공지 (뮷즈 공모)",
+   "ok": true,
+   "total": 14,
+   "hits": 4
+  },
+  {
+   "name": "국가유산진흥원 공지 (K-Heritage 상품공모)",
+   "ok": true,
+   "total": 10,
+   "hits": 1
+  },
+  {
+   "name": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "ok": true,
+   "total": 58,
+   "hits": 17
   }
  ],
  "postings": [
-  {
-   "title": "2027 상반기 중랑창업지원센터 신규 입주기업 모집",
-   "org": "K-Startup",
-   "via": "K-Startup 모집중 공고",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179931",
-   "posted": "2026-12-04",
-   "deadline": "2026-12-18",
-   "category": "여성·소상공인·기업",
-   "mine": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "title": "2026년 인천 피지컬 AI 모사·가상환경 실증 지원사업 참여기업 모집 공고",
-   "org": "인천테크노파크",
-   "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13",
-   "posted": "2026-12-16",
-   "deadline": "2026-12-18",
-   "category": "여성·소상공인·기업",
-   "mine": false,
-   "dl_checked": 3,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "title": "2026년 인천 연구장비 공동활용 지원사업 (연장공고)",
-   "org": "인천테크노파크",
-   "via": "인천테크노파크 지원사업",
-   "url": "https://www.itp.or.kr/intro.asp?tmid=13",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-18",
-   "category": "기타",
-   "mine": false,
-   "dl_checked": 3,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18"
-  },
   {
    "title": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
    "org": "인천테크노파크",
@@ -925,7 +989,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
@@ -950,7 +1014,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년도 「베트남 귀환여성 한국국적자녀 지원 사업」",
@@ -976,7 +1040,7 @@
    "category": "기타",
    "mine": false,
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 ICT 학점연계 프로젝트 인턴십 참여 기업 모집",
@@ -1001,7 +1065,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 문예회관 특성화 지원 사업",
@@ -1027,7 +1091,7 @@
    "category": "예술·창작·교육",
    "mine": true,
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "[서귀포시 스타트업베이] 2027년 서귀포시 STARTUPBAY 입주기업 9기 추가 모집(~1/13)",
@@ -1172,7 +1236,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고 모두의 창업 프로젝트 창업진흥원 조회 19,362",
@@ -1557,7 +1621,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 무형유산 징검다리 교실 지원 사업 공모 안내",
@@ -1570,7 +1634,7 @@
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027 꿈의 전통예술단 예비거점기관 공모",
@@ -1608,7 +1672,7 @@
    "category": "예술·창작·교육",
    "mine": true,
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 독립예술영화 개봉지원 공모(A부문)",
@@ -1621,7 +1685,7 @@
    "category": "예술·창작·교육",
    "mine": true,
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 바르셀로나 MWC - 글로벌 액셀러레이팅",
@@ -1634,7 +1698,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-12-21",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "글로벌 액셀러레이팅(GMEP)- 운영비 지원",
@@ -1647,7 +1711,7 @@
    "category": "관광·판로·마케팅",
    "mine": true,
    "first_seen": "2026-12-14",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 WHX Dubai - 부스참여 모집",
@@ -1660,7 +1724,7 @@
    "category": "기타",
    "mine": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "동국대학교 창업보육센터 - 입주기업 모집",
@@ -1673,7 +1737,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 도쿄 반려동물용품 전시회 - 한국관 참가",
@@ -1686,7 +1750,7 @@
    "category": "예술·창작·교육",
    "mine": true,
    "first_seen": "2026-12-21",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고",
@@ -1698,7 +1762,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "kind": "뉴스레터 306호",
    "dl_checked": null
   },
@@ -1718,7 +1782,7 @@
   {
    "title": "2027 인천문화재단 문화예술교육 지원사업 공모 일정 및 주요 변경사항 안내",
    "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
+   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
    "posted": "2026-12-18",
    "deadline": null,
@@ -1726,7 +1790,7 @@
    "mine": true,
    "dl_checked": 3,
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 송도컨벤시아 전시회 개최지원사업 공고",
@@ -1739,7 +1803,7 @@
    "mine": true,
    "dl_checked": 3,
    "first_seen": "2026-12-19",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 중소기업 수출지원 통합공고 - 통합공고",
@@ -1753,7 +1817,7 @@
    "mine": true,
    "dl_checked": 3,
    "first_seen": "2026-12-23",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "[인천] 2026년 연구장비 공동활용 지원사업 모집 연장 공고",
@@ -1766,7 +1830,7 @@
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 미래내일 일경험(인턴형) 참여기업 모집공고",
@@ -1780,7 +1844,7 @@
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "시니어 인턴십 참여기업 - 1인 450만원(예산소진시)",
@@ -1794,7 +1858,7 @@
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 중소기업 기술개발 지원사업 - 통합공고",
@@ -1808,7 +1872,7 @@
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027 인천아트플랫폼 창작스튜디오 입주예술가 공모",
@@ -1821,12 +1885,12 @@
    "mine": true,
    "dl_checked": 3,
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027 예술창작지원사업 주요 질의응답(FAQ) 안내",
    "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
+   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
    "posted": "2026-12-04",
    "deadline": null,
@@ -1834,7 +1898,7 @@
    "mine": true,
    "dl_checked": 3,
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "공지사항 2027년 뮷즈 정기공모 공고 게시 일정 안내",
@@ -1847,7 +1911,7 @@
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "1448 공지사항 개인정보의 목적 외 이용 또는 제3자 제공 공고",
@@ -1860,7 +1924,7 @@
    "mine": false,
    "dl_checked": 3,
    "first_seen": "2026-12-31",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   }
  ]
 }
