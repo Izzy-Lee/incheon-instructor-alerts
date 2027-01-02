@@ -154,19 +154,19 @@
   "title": "2027년도 청라호수도서관 상반기 정규강좌 및 독서회 운영강사 모집공고",
   "url": "https://www.incheon.go.kr/IC010307/view?sno=69388&gosigbn=A&curPage=1&srchTitle=%EA%B0%95%EC%82%AC",
   "folderName": "2027-01-07 인천광역시 - 2027년도 청라호수도서관 상반기 정규강좌 및 독서회 운영강사 모집공고",
-  "tries": 5,
-  "at": "2027-01-02 19:12",
+  "tries": 6,
+  "at": "2027-01-03 02:04",
   "status": "failed",
-  "note": "HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /IC010307/view?sno=69388&gosigbn=A&curPage=1&srchTitle=%EA%B0%95%EC%82%AC (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x7f249e3051c0>, 'Connection to www.incheon.go.kr t"
+  "note": "첨부파일을 못 찾음 (페이지 193,059자, 제목 '홈>인천소식>고시/공고/시보>고시공고(시도행정연계)>\r\n\t\t\r\n \t\t\t|')"
  },
  "8c3450926817": {
   "key": "청라국제도서관2027년도상반기정규강좌및독서회운영강사모집공고",
   "title": "청라국제도서관 2027년도 상반기 정규강좌 및 독서회 운영 강사 모집공고",
   "url": "https://www.incheon.go.kr/IC010307/view?sno=69373&gosigbn=A&curPage=1&srchTitle=%EA%B0%95%EC%82%AC",
   "folderName": "2027-01-08 인천광역시 - 청라국제도서관 2027년도 상반기 정규강좌 및 독서회 운영 강사 모집공고",
-  "tries": 5,
-  "at": "2027-01-02 19:13",
+  "tries": 6,
+  "at": "2027-01-03 02:05",
   "status": "failed",
-  "note": "HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /IC010307/view?sno=69373&gosigbn=A&curPage=1&srchTitle=%EA%B0%95%EC%82%AC (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x7f249e305580>, 'Connection to www.incheon.go.kr t"
+  "note": "첨부파일을 못 찾음 (페이지 192,828자, 제목 '홈>인천소식>고시/공고/시보>고시공고(시도행정연계)>\r\n\t\t\r\n \t\t\t|')"
  }
 }
