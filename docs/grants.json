@@ -1,11 +1,41 @@
 {
- "updated": "2027-01-02 08:38",
+ "updated": "2027-01-02 11:38",
  "status": [
+  {
+   "name": "인천관광공사 공지사항",
+   "ok": true,
+   "total": 10,
+   "hits": 1
+  },
+  {
+   "name": "인천콘텐츠코리아랩 공지",
+   "ok": true,
+   "total": 12,
+   "hits": 0
+  },
+  {
+   "name": "인천테크노파크 지원사업",
+   "ok": true,
+   "total": 10,
+   "hits": 3
+  },
+  {
+   "name": "드림파크문화재단 알림마당",
+   "ok": true,
+   "total": 14,
+   "hits": 0
+  },
+  {
+   "name": "인천관광기업지원센터 공지",
+   "ok": true,
+   "total": 14,
+   "hits": 0
+  },
   {
    "name": "K-Startup 모집중 공고",
    "ok": true,
-   "total": 0,
-   "hits": 0
+   "total": 30,
+   "hits": 9
   },
   {
    "name": "인천문화재단 재단소식",
@@ -14,10 +44,79 @@
    "hits": 3
   },
   {
+   "name": "인천문화재단 지원사업 공고",
+   "ok": true,
+   "total": 12,
+   "hits": 5
+  },
+  {
    "name": "인천문화재단 타 기관 지원사업",
    "ok": true,
    "total": 10,
    "hits": 1
+  },
+  {
+   "name": "미추홀구립도서관 공지",
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='hnrl.michu.incheon.kr', port=443): Max retries exceeded with url: /mchglib/hp/open/notice/noti"
+  },
+  {
+   "name": "보조금통합포털(e나라도움·보탬e) 접수중 공모",
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.bojo.go.kr', port=443): Max retries exceeded with url: /da/retrieveTaskReqstList.do (Cause"
+  },
+  {
+   "name": "인천시설공단 새소식",
+   "ok": true,
+   "total": 55,
+   "hits": 1
+  },
+  {
+   "name": "인천 비즈오케이 기업지원사업",
+   "ok": true,
+   "total": 36,
+   "hits": 0
+  },
+  {
+   "name": "기업마당 지원사업 (인천)",
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.bizinfo.go.kr', port=443): Max retries exceeded with url: /sii/siia/selectSIIA200View.do?s"
+  },
+  {
+   "name": "인천디자인지원센터 사업공고",
+   "ok": true,
+   "total": 32,
+   "hits": 0
+  },
+  {
+   "name": "한국공예디자인문화진흥원 사업공모",
+   "ok": true,
+   "total": 10,
+   "hits": 0
+  },
+  {
+   "name": "인천소상공인종합지원센터 공지",
+   "ok": true,
+   "total": 23,
+   "hits": 1
+  },
+  {
+   "name": "국립박물관문화재단 공지 (뮷즈 공모)",
+   "ok": true,
+   "total": 14,
+   "hits": 4
+  },
+  {
+   "name": "국가유산진흥원 공지 (K-Heritage 상품공모)",
+   "ok": true,
+   "total": 10,
+   "hits": 1
+  },
+  {
+   "name": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "ok": true,
+   "total": 58,
+   "hits": 17
   }
  ],
  "postings": [
@@ -874,7 +973,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "서귀포 스타트업타운 - 입주기업 3기 모집",
@@ -899,7 +998,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "미국암연구학회(AACR) 연례회의 - 참가 기업 모집",
@@ -950,7 +1049,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "ICT 학점연계 프로젝트 - 인턴십 참여기업 모집",
@@ -1001,7 +1100,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 공고 모두의 창업 프로젝트 창업진흥원 조회 2,744",
@@ -1497,6 +1596,18 @@
    "last_seen": "2026-12-31"
   },
   {
+   "title": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고 모두의 창업 프로젝트 창업진흥원 조회 24,540",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030",
+   "posted": "2027-01-14",
+   "deadline": "2027-01-14",
+   "category": "여성·소상공인·기업",
+   "mine": false,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02"
+  },
+  {
    "title": "2027년 상반기 광진경제허브센터 신규 입주기업 모집 공고",
    "org": "K-Startup",
    "via": "K-Startup 모집중 공고",
@@ -1506,7 +1617,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "광진경제허브센터 - 신규 입주기업 모집",
@@ -1557,7 +1668,7 @@
    "category": "여성·소상공인·기업",
    "mine": false,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-02"
   },
   {
    "title": "2027년 독립예술영화 개봉지원 공모(B부문)",
@@ -1583,6 +1694,18 @@
    "category": "예술·창작·교육",
    "mine": true,
    "first_seen": "2026-12-31",
+   "last_seen": "2027-01-02"
+  },
+  {
+   "title": "2026년 충청남도 로컬 창업 특화 교육생 모집",
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179595",
+   "posted": "2026-10-29",
+   "deadline": "2027-01-31",
+   "category": "디자인·상품·콘텐츠",
+   "mine": true,
+   "first_seen": "2027-01-02",
    "last_seen": "2027-01-02"
   },
   {
@@ -1652,10 +1775,10 @@
   },
   {
    "title": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고",
-   "org": "뉴본(아크디제이)",
-   "via": "뉴본 뉴스레터 (주간 스타트업 정책 모음)",
-   "url": "https://www.k-startup.go.kr/web/s/7GYEpiYhmL",
-   "posted": null,
+   "org": "K-Startup",
+   "via": "K-Startup 모집중 공고, 뉴본 뉴스레터 (주간 스타트업 정책 모음)",
+   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009",
+   "posted": "2027-12-31",
    "deadline": "2027-12-31",
    "category": "여성·소상공인·기업",
    "mine": false,
@@ -1680,7 +1803,7 @@
   {
    "title": "2027 인천문화재단 문화예술교육 지원사업 공모 일정 및 주요 변경사항 안내",
    "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
+   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
    "posted": "2026-12-18",
    "deadline": null,
@@ -1788,7 +1911,7 @@
   {
    "title": "2027 예술창작지원사업 주요 질의응답(FAQ) 안내",
    "org": "인천문화재단",
-   "via": "인천문화재단 재단소식",
+   "via": "인천문화재단 재단소식, 인천문화재단 지원사업 공고",
    "url": "https://ifac.or.kr/bbs/list.do?key=m2501152808232",
    "posted": "2026-12-04",
    "deadline": null,
